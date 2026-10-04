@@ -1,7 +1,10 @@
 # Paper-to-code map
 
 All entries are executed from the repository root as `python -m scripts.NAME`.
-Use `--help` to inspect arguments. Read the paired historical protocol first.
+Use `--help` to inspect arguments. Read
+[the reproduction specification](docs/AUDIT_SPECIFICATION.md) first. Original
+protocol/decision snapshots are retained in the local research archive; this
+public document summarizes completed analyses, not a new preregistration.
 
 | Analysis | Entry points |
 |---|---|
@@ -14,6 +17,7 @@ Use `--help` to inspect arguments. Read the paired historical protocol first.
 | Real background-token donors | `build_token_distribution_manifests`, `evaluate_dino_token_distribution`, `evaluate_qwen_token_distribution`, `summarize_token_distribution_diagnostic` |
 | Correctness/selection analysis | `build_token_reliability_manifest`, `analyze_token_reliability_gate` |
 | Offline reproduction | `verify_public_package`, `reproduce_saved_results` |
+| Cleanup verification against an archived export | `verify_cleanup_consistency --before /path/to/previous-export` |
 | Quantitative figures/tables | `make_bus_token_audit_figures` |
 
 ## Illustrative audit commands (require authorized data and adapted weights)

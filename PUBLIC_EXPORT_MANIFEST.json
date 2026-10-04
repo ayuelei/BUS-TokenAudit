@@ -36,15 +36,15 @@
     {
       "path": "EXPERIMENTS.md",
       "source_path": "release_assets/BUS-TokenAudit/github/EXPERIMENTS.md",
-      "source_sha256": "632eb7dee989037be8f29d5b54129662f6a4ebcd9ad5349eb493a50a56fe0d5d",
-      "export_sha256": "632eb7dee989037be8f29d5b54129662f6a4ebcd9ad5349eb493a50a56fe0d5d",
+      "source_sha256": "978d27a6d0f040ced912865512f16eb7e53c7b17f93b29d654e53d52ed42de02",
+      "export_sha256": "978d27a6d0f040ced912865512f16eb7e53c7b17f93b29d654e53d52ed42de02",
       "transformed": false
     },
     {
       "path": "EXPORT_POLICY.md",
       "source_path": "release_assets/BUS-TokenAudit/github/EXPORT_POLICY.md",
-      "source_sha256": "8ca1dc404fc1abd6a06c0d052a66cdabce34525ba1a0056f15ed5fc69cf4ed26",
-      "export_sha256": "8ca1dc404fc1abd6a06c0d052a66cdabce34525ba1a0056f15ed5fc69cf4ed26",
+      "source_sha256": "4f88e1b4ea43a5ae908a963a3771003c8316248c59bf118a85f6b9edf32a8131",
+      "export_sha256": "4f88e1b4ea43a5ae908a963a3771003c8316248c59bf118a85f6b9edf32a8131",
       "transformed": false
     },
     {
@@ -71,8 +71,8 @@
     {
       "path": "README.md",
       "source_path": "release_assets/BUS-TokenAudit/github/README.md",
-      "source_sha256": "c4d05d40ae2821630c7340586c5f887f10daf152cd1079b5aefab2364aef114d",
-      "export_sha256": "c4d05d40ae2821630c7340586c5f887f10daf152cd1079b5aefab2364aef114d",
+      "source_sha256": "d25778662dac60996590b62c84f0ce3dcd2fe8a7f502d2074766fce55548a1ed",
+      "export_sha256": "d25778662dac60996590b62c84f0ce3dcd2fe8a7f502d2074766fce55548a1ed",
       "transformed": false
     },
     {
@@ -85,15 +85,15 @@
     {
       "path": "REPRODUCIBILITY.md",
       "source_path": "release_assets/BUS-TokenAudit/github/REPRODUCIBILITY.md",
-      "source_sha256": "045feb754a6ef684a5bccb80faa3e73294c702869d5e4fdde0f65c05f54a425f",
-      "export_sha256": "045feb754a6ef684a5bccb80faa3e73294c702869d5e4fdde0f65c05f54a425f",
+      "source_sha256": "5d5203d1fab085e7a02abe5faf10b730a4e4788440c6065335f294fd8aeccbb1",
+      "export_sha256": "5d5203d1fab085e7a02abe5faf10b730a4e4788440c6065335f294fd8aeccbb1",
       "transformed": false
     },
     {
       "path": "VALIDATION.md",
       "source_path": "release_assets/BUS-TokenAudit/github/VALIDATION.md",
-      "source_sha256": "332ddb754d93738e65ba4c8c709bc79cac8ed872828733defa09e8577b7ef15d",
-      "export_sha256": "332ddb754d93738e65ba4c8c709bc79cac8ed872828733defa09e8577b7ef15d",
+      "source_sha256": "3260dd68848c4969885e77ac3fb89ef675b790404081e19c3822872b136fb393",
+      "export_sha256": "3260dd68848c4969885e77ac3fb89ef675b790404081e19c3822872b136fb393",
       "transformed": false
     },
     {
@@ -146,31 +146,10 @@
       "transformed": false
     },
     {
-      "path": "docs/bus_faithbench_gate0_decision.md",
-      "source_path": "docs/bus_faithbench_gate0_decision.md",
-      "source_sha256": "622f2025fe73ae7c1c7adcb1221c4038cc6c14f5fd76779dc95e5032b554c46a",
-      "export_sha256": "622f2025fe73ae7c1c7adcb1221c4038cc6c14f5fd76779dc95e5032b554c46a",
-      "transformed": false
-    },
-    {
-      "path": "docs/bus_faithbench_gate0_protocol.md",
-      "source_path": "docs/bus_faithbench_gate0_protocol.md",
-      "source_sha256": "52a60ab95eecd5a72d5f429468bc717325aa01d113f1d1f589ce5fdda6b70a38",
-      "export_sha256": "52a60ab95eecd5a72d5f429468bc717325aa01d113f1d1f589ce5fdda6b70a38",
-      "transformed": false
-    },
-    {
-      "path": "docs/bus_faithbench_gate1_decision.md",
-      "source_path": "docs/bus_faithbench_gate1_decision.md",
-      "source_sha256": "f19ff29f1864f1da0b4640237c864711ad85f5ecaac42de1fa8439e37fca19a9",
-      "export_sha256": "f19ff29f1864f1da0b4640237c864711ad85f5ecaac42de1fa8439e37fca19a9",
-      "transformed": false
-    },
-    {
-      "path": "docs/bus_faithbench_gate1_protocol.md",
-      "source_path": "docs/bus_faithbench_gate1_protocol.md",
-      "source_sha256": "a1bdcb7d9321373e808b0e74136a9fc51dd3c8bb325bdb65b48c5d6210cfbf53",
-      "export_sha256": "a1bdcb7d9321373e808b0e74136a9fc51dd3c8bb325bdb65b48c5d6210cfbf53",
+      "path": "docs/AUDIT_SPECIFICATION.md",
+      "source_path": "release_assets/BUS-TokenAudit/github/docs/AUDIT_SPECIFICATION.md",
+      "source_sha256": "280d15506fd6b535b7ab474b7fcff08349661f562603577acbf9ef92848e93e0",
+      "export_sha256": "280d15506fd6b535b7ab474b7fcff08349661f562603577acbf9ef92848e93e0",
       "transformed": false
     },
     {
@@ -188,122 +167,10 @@
       "transformed": false
     },
     {
-      "path": "docs/dino_token_faithfulness_gate_decision.md",
-      "source_path": "docs/dino_token_faithfulness_gate_decision.md",
-      "source_sha256": "96f83baea643f253dadc12fbf39d867c27e6e4afa9a38d282360c8290f4edcf1",
-      "export_sha256": "96f83baea643f253dadc12fbf39d867c27e6e4afa9a38d282360c8290f4edcf1",
-      "transformed": false
-    },
-    {
-      "path": "docs/dino_token_faithfulness_gate_protocol.md",
-      "source_path": "docs/dino_token_faithfulness_gate_protocol.md",
-      "source_sha256": "8e64e12c5dfeed07d8ff37941dc3614636fe47bbda3c396e98014f7518c249a5",
-      "export_sha256": "8e64e12c5dfeed07d8ff37941dc3614636fe47bbda3c396e98014f7518c249a5",
-      "transformed": false
-    },
-    {
-      "path": "docs/qwen_token_faithfulness_gate_decision.md",
-      "source_path": "docs/qwen_token_faithfulness_gate_decision.md",
-      "source_sha256": "d293be8d603cbc3f3a10c62792e30a5b255a5c8d005e9fc3b03d5d6edf513a3f",
-      "export_sha256": "d293be8d603cbc3f3a10c62792e30a5b255a5c8d005e9fc3b03d5d6edf513a3f",
-      "transformed": false
-    },
-    {
-      "path": "docs/qwen_token_faithfulness_gate_protocol.md",
-      "source_path": "docs/qwen_token_faithfulness_gate_protocol.md",
-      "source_sha256": "76c20827a2d54aecd31d531d63aea5e2851bf2e59d7da4266c7d811f3114515e",
-      "export_sha256": "76c20827a2d54aecd31d531d63aea5e2851bf2e59d7da4266c7d811f3114515e",
-      "transformed": false
-    },
-    {
-      "path": "docs/qwen_token_seed_replication_decision.md",
-      "source_path": "docs/qwen_token_seed_replication_decision.md",
-      "source_sha256": "d88b030103f74ecd2fe809e07a19ecfe92a12c3af63dfd556536cd7943b8961e",
-      "export_sha256": "d88b030103f74ecd2fe809e07a19ecfe92a12c3af63dfd556536cd7943b8961e",
-      "transformed": false
-    },
-    {
-      "path": "docs/qwen_token_seed_replication_protocol.md",
-      "source_path": "docs/qwen_token_seed_replication_protocol.md",
-      "source_sha256": "09eeca1267a0a831160782404148289b7ca39bb9b9e6fc2604897625a4a155ea",
-      "export_sha256": "09eeca1267a0a831160782404148289b7ca39bb9b9e6fc2604897625a4a155ea",
-      "transformed": false
-    },
-    {
-      "path": "docs/token_external_candidate_audit_decision.md",
-      "source_path": "docs/token_external_candidate_audit_decision.md",
-      "source_sha256": "2d8c8702ffda20bbae1af79ad479107870c5c4195e61f512bef3c97fa09eff6a",
-      "export_sha256": "2d8c8702ffda20bbae1af79ad479107870c5c4195e61f512bef3c97fa09eff6a",
-      "transformed": false
-    },
-    {
-      "path": "docs/token_external_candidate_audit_protocol.md",
-      "source_path": "docs/token_external_candidate_audit_protocol.md",
-      "source_sha256": "26a678ac6cdbd35bb507aea1a1832fa28920815e7e6ad824a9594d21269d8f0c",
-      "export_sha256": "26a678ac6cdbd35bb507aea1a1832fa28920815e7e6ad824a9594d21269d8f0c",
-      "transformed": false
-    },
-    {
-      "path": "docs/token_external_replication_decision.md",
-      "source_path": "docs/token_external_replication_decision.md",
-      "source_sha256": "a19ff9e8f30ab43c1952f7b84d0b773b9cece13a0fc9253dd3ceb0f0689cd865",
-      "export_sha256": "a19ff9e8f30ab43c1952f7b84d0b773b9cece13a0fc9253dd3ceb0f0689cd865",
-      "transformed": false
-    },
-    {
       "path": "docs/token_external_replication_manifest_erratum.md",
       "source_path": "docs/token_external_replication_manifest_erratum.md",
       "source_sha256": "587b828c64a12ef0373da276189a87a534789bf7247fc9457e0456f407695dea",
       "export_sha256": "587b828c64a12ef0373da276189a87a534789bf7247fc9457e0456f407695dea",
-      "transformed": false
-    },
-    {
-      "path": "docs/token_external_replication_protocol.md",
-      "source_path": "docs/token_external_replication_protocol.md",
-      "source_sha256": "b71cfedb82df5107b76eb88fcf947a562dbc6aba2a40f3ec09af1b70b455c82b",
-      "export_sha256": "b71cfedb82df5107b76eb88fcf947a562dbc6aba2a40f3ec09af1b70b455c82b",
-      "transformed": false
-    },
-    {
-      "path": "docs/token_faithfulness_novelty_audit_2026-09-29.md",
-      "source_path": "docs/token_faithfulness_novelty_audit_2026-09-29.md",
-      "source_sha256": "83d9e90d11a538e3f2fd6b36305cd664e7258970f60b0f633e1bf3424f8ccf5e",
-      "export_sha256": "83d9e90d11a538e3f2fd6b36305cd664e7258970f60b0f633e1bf3424f8ccf5e",
-      "transformed": false
-    },
-    {
-      "path": "docs/token_intervention_distribution_decision.md",
-      "source_path": "docs/token_intervention_distribution_decision.md",
-      "source_sha256": "b4283e9d83062d449de07828ed0b2171e355d49c70d87b639edba87014f7e27b",
-      "export_sha256": "b4283e9d83062d449de07828ed0b2171e355d49c70d87b639edba87014f7e27b",
-      "transformed": false
-    },
-    {
-      "path": "docs/token_intervention_distribution_protocol.md",
-      "source_path": "docs/token_intervention_distribution_protocol.md",
-      "source_sha256": "477cde340c8345bebce46b15f21452aae2c5673d7b74fa9f156b4fd6b624b797",
-      "export_sha256": "477cde340c8345bebce46b15f21452aae2c5673d7b74fa9f156b4fd6b624b797",
-      "transformed": false
-    },
-    {
-      "path": "docs/token_reliability_gate_decision.md",
-      "source_path": "docs/token_reliability_gate_decision.md",
-      "source_sha256": "1d9dc25a92a53dd7f07dd8924d257d4dc44faa67b701b2c7a5a71103b8c7878c",
-      "export_sha256": "1d9dc25a92a53dd7f07dd8924d257d4dc44faa67b701b2c7a5a71103b8c7878c",
-      "transformed": false
-    },
-    {
-      "path": "docs/token_reliability_gate_protocol.md",
-      "source_path": "docs/token_reliability_gate_protocol.md",
-      "source_sha256": "211087ed480fbcf154b162f6a0a751cf93b3f31276531d2fc02105a183418964",
-      "export_sha256": "211087ed480fbcf154b162f6a0a751cf93b3f31276531d2fc02105a183418964",
-      "transformed": false
-    },
-    {
-      "path": "docs/token_spatial_controls_decision.md",
-      "source_path": "docs/token_spatial_controls_decision.md",
-      "source_sha256": "b04374d9dd3740169f188132ef772af9c5ccf325238659053e9139489c6b66df",
-      "export_sha256": "b04374d9dd3740169f188132ef772af9c5ccf325238659053e9139489c6b66df",
       "transformed": false
     },
     {
@@ -318,20 +185,6 @@
       "source_path": "docs/token_spatial_controls_manifest_erratum.md",
       "source_sha256": "4a1f6eb1cb82f4d164207d0efd0488e88f859dbdb89e9bfbdd5d986317fb1795",
       "export_sha256": "4a1f6eb1cb82f4d164207d0efd0488e88f859dbdb89e9bfbdd5d986317fb1795",
-      "transformed": false
-    },
-    {
-      "path": "docs/token_spatial_controls_protocol.md",
-      "source_path": "docs/token_spatial_controls_protocol.md",
-      "source_sha256": "c7fb177c9bbe1efebb9ecb0318204fd7bd023fd20fec646ee9812701540438f1",
-      "export_sha256": "c7fb177c9bbe1efebb9ecb0318204fd7bd023fd20fec646ee9812701540438f1",
-      "transformed": false
-    },
-    {
-      "path": "docs/token_spatial_controls_protocol_amendment.md",
-      "source_path": "docs/token_spatial_controls_protocol_amendment.md",
-      "source_sha256": "351ac60dc5934621e929f4fd7914c05a4c7109e8c6569c1470768be99d241b6b",
-      "export_sha256": "351ac60dc5934621e929f4fd7914c05a4c7109e8c6569c1470768be99d241b6b",
       "transformed": false
     },
     {
@@ -1126,6 +979,13 @@
       "transformed": false
     },
     {
+      "path": "scripts/verify_cleanup_consistency.py",
+      "source_path": "scripts/verify_cleanup_consistency.py",
+      "source_sha256": "cd9df52979e57435888cbeb139b567ee0358619502387aae6158aac20cb2ca6e",
+      "export_sha256": "cd9df52979e57435888cbeb139b567ee0358619502387aae6158aac20cb2ca6e",
+      "transformed": false
+    },
+    {
       "path": "scripts/verify_public_package.py",
       "source_path": "scripts/verify_public_package.py",
       "source_sha256": "7a80aa668abb80edb0c0f821ff601cddf97cadfd294caa5674539f1d1f5c37dd",
@@ -1179,6 +1039,13 @@
       "source_path": "src/pilot_comparison.py",
       "source_sha256": "b3b52d90e310e0ccd79f345733bbf892aa8d1424c8cb70b702012ef0569ec037",
       "export_sha256": "b3b52d90e310e0ccd79f345733bbf892aa8d1424c8cb70b702012ef0569ec037",
+      "transformed": false
+    },
+    {
+      "path": "src/public_cleanup.py",
+      "source_path": "src/public_cleanup.py",
+      "source_sha256": "c654dffc8ab265f043b075790601923d5ea7917463982d01c5b4c99cabb4467b",
+      "export_sha256": "c654dffc8ab265f043b075790601923d5ea7917463982d01c5b4c99cabb4467b",
       "transformed": false
     },
     {
@@ -1263,6 +1130,13 @@
       "source_path": "tests/test_dino_token_faithfulness.py",
       "source_sha256": "1cb342378bd8933c5de993761d59ec9c614de9cb394a5c1452c6eebe664e220d",
       "export_sha256": "1cb342378bd8933c5de993761d59ec9c614de9cb394a5c1452c6eebe664e220d",
+      "transformed": false
+    },
+    {
+      "path": "tests/test_public_cleanup.py",
+      "source_path": "tests/test_public_cleanup.py",
+      "source_sha256": "93c3bfba6cd501e60ecacca8994e0a5293fc94fa4224eecbf6af3a18d9581768",
+      "export_sha256": "93c3bfba6cd501e60ecacca8994e0a5293fc94fa4224eecbf6af3a18d9581768",
       "transformed": false
     },
     {

@@ -30,5 +30,14 @@ experiment, perform inference or open excluded cohorts.
 
 Full GPU reruns have **not** been performed as part of repository packaging.
 The packaging/validation report documents checks actually run, not future
-claims. Author/DOI, software licensing, redistribution of weights and final
+claims. MIT covers original software/documentation; author/DOI, redistribution of weights and final
 dataset-metadata permissions need owner review before public release.
+
+For directory-cleanup verification, use
+`python -m scripts.verify_cleanup_consistency --before /path/to/archived-export`.
+It checks exact bytes for every previously published computation file, model
+configuration, manifest and saved output, including prediction identities and
+ordering. It also checks all numeric result leaves; it performs no model
+inference and never reads patient image files. Archive directories are not part
+of this public working tree. Analysis definitions are consolidated in
+`docs/AUDIT_SPECIFICATION.md`; necessary corrections/exposure disclosures remain.

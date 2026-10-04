@@ -2,6 +2,30 @@
 
 These are packaging/reproduction checks, **not a new clinical experiment**.
 
+## Directory cleanup verification
+
+The 2026-10-04 cleanup archives 22 historical protocol/decision/novelty documents
+locally and consolidates current analysis definitions. It does not remove paper
+baselines, ablations, negative findings or saved prediction evidence. Against
+the pre-cleanup MIT export:
+
+- All 146 pre-existing computation/test/config/manifest/output files are
+  byte-identical, including 47 saved prediction/result JSONs and 35 manifests.
+- All 171,026 numeric result fields agree with maximum absolute difference 0.
+  Three matching undefined NaNs and one matching signed infinite ratio in the
+  historical oracle-ROI control are retained, not replaced with finite numbers.
+- Recalculation of the spatial, donor and correctness summaries matches all
+  3,785 numeric/Boolean fields exactly, including the negative correctness result.
+- The expanded public package has 45 passing unit tests; source-workspace tests
+  have 113 passes. Inventory/import checks and eight linked-manifest checks pass.
+
+No image-level inference, training, model download or locked-cohort access was
+performed. Exact saved-prediction equality is not a claim that retraining or
+running new inference on different hardware is guaranteed bitwise identical.
+Git history has not been rewritten.
+
+## Initial release verification
+
 | Check | Observed result |
 |---|---|
 | Export inventory / private-path / credential-pattern / local-import check | Passed; eight spatial/donor manifest hash references verified |

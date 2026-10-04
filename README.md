@@ -75,7 +75,8 @@ by the plotting entry point as a backup, not as measured image evidence.
    in the exported manifests. No raw images or clinical report text are shipped.
 3. Download the **recorded** upstream models. Do not substitute Qwen3-VL for
    Qwen2.5-VL. See [MODEL_CARD.md](MODEL_CARD.md).
-4. Review the historical protocols and amendments in `docs/`.
+4. Review [the reproduction specification](docs/AUDIT_SPECIFICATION.md) and
+   the retained implementation/data-exposure disclosures in `docs/`.
 5. Inspect and execute [the recorded training recipes](configs/README.md) via
    `python -m scripts.run_recorded_training --family dino --seed 42 --print-only`.
    Repeat for Qwen and seeds 43/44; remove `--print-only` only when ready to train.
@@ -96,13 +97,21 @@ called globally untouched.
 | `configs/` | Six recorded training configurations, seeds 42/43/44 |
 | `manifests/` | Frozen development/audit selections, no locked cohorts |
 | `outputs/` | Saved aggregate and per-case outputs, no weights/images |
-| `docs/` | Historical protocols, decisions, amendments and exposure record |
+| `docs/` | Reproduction specification, implementation corrections and exposure record |
 | `PUBLIC_EXPORT_MANIFEST.json` | Source/export hashes and transformation scope |
 
 Some historical filenames/JSON fields use earlier experimental names. They
 are retained for traceability, not proposed as new academic terminology. The
 source SHA-256 and portable-export SHA-256 are distinguished; see
 [EXPORT_POLICY.md](EXPORT_POLICY.md).
+
+The working tree is limited to BUS-TokenAudit, paper baselines and ablations.
+Historical protocol/decision snapshots and the pre-cleanup export are preserved
+in the local research archive, not shipped as extra active directions. Saved
+prediction files and frozen inputs are retained because they support numerical
+reproduction. Pixel-editing failure and the negative correctness analysis are
+paper findings and have not been removed. This directory cleanup does not
+rewrite Git commit history.
 
 ## Publication and reuse
 
