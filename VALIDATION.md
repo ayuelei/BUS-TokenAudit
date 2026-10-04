@@ -27,5 +27,5 @@ preparation. Model weights, clinical text, raw/spotcheck images, manuscript
 drafts and excluded cohorts are not uploaded. GitHub Actions has a workflow
 for future CPU/statistical checks; its presence is not evidence of a run passing.
 
-Before public visibility: confirm code ownership/license, permissible metadata
+Before public visibility: confirm code ownership, permissible metadata
 redistribution, publication author/citation details and any planned weight release.

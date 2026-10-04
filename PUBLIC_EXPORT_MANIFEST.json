@@ -22,8 +22,8 @@
     {
       "path": "CITATION.cff",
       "source_path": "release_assets/BUS-TokenAudit/github/CITATION.cff",
-      "source_sha256": "61dfe36b2aef074ea46d97eea28d3acad2ddfb825b44047759c514568bdfd1d0",
-      "export_sha256": "61dfe36b2aef074ea46d97eea28d3acad2ddfb825b44047759c514568bdfd1d0",
+      "source_sha256": "410b3c6f00a2f7f033a1829edd106fd98fef0b69d755da2cfd73ceef16c71490",
+      "export_sha256": "410b3c6f00a2f7f033a1829edd106fd98fef0b69d755da2cfd73ceef16c71490",
       "transformed": false
     },
     {
@@ -48,10 +48,17 @@
       "transformed": false
     },
     {
+      "path": "LICENSE",
+      "source_path": "release_assets/BUS-TokenAudit/github/LICENSE",
+      "source_sha256": "272ebe287be458161d22465ba373d526b13a620465f0e63036af594283576dd0",
+      "export_sha256": "272ebe287be458161d22465ba373d526b13a620465f0e63036af594283576dd0",
+      "transformed": false
+    },
+    {
       "path": "LICENSE_STATUS.md",
       "source_path": "release_assets/BUS-TokenAudit/github/LICENSE_STATUS.md",
-      "source_sha256": "dadcdb6c290457a355adc33852df191a7229a867d66f258bda3c8dc069c64288",
-      "export_sha256": "dadcdb6c290457a355adc33852df191a7229a867d66f258bda3c8dc069c64288",
+      "source_sha256": "00c5c9b46e1b2dc1db8ae177fd1e1addf02124756875a6535201a15856b294fb",
+      "export_sha256": "00c5c9b46e1b2dc1db8ae177fd1e1addf02124756875a6535201a15856b294fb",
       "transformed": false
     },
     {
@@ -64,8 +71,8 @@
     {
       "path": "README.md",
       "source_path": "release_assets/BUS-TokenAudit/github/README.md",
-      "source_sha256": "e69469e79095d8a2b439f00e2e7d6954b00312de42a699e2048085d83a771489",
-      "export_sha256": "e69469e79095d8a2b439f00e2e7d6954b00312de42a699e2048085d83a771489",
+      "source_sha256": "c4d05d40ae2821630c7340586c5f887f10daf152cd1079b5aefab2364aef114d",
+      "export_sha256": "c4d05d40ae2821630c7340586c5f887f10daf152cd1079b5aefab2364aef114d",
       "transformed": false
     },
     {
@@ -85,8 +92,8 @@
     {
       "path": "VALIDATION.md",
       "source_path": "release_assets/BUS-TokenAudit/github/VALIDATION.md",
-      "source_sha256": "4b1d304f21b986d9b8fa85f27e9130c00a20b02c0a31243587d97f43f8663f96",
-      "export_sha256": "4b1d304f21b986d9b8fa85f27e9130c00a20b02c0a31243587d97f43f8663f96",
+      "source_sha256": "332ddb754d93738e65ba4c8c709bc79cac8ed872828733defa09e8577b7ef15d",
+      "export_sha256": "332ddb754d93738e65ba4c8c709bc79cac8ed872828733defa09e8577b7ef15d",
       "transformed": false
     },
     {

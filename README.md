@@ -8,8 +8,9 @@ adapted **DINOv2-Base** and **Qwen2.5-VL-3B-Instruct**. Three training seeds
 
 This is an unpublished research-software release, not a clinical diagnostic
 system. Lesion dependence does **not** establish diagnostic correctness,
-biological causality, or in-distribution interventions. Publication metadata,
-software licensing and trained-weight redistribution are still pending.
+biological causality, or in-distribution interventions. The software is licensed
+under [MIT](LICENSE). Publication metadata and trained-weight redistribution
+are still pending.
 
 ## Install
 
@@ -106,8 +107,9 @@ source SHA-256 and portable-export SHA-256 are distinguished; see
 ## Publication and reuse
 
 See [CITATION.cff](CITATION.cff) for a repository citation; paper authors and DOI
-are not invented. **No software license is granted yet**; see
-[LICENSE_STATUS.md](LICENSE_STATUS.md). Dataset/model licenses are independent.
+are not invented. Original software and associated documentation are licensed
+under [MIT](LICENSE); see [license scope](LICENSE_STATUS.md).
+Dataset/model licenses and third-party rights are independent.
 
 Repository-structure references were inspected on 2026-10-04 and collected in
 [RELATED_REPOSITORIES.md](RELATED_REPOSITORIES.md). No third-party implementation
