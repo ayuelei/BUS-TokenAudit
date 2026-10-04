@@ -1,0 +1,5205 @@
+{
+  "gate": "same-image token-replacement distribution diagnostic",
+  "protocol": "docs/token_intervention_distribution_protocol.md",
+  "model_family": "dino",
+  "cohort": "breast",
+  "seed": 43,
+  "checkpoint": "outputs/dinov2_base_last2_fulltrain_seed43/best_model.pt",
+  "manifest": "manifests/token_distribution_diagnostic_v1/dino_breast.csv",
+  "manifest_sha256": "3677e43709eb40453b6bb2400e6ce7dbd1157532b0100283d0a7ca44b56dcadf",
+  "custom_forward_max_absolute_logit_difference": 0.0,
+  "predictions": [
+    {
+      "key": "case001",
+      "patient_id": "BrEaST@case001",
+      "label": 0,
+      "probabilities": {
+        "original": 0.5390852093696594,
+        "pair0_lesion": 0.3686576187610626,
+        "pair0_background": 0.37422534823417664,
+        "pair1_lesion": 0.4449034333229065,
+        "pair1_background": 0.6363173723220825,
+        "pair2_lesion": 0.6455549001693726,
+        "pair2_background": 0.7201384902000427,
+        "pair3_lesion": 0.4977937936782837,
+        "pair3_background": 0.8345790505409241
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.33909299969673157,
+        "donor_relative_norm_change": 0.2739030718803406,
+        "mean_cosine_distance": 0.345187246799469,
+        "donor_cosine_distance": 0.5141596719622612
+      }
+    },
+    {
+      "key": "case002",
+      "patient_id": "BrEaST@case002",
+      "label": 0,
+      "probabilities": {
+        "original": 0.023746998980641365,
+        "pair0_lesion": 0.15609224140644073,
+        "pair0_background": 0.01673802360892296,
+        "pair1_lesion": 0.14685040712356567,
+        "pair1_background": 0.024944614619016647,
+        "pair2_lesion": 0.17171910405158997,
+        "pair2_background": 0.009237293154001236,
+        "pair3_lesion": 0.18760792911052704,
+        "pair3_background": 0.037129130214452744
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3702426552772522,
+        "donor_relative_norm_change": 0.34876954555511475,
+        "mean_cosine_distance": 0.3768303096294403,
+        "donor_cosine_distance": 0.6080891042947769
+      }
+    },
+    {
+      "key": "case003",
+      "patient_id": "BrEaST@case003",
+      "label": 0,
+      "probabilities": {
+        "original": 0.4532177150249481,
+        "pair0_lesion": 0.7359873056411743,
+        "pair0_background": 0.42786404490470886,
+        "pair1_lesion": 0.6716611385345459,
+        "pair1_background": 0.12638886272907257,
+        "pair2_lesion": 0.7359328269958496,
+        "pair2_background": 0.3781557083129883,
+        "pair3_lesion": 0.6602353453636169,
+        "pair3_background": 0.37260764837265015
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.500351071357727,
+        "donor_relative_norm_change": 0.3130220025777817,
+        "mean_cosine_distance": 0.4972587823867798,
+        "donor_cosine_distance": 0.6253036856651306
+      }
+    },
+    {
+      "key": "case004",
+      "patient_id": "BrEaST@case004",
+      "label": 0,
+      "probabilities": {
+        "original": 0.005859802942723036,
+        "pair0_lesion": 0.00761656928807497,
+        "pair0_background": 0.006853208411484957,
+        "pair1_lesion": 0.007397049572318792,
+        "pair1_background": 0.008100581355392933,
+        "pair2_lesion": 0.006477584596723318,
+        "pair2_background": 0.0019367360509932041,
+        "pair3_lesion": 0.00832733977586031,
+        "pair3_background": 0.006558057852089405
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.22751331329345703,
+        "donor_relative_norm_change": 0.21834946610033512,
+        "mean_cosine_distance": 0.2527111768722534,
+        "donor_cosine_distance": 0.41609276086091995
+      }
+    },
+    {
+      "key": "case005",
+      "patient_id": "BrEaST@case005",
+      "label": 1,
+      "probabilities": {
+        "original": 0.3961085081100464,
+        "pair0_lesion": 0.21915167570114136,
+        "pair0_background": 0.5477407574653625,
+        "pair1_lesion": 0.30071505904197693,
+        "pair1_background": 0.48961248993873596,
+        "pair2_lesion": 0.17633116245269775,
+        "pair2_background": 0.6714276075363159,
+        "pair3_lesion": 0.2684921324253082,
+        "pair3_background": 0.7115852236747742
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.17898398637771606,
+        "donor_relative_norm_change": 0.30557554215192795,
+        "mean_cosine_distance": 0.2221483588218689,
+        "donor_cosine_distance": 0.37438125908374786
+      }
+    },
+    {
+      "key": "case006",
+      "patient_id": "BrEaST@case006",
+      "label": 0,
+      "probabilities": {
+        "original": 0.5043064951896667,
+        "pair0_lesion": 0.7280771732330322,
+        "pair0_background": 0.5528252720832825,
+        "pair1_lesion": 0.7219387888908386,
+        "pair1_background": 0.542247474193573,
+        "pair2_lesion": 0.6968947649002075,
+        "pair2_background": 0.36829912662506104,
+        "pair3_lesion": 0.7768901586532593,
+        "pair3_background": 0.6698346734046936
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.31433138251304626,
+        "donor_relative_norm_change": 0.18566066026687622,
+        "mean_cosine_distance": 0.31855788826942444,
+        "donor_cosine_distance": 0.49948330223560333
+      }
+    },
+    {
+      "key": "case007",
+      "patient_id": "BrEaST@case007",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9631619453430176,
+        "pair0_lesion": 0.6476497054100037,
+        "pair0_background": 0.9386362433433533,
+        "pair1_lesion": 0.5225211381912231,
+        "pair1_background": 0.8394327759742737,
+        "pair2_lesion": 0.48710426688194275,
+        "pair2_background": 0.9506043195724487,
+        "pair3_lesion": 0.8157752752304077,
+        "pair3_background": 0.977712869644165
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1733017861843109,
+        "donor_relative_norm_change": 0.13076276704669,
+        "mean_cosine_distance": 0.17382577061653137,
+        "donor_cosine_distance": 0.3443125858902931
+      }
+    },
+    {
+      "key": "case008",
+      "patient_id": "BrEaST@case008",
+      "label": 1,
+      "probabilities": {
+        "original": 0.8717586994171143,
+        "pair0_lesion": 0.6545713543891907,
+        "pair0_background": 0.8365128040313721,
+        "pair1_lesion": 0.8080910444259644,
+        "pair1_background": 0.7659526467323303,
+        "pair2_lesion": 0.8417275547981262,
+        "pair2_background": 0.7280587553977966,
+        "pair3_lesion": 0.8167352080345154,
+        "pair3_background": 0.8511877655982971
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3158135414123535,
+        "donor_relative_norm_change": 0.2773519866168499,
+        "mean_cosine_distance": 0.3178331255912781,
+        "donor_cosine_distance": 0.49896131455898285
+      }
+    },
+    {
+      "key": "case009",
+      "patient_id": "BrEaST@case009",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7242723703384399,
+        "pair0_lesion": 0.8638339638710022,
+        "pair0_background": 0.7773247957229614,
+        "pair1_lesion": 0.6041415333747864,
+        "pair1_background": 0.2957606613636017,
+        "pair2_lesion": 0.7316044569015503,
+        "pair2_background": 0.49868300557136536,
+        "pair3_lesion": 0.6597415804862976,
+        "pair3_background": 0.5327723622322083
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.12998561561107635,
+        "donor_relative_norm_change": 0.1980207823216915,
+        "mean_cosine_distance": 0.13591662049293518,
+        "donor_cosine_distance": 0.3276444971561432
+      }
+    },
+    {
+      "key": "case010",
+      "patient_id": "BrEaST@case010",
+      "label": 1,
+      "probabilities": {
+        "original": 0.0799412727355957,
+        "pair0_lesion": 0.09478908032178879,
+        "pair0_background": 0.0913086012005806,
+        "pair1_lesion": 0.12811347842216492,
+        "pair1_background": 0.08864892274141312,
+        "pair2_lesion": 0.18106772005558014,
+        "pair2_background": 0.1212962195277214,
+        "pair3_lesion": 0.17167313396930695,
+        "pair3_background": 0.08938716351985931
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2747872471809387,
+        "donor_relative_norm_change": 0.3215952441096306,
+        "mean_cosine_distance": 0.2818642556667328,
+        "donor_cosine_distance": 0.417447529733181
+      }
+    },
+    {
+      "key": "case012",
+      "patient_id": "BrEaST@case012",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9936968684196472,
+        "pair0_lesion": 0.823165237903595,
+        "pair0_background": 0.9930746555328369,
+        "pair1_lesion": 0.7721533179283142,
+        "pair1_background": 0.9829643368721008,
+        "pair2_lesion": 0.7043235898017883,
+        "pair2_background": 0.9867206811904907,
+        "pair3_lesion": 0.7859430909156799,
+        "pair3_background": 0.9935664534568787
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2496623545885086,
+        "donor_relative_norm_change": 0.24363604560494423,
+        "mean_cosine_distance": 0.2553967237472534,
+        "donor_cosine_distance": 0.451356902718544
+      }
+    },
+    {
+      "key": "case013",
+      "patient_id": "BrEaST@case013",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9973738193511963,
+        "pair0_lesion": 0.8164789080619812,
+        "pair0_background": 0.9986874461174011,
+        "pair1_lesion": 0.8760126829147339,
+        "pair1_background": 0.9976975321769714,
+        "pair2_lesion": 0.9170265793800354,
+        "pair2_background": 0.9905746579170227,
+        "pair3_lesion": 0.8813270330429077,
+        "pair3_background": 0.997183084487915
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.12670080363750458,
+        "donor_relative_norm_change": 0.11287958733737469,
+        "mean_cosine_distance": 0.13078142702579498,
+        "donor_cosine_distance": 0.2566252313554287
+      }
+    },
+    {
+      "key": "case014",
+      "patient_id": "BrEaST@case014",
+      "label": 0,
+      "probabilities": {
+        "original": 0.03180139884352684,
+        "pair0_lesion": 0.06375586986541748,
+        "pair0_background": 0.012353367172181606,
+        "pair1_lesion": 0.190802201628685,
+        "pair1_background": 0.028611067682504654,
+        "pair2_lesion": 0.11489615589380264,
+        "pair2_background": 0.013858075253665447,
+        "pair3_lesion": 0.1135900542140007,
+        "pair3_background": 0.009503628127276897
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2408156543970108,
+        "donor_relative_norm_change": 0.35418833792209625,
+        "mean_cosine_distance": 0.26437684893608093,
+        "donor_cosine_distance": 0.5089549869298935
+      }
+    },
+    {
+      "key": "case015",
+      "patient_id": "BrEaST@case015",
+      "label": 0,
+      "probabilities": {
+        "original": 0.11024465411901474,
+        "pair0_lesion": 0.2622421085834503,
+        "pair0_background": 0.176667258143425,
+        "pair1_lesion": 0.17644932866096497,
+        "pair1_background": 0.18605150282382965,
+        "pair2_lesion": 0.1225149929523468,
+        "pair2_background": 0.20334282517433167,
+        "pair3_lesion": 0.16659760475158691,
+        "pair3_background": 0.10046390444040298
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1633623093366623,
+        "donor_relative_norm_change": 0.20352857187390327,
+        "mean_cosine_distance": 0.18665958940982819,
+        "donor_cosine_distance": 0.3443562760949135
+      }
+    },
+    {
+      "key": "case016",
+      "patient_id": "BrEaST@case016",
+      "label": 0,
+      "probabilities": {
+        "original": 0.3636333644390106,
+        "pair0_lesion": 0.29316246509552,
+        "pair0_background": 0.3229157328605652,
+        "pair1_lesion": 0.22439801692962646,
+        "pair1_background": 0.20014671981334686,
+        "pair2_lesion": 0.2035561501979828,
+        "pair2_background": 0.3648102879524231,
+        "pair3_lesion": 0.2617813050746918,
+        "pair3_background": 0.23302975296974182
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.14156794548034668,
+        "donor_relative_norm_change": 0.17631591856479645,
+        "mean_cosine_distance": 0.14585331082344055,
+        "donor_cosine_distance": 0.2782817520201206
+      }
+    },
+    {
+      "key": "case017",
+      "patient_id": "BrEaST@case017",
+      "label": 0,
+      "probabilities": {
+        "original": 0.8362968564033508,
+        "pair0_lesion": 0.6918976306915283,
+        "pair0_background": 0.8012639880180359,
+        "pair1_lesion": 0.6897784471511841,
+        "pair1_background": 0.857914924621582,
+        "pair2_lesion": 0.7426179647445679,
+        "pair2_background": 0.8680031299591064,
+        "pair3_lesion": 0.6761371493339539,
+        "pair3_background": 0.7632476687431335
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.37520748376846313,
+        "donor_relative_norm_change": 0.3419184871017933,
+        "mean_cosine_distance": 0.36304759979248047,
+        "donor_cosine_distance": 0.5650003626942635
+      }
+    },
+    {
+      "key": "case018",
+      "patient_id": "BrEaST@case018",
+      "label": 0,
+      "probabilities": {
+        "original": 0.2635147273540497,
+        "pair0_lesion": 0.6725876331329346,
+        "pair0_background": 0.2748599946498871,
+        "pair1_lesion": 0.6231366991996765,
+        "pair1_background": 0.15721875429153442,
+        "pair2_lesion": 0.6025315523147583,
+        "pair2_background": 0.158207505941391,
+        "pair3_lesion": 0.6581655144691467,
+        "pair3_background": 0.3495294749736786
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.16467875242233276,
+        "donor_relative_norm_change": 0.28444870188832283,
+        "mean_cosine_distance": 0.16246619820594788,
+        "donor_cosine_distance": 0.41872892528772354
+      }
+    },
+    {
+      "key": "case019",
+      "patient_id": "BrEaST@case019",
+      "label": 0,
+      "probabilities": {
+        "original": 0.8288193941116333,
+        "pair0_lesion": 0.7488751411437988,
+        "pair0_background": 0.8436118364334106,
+        "pair1_lesion": 0.7140457034111023,
+        "pair1_background": 0.8618211150169373,
+        "pair2_lesion": 0.719396710395813,
+        "pair2_background": 0.5928152203559875,
+        "pair3_lesion": 0.7727198600769043,
+        "pair3_background": 0.8801477551460266
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3049754202365875,
+        "donor_relative_norm_change": 0.34344838932156563,
+        "mean_cosine_distance": 0.3087345361709595,
+        "donor_cosine_distance": 0.5157522633671761
+      }
+    },
+    {
+      "key": "case020",
+      "patient_id": "BrEaST@case020",
+      "label": 0,
+      "probabilities": {
+        "original": 0.6100547909736633,
+        "pair0_lesion": 0.8548581600189209,
+        "pair0_background": 0.6964939832687378,
+        "pair1_lesion": 0.79612135887146,
+        "pair1_background": 0.6813889741897583,
+        "pair2_lesion": 0.8112630844116211,
+        "pair2_background": 0.45756301283836365,
+        "pair3_lesion": 0.8028078079223633,
+        "pair3_background": 0.6474592685699463
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3526027798652649,
+        "donor_relative_norm_change": 0.2588578723371029,
+        "mean_cosine_distance": 0.34542426466941833,
+        "donor_cosine_distance": 0.5271967872977257
+      }
+    },
+    {
+      "key": "case021",
+      "patient_id": "BrEaST@case021",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7225150465965271,
+        "pair0_lesion": 0.7236770391464233,
+        "pair0_background": 0.7004634737968445,
+        "pair1_lesion": 0.8162071108818054,
+        "pair1_background": 0.7309572696685791,
+        "pair2_lesion": 0.7927485704421997,
+        "pair2_background": 0.636725664138794,
+        "pair3_lesion": 0.805242657661438,
+        "pair3_background": 0.7660619616508484
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2929708957672119,
+        "donor_relative_norm_change": 0.24735849723219872,
+        "mean_cosine_distance": 0.2870935797691345,
+        "donor_cosine_distance": 0.4446510300040245
+      }
+    },
+    {
+      "key": "case022",
+      "patient_id": "BrEaST@case022",
+      "label": 0,
+      "probabilities": {
+        "original": 0.299505352973938,
+        "pair0_lesion": 0.07979338616132736,
+        "pair0_background": 0.37266063690185547,
+        "pair1_lesion": 0.08517797291278839,
+        "pair1_background": 0.3638721704483032,
+        "pair2_lesion": 0.08683032542467117,
+        "pair2_background": 0.31876271963119507,
+        "pair3_lesion": 0.08531197905540466,
+        "pair3_background": 0.2715233862400055
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.25488153100013733,
+        "donor_relative_norm_change": 0.23729366436600685,
+        "mean_cosine_distance": 0.2579444348812103,
+        "donor_cosine_distance": 0.4818139970302582
+      }
+    },
+    {
+      "key": "case023",
+      "patient_id": "BrEaST@case023",
+      "label": 0,
+      "probabilities": {
+        "original": 0.5697693228721619,
+        "pair0_lesion": 0.5966047644615173,
+        "pair0_background": 0.5418565273284912,
+        "pair1_lesion": 0.6010838747024536,
+        "pair1_background": 0.31542354822158813,
+        "pair2_lesion": 0.6303680539131165,
+        "pair2_background": 0.7314317226409912,
+        "pair3_lesion": 0.5695516467094421,
+        "pair3_background": 0.4141756594181061
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2926104664802551,
+        "donor_relative_norm_change": 0.24964413046836853,
+        "mean_cosine_distance": 0.31438013911247253,
+        "donor_cosine_distance": 0.4623066633939743
+      }
+    },
+    {
+      "key": "case024",
+      "patient_id": "BrEaST@case024",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9971389770507812,
+        "pair0_lesion": 0.9867995381355286,
+        "pair0_background": 0.9935317635536194,
+        "pair1_lesion": 0.9901352524757385,
+        "pair1_background": 0.996356725692749,
+        "pair2_lesion": 0.988953709602356,
+        "pair2_background": 0.9957284331321716,
+        "pair3_lesion": 0.9859014749526978,
+        "pair3_background": 0.9956260919570923
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2182026356458664,
+        "donor_relative_norm_change": 0.2241770289838314,
+        "mean_cosine_distance": 0.21667525172233582,
+        "donor_cosine_distance": 0.4362979680299759
+      }
+    },
+    {
+      "key": "case025",
+      "patient_id": "BrEaST@case025",
+      "label": 0,
+      "probabilities": {
+        "original": 0.8595824837684631,
+        "pair0_lesion": 0.8107866644859314,
+        "pair0_background": 0.778658926486969,
+        "pair1_lesion": 0.8684118390083313,
+        "pair1_background": 0.7810882925987244,
+        "pair2_lesion": 0.8264386057853699,
+        "pair2_background": 0.8950198888778687,
+        "pair3_lesion": 0.835686206817627,
+        "pair3_background": 0.9354316592216492
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.33895084261894226,
+        "donor_relative_norm_change": 0.26203618943691254,
+        "mean_cosine_distance": 0.3518078029155731,
+        "donor_cosine_distance": 0.5881186276674271
+      }
+    },
+    {
+      "key": "case026",
+      "patient_id": "BrEaST@case026",
+      "label": 1,
+      "probabilities": {
+        "original": 0.1563272476196289,
+        "pair0_lesion": 0.12441091239452362,
+        "pair0_background": 0.13782981038093567,
+        "pair1_lesion": 0.1413041353225708,
+        "pair1_background": 0.4076184630393982,
+        "pair2_lesion": 0.08810095489025116,
+        "pair2_background": 0.010826156474649906,
+        "pair3_lesion": 0.1303519755601883,
+        "pair3_background": 0.08788517117500305
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1918717920780182,
+        "donor_relative_norm_change": 0.24520597979426384,
+        "mean_cosine_distance": 0.19239439070224762,
+        "donor_cosine_distance": 0.3741840645670891
+      }
+    },
+    {
+      "key": "case027",
+      "patient_id": "BrEaST@case027",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9965909719467163,
+        "pair0_lesion": 0.948961079120636,
+        "pair0_background": 0.9900784492492676,
+        "pair1_lesion": 0.853318989276886,
+        "pair1_background": 0.9814549088478088,
+        "pair2_lesion": 0.8707227110862732,
+        "pair2_background": 0.9851934313774109,
+        "pair3_lesion": 0.9718917012214661,
+        "pair3_background": 0.993160605430603
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.17331476509571075,
+        "donor_relative_norm_change": 0.21039557084441185,
+        "mean_cosine_distance": 0.1715131253004074,
+        "donor_cosine_distance": 0.3668215349316597
+      }
+    },
+    {
+      "key": "case028",
+      "patient_id": "BrEaST@case028",
+      "label": 0,
+      "probabilities": {
+        "original": 0.5468577742576599,
+        "pair0_lesion": 0.943760335445404,
+        "pair0_background": 0.3652215600013733,
+        "pair1_lesion": 0.9536203145980835,
+        "pair1_background": 0.40376418828964233,
+        "pair2_lesion": 0.9368168115615845,
+        "pair2_background": 0.5655685067176819,
+        "pair3_lesion": 0.9356418251991272,
+        "pair3_background": 0.520335853099823
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.23222897946834564,
+        "donor_relative_norm_change": 0.22487641870975494,
+        "mean_cosine_distance": 0.24114812910556793,
+        "donor_cosine_distance": 0.4481295719742775
+      }
+    },
+    {
+      "key": "case029",
+      "patient_id": "BrEaST@case029",
+      "label": 0,
+      "probabilities": {
+        "original": 0.5120840072631836,
+        "pair0_lesion": 0.9085428714752197,
+        "pair0_background": 0.8270005583763123,
+        "pair1_lesion": 0.8753291964530945,
+        "pair1_background": 0.49132516980171204,
+        "pair2_lesion": 0.8389381766319275,
+        "pair2_background": 0.40701115131378174,
+        "pair3_lesion": 0.9242246150970459,
+        "pair3_background": 0.6232008934020996
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.28441134095191956,
+        "donor_relative_norm_change": 0.15351732447743416,
+        "mean_cosine_distance": 0.2849109172821045,
+        "donor_cosine_distance": 0.4973204508423805
+      }
+    },
+    {
+      "key": "case030",
+      "patient_id": "BrEaST@case030",
+      "label": 0,
+      "probabilities": {
+        "original": 0.8747832775115967,
+        "pair0_lesion": 0.9737009406089783,
+        "pair0_background": 0.9093005061149597,
+        "pair1_lesion": 0.9584246873855591,
+        "pair1_background": 0.7959377765655518,
+        "pair2_lesion": 0.9691087007522583,
+        "pair2_background": 0.8369815945625305,
+        "pair3_lesion": 0.9708922505378723,
+        "pair3_background": 0.882402241230011
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.25281187891960144,
+        "donor_relative_norm_change": 0.20536555349826813,
+        "mean_cosine_distance": 0.25307154655456543,
+        "donor_cosine_distance": 0.4646022617816925
+      }
+    },
+    {
+      "key": "case031",
+      "patient_id": "BrEaST@case031",
+      "label": 0,
+      "probabilities": {
+        "original": 0.4314146637916565,
+        "pair0_lesion": 0.2556512951850891,
+        "pair0_background": 0.37039586901664734,
+        "pair1_lesion": 0.20744828879833221,
+        "pair1_background": 0.3573514223098755,
+        "pair2_lesion": 0.2766416072845459,
+        "pair2_background": 0.4401281177997589,
+        "pair3_lesion": 0.23004783689975739,
+        "pair3_background": 0.3664642572402954
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2183225005865097,
+        "donor_relative_norm_change": 0.21458978578448296,
+        "mean_cosine_distance": 0.2278246134519577,
+        "donor_cosine_distance": 0.39885562658309937
+      }
+    },
+    {
+      "key": "case032",
+      "patient_id": "BrEaST@case032",
+      "label": 1,
+      "probabilities": {
+        "original": 0.8561533093452454,
+        "pair0_lesion": 0.8033487200737,
+        "pair0_background": 0.8750683069229126,
+        "pair1_lesion": 0.8132674098014832,
+        "pair1_background": 0.7630775570869446,
+        "pair2_lesion": 0.8108177185058594,
+        "pair2_background": 0.7311012744903564,
+        "pair3_lesion": 0.8039760589599609,
+        "pair3_background": 0.8679015040397644
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.17974117398262024,
+        "donor_relative_norm_change": 0.2370329424738884,
+        "mean_cosine_distance": 0.18190231919288635,
+        "donor_cosine_distance": 0.43330956250429153
+      }
+    },
+    {
+      "key": "case033",
+      "patient_id": "BrEaST@case033",
+      "label": 0,
+      "probabilities": {
+        "original": 0.827564001083374,
+        "pair0_lesion": 0.8466467261314392,
+        "pair0_background": 0.8362633585929871,
+        "pair1_lesion": 0.8431960940361023,
+        "pair1_background": 0.733816385269165,
+        "pair2_lesion": 0.8552463054656982,
+        "pair2_background": 0.8866528868675232,
+        "pair3_lesion": 0.8408244848251343,
+        "pair3_background": 0.8513939380645752
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.4939657747745514,
+        "donor_relative_norm_change": 0.24986130371689796,
+        "mean_cosine_distance": 0.49851152300834656,
+        "donor_cosine_distance": 0.6347610652446747
+      }
+    },
+    {
+      "key": "case034",
+      "patient_id": "BrEaST@case034",
+      "label": 1,
+      "probabilities": {
+        "original": 0.533017635345459,
+        "pair0_lesion": 0.5914438962936401,
+        "pair0_background": 0.6092329025268555,
+        "pair1_lesion": 0.5569022297859192,
+        "pair1_background": 0.39243122935295105,
+        "pair2_lesion": 0.5812532901763916,
+        "pair2_background": 0.4631205201148987,
+        "pair3_lesion": 0.5459812879562378,
+        "pair3_background": 0.44727033376693726
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2688193619251251,
+        "donor_relative_norm_change": 0.37917371094226837,
+        "mean_cosine_distance": 0.2724349796772003,
+        "donor_cosine_distance": 0.5315675884485245
+      }
+    },
+    {
+      "key": "case035",
+      "patient_id": "BrEaST@case035",
+      "label": 1,
+      "probabilities": {
+        "original": 0.8535439968109131,
+        "pair0_lesion": 0.6623451709747314,
+        "pair0_background": 0.720504641532898,
+        "pair1_lesion": 0.7342691421508789,
+        "pair1_background": 0.8446358442306519,
+        "pair2_lesion": 0.6848640441894531,
+        "pair2_background": 0.6417476534843445,
+        "pair3_lesion": 0.6558374166488647,
+        "pair3_background": 0.7977198362350464
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.20609787106513977,
+        "donor_relative_norm_change": 0.13446710258722305,
+        "mean_cosine_distance": 0.20999786257743835,
+        "donor_cosine_distance": 0.3778574839234352
+      }
+    },
+    {
+      "key": "case036",
+      "patient_id": "BrEaST@case036",
+      "label": 0,
+      "probabilities": {
+        "original": 0.003686134470626712,
+        "pair0_lesion": 0.003607426770031452,
+        "pair0_background": 0.005245189648121595,
+        "pair1_lesion": 0.002272853860631585,
+        "pair1_background": 0.0053388988599181175,
+        "pair2_lesion": 0.004293947480618954,
+        "pair2_background": 0.02244953252375126,
+        "pair3_lesion": 0.0034870910458266735,
+        "pair3_background": 0.002798275323584676
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2153840959072113,
+        "donor_relative_norm_change": 0.17458747699856758,
+        "mean_cosine_distance": 0.21703054010868073,
+        "donor_cosine_distance": 0.37940217554569244
+      }
+    },
+    {
+      "key": "case037",
+      "patient_id": "BrEaST@case037",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9936362504959106,
+        "pair0_lesion": 0.9923018217086792,
+        "pair0_background": 0.9976977705955505,
+        "pair1_lesion": 0.9812326431274414,
+        "pair1_background": 0.991916835308075,
+        "pair2_lesion": 0.9959374666213989,
+        "pair2_background": 0.9972090125083923,
+        "pair3_lesion": 0.9872546792030334,
+        "pair3_background": 0.9944093823432922
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.35889413952827454,
+        "donor_relative_norm_change": 0.228154044598341,
+        "mean_cosine_distance": 0.3737795948982239,
+        "donor_cosine_distance": 0.5709300488233566
+      }
+    },
+    {
+      "key": "case038",
+      "patient_id": "BrEaST@case038",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7786501049995422,
+        "pair0_lesion": 0.8540878295898438,
+        "pair0_background": 0.8085170984268188,
+        "pair1_lesion": 0.8199630379676819,
+        "pair1_background": 0.5108121633529663,
+        "pair2_lesion": 0.865878701210022,
+        "pair2_background": 0.7203728556632996,
+        "pair3_lesion": 0.8421248197555542,
+        "pair3_background": 0.7246547341346741
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3506854772567749,
+        "donor_relative_norm_change": 0.2577000819146633,
+        "mean_cosine_distance": 0.3525274991989136,
+        "donor_cosine_distance": 0.48674020171165466
+      }
+    },
+    {
+      "key": "case039",
+      "patient_id": "BrEaST@case039",
+      "label": 0,
+      "probabilities": {
+        "original": 0.8722898364067078,
+        "pair0_lesion": 0.7407817244529724,
+        "pair0_background": 0.8523212671279907,
+        "pair1_lesion": 0.6710518002510071,
+        "pair1_background": 0.7217271327972412,
+        "pair2_lesion": 0.739804208278656,
+        "pair2_background": 0.9332279562950134,
+        "pair3_lesion": 0.8067611455917358,
+        "pair3_background": 0.8754631876945496
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2614656090736389,
+        "donor_relative_norm_change": 0.1614946648478508,
+        "mean_cosine_distance": 0.26922494173049927,
+        "donor_cosine_distance": 0.4050743356347084
+      }
+    },
+    {
+      "key": "case040",
+      "patient_id": "BrEaST@case040",
+      "label": 0,
+      "probabilities": {
+        "original": 0.8024026155471802,
+        "pair0_lesion": 0.909275233745575,
+        "pair0_background": 0.798854410648346,
+        "pair1_lesion": 0.9054312705993652,
+        "pair1_background": 0.7617902755737305,
+        "pair2_lesion": 0.876292884349823,
+        "pair2_background": 0.7996447682380676,
+        "pair3_lesion": 0.88480144739151,
+        "pair3_background": 0.7515600323677063
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.38780784606933594,
+        "donor_relative_norm_change": 0.20742620900273323,
+        "mean_cosine_distance": 0.3877592980861664,
+        "donor_cosine_distance": 0.5337621122598648
+      }
+    },
+    {
+      "key": "case041",
+      "patient_id": "BrEaST@case041",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9751847982406616,
+        "pair0_lesion": 0.964848518371582,
+        "pair0_background": 0.9689415097236633,
+        "pair1_lesion": 0.9512397646903992,
+        "pair1_background": 0.8334063291549683,
+        "pair2_lesion": 0.9624838829040527,
+        "pair2_background": 0.9537255764007568,
+        "pair3_lesion": 0.962202250957489,
+        "pair3_background": 0.9896396398544312
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.31210461258888245,
+        "donor_relative_norm_change": 0.15837455913424492,
+        "mean_cosine_distance": 0.31101593375205994,
+        "donor_cosine_distance": 0.5132719501852989
+      }
+    },
+    {
+      "key": "case042",
+      "patient_id": "BrEaST@case042",
+      "label": 0,
+      "probabilities": {
+        "original": 0.3559032082557678,
+        "pair0_lesion": 0.41334569454193115,
+        "pair0_background": 0.2465066760778427,
+        "pair1_lesion": 0.6370599269866943,
+        "pair1_background": 0.46453019976615906,
+        "pair2_lesion": 0.4624413251876831,
+        "pair2_background": 0.12052945792675018,
+        "pair3_lesion": 0.5418317914009094,
+        "pair3_background": 0.40973061323165894
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3179413974285126,
+        "donor_relative_norm_change": 0.1493973545730114,
+        "mean_cosine_distance": 0.33601152896881104,
+        "donor_cosine_distance": 0.5077274590730667
+      }
+    },
+    {
+      "key": "case043",
+      "patient_id": "BrEaST@case043",
+      "label": 0,
+      "probabilities": {
+        "original": 0.03926389664411545,
+        "pair0_lesion": 0.012489182874560356,
+        "pair0_background": 0.04596097022294998,
+        "pair1_lesion": 0.025735026225447655,
+        "pair1_background": 0.021647876128554344,
+        "pair2_lesion": 0.026214413344860077,
+        "pair2_background": 0.0876888781785965,
+        "pair3_lesion": 0.03226534649729729,
+        "pair3_background": 0.05211220681667328
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1847960501909256,
+        "donor_relative_norm_change": 0.16067805141210556,
+        "mean_cosine_distance": 0.1837090253829956,
+        "donor_cosine_distance": 0.3421405926346779
+      }
+    },
+    {
+      "key": "case044",
+      "patient_id": "BrEaST@case044",
+      "label": 0,
+      "probabilities": {
+        "original": 0.21077904105186462,
+        "pair0_lesion": 0.2491590529680252,
+        "pair0_background": 0.18488894402980804,
+        "pair1_lesion": 0.2842930853366852,
+        "pair1_background": 0.19067905843257904,
+        "pair2_lesion": 0.29685768485069275,
+        "pair2_background": 0.230364590883255,
+        "pair3_lesion": 0.3640752136707306,
+        "pair3_background": 0.2939661741256714
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2894839942455292,
+        "donor_relative_norm_change": 0.21748686581850052,
+        "mean_cosine_distance": 0.2971538305282593,
+        "donor_cosine_distance": 0.5380816906690598
+      }
+    },
+    {
+      "key": "case046",
+      "patient_id": "BrEaST@case046",
+      "label": 1,
+      "probabilities": {
+        "original": 0.33813023567199707,
+        "pair0_lesion": 0.3542580306529999,
+        "pair0_background": 0.12486513704061508,
+        "pair1_lesion": 0.4944654405117035,
+        "pair1_background": 0.334636390209198,
+        "pair2_lesion": 0.44231337308883667,
+        "pair2_background": 0.040287066251039505,
+        "pair3_lesion": 0.5788753628730774,
+        "pair3_background": 0.1438916176557541
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.15112635493278503,
+        "donor_relative_norm_change": 0.10692178085446358,
+        "mean_cosine_distance": 0.1466440111398697,
+        "donor_cosine_distance": 0.26277854666113853
+      }
+    },
+    {
+      "key": "case047",
+      "patient_id": "BrEaST@case047",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9571962952613831,
+        "pair0_lesion": 0.7548784613609314,
+        "pair0_background": 0.9405984878540039,
+        "pair1_lesion": 0.8637018799781799,
+        "pair1_background": 0.8173285126686096,
+        "pair2_lesion": 0.853001058101654,
+        "pair2_background": 0.9562583565711975,
+        "pair3_lesion": 0.8523086905479431,
+        "pair3_background": 0.9533988833427429
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.15849027037620544,
+        "donor_relative_norm_change": 0.18251128494739532,
+        "mean_cosine_distance": 0.15751217305660248,
+        "donor_cosine_distance": 0.3591846898198128
+      }
+    },
+    {
+      "key": "case048",
+      "patient_id": "BrEaST@case048",
+      "label": 0,
+      "probabilities": {
+        "original": 0.070731520652771,
+        "pair0_lesion": 0.32199904322624207,
+        "pair0_background": 0.07596109807491302,
+        "pair1_lesion": 0.209635391831398,
+        "pair1_background": 0.10720782727003098,
+        "pair2_lesion": 0.3059898614883423,
+        "pair2_background": 0.04998788610100746,
+        "pair3_lesion": 0.2510720491409302,
+        "pair3_background": 0.053306207060813904
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1843148022890091,
+        "donor_relative_norm_change": 0.15942015126347542,
+        "mean_cosine_distance": 0.19173116981983185,
+        "donor_cosine_distance": 0.35650718957185745
+      }
+    },
+    {
+      "key": "case049",
+      "patient_id": "BrEaST@case049",
+      "label": 0,
+      "probabilities": {
+        "original": 0.31378957629203796,
+        "pair0_lesion": 0.7800942063331604,
+        "pair0_background": 0.20182682573795319,
+        "pair1_lesion": 0.7178927063941956,
+        "pair1_background": 0.29707008600234985,
+        "pair2_lesion": 0.7440335154533386,
+        "pair2_background": 0.2845088243484497,
+        "pair3_lesion": 0.7362392544746399,
+        "pair3_background": 0.27048349380493164
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.39127281308174133,
+        "donor_relative_norm_change": 0.21652569994330406,
+        "mean_cosine_distance": 0.4004445970058441,
+        "donor_cosine_distance": 0.5650352090597153
+      }
+    },
+    {
+      "key": "case050",
+      "patient_id": "BrEaST@case050",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9778147339820862,
+        "pair0_lesion": 0.899758517742157,
+        "pair0_background": 0.9779660105705261,
+        "pair1_lesion": 0.9136508107185364,
+        "pair1_background": 0.9751272201538086,
+        "pair2_lesion": 0.8967632055282593,
+        "pair2_background": 0.9756481051445007,
+        "pair3_lesion": 0.8742918372154236,
+        "pair3_background": 0.9757497310638428
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.26573583483695984,
+        "donor_relative_norm_change": 0.22065332531929016,
+        "mean_cosine_distance": 0.27560991048812866,
+        "donor_cosine_distance": 0.41541875898838043
+      }
+    },
+    {
+      "key": "case051",
+      "patient_id": "BrEaST@case051",
+      "label": 0,
+      "probabilities": {
+        "original": 0.14555180072784424,
+        "pair0_lesion": 0.010284049436450005,
+        "pair0_background": 0.07821144908666611,
+        "pair1_lesion": 0.01209338754415512,
+        "pair1_background": 0.2836913764476776,
+        "pair2_lesion": 0.009452277794480324,
+        "pair2_background": 0.17808663845062256,
+        "pair3_lesion": 0.013338540680706501,
+        "pair3_background": 0.1621311753988266
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.38151150941848755,
+        "donor_relative_norm_change": 0.38575227558612823,
+        "mean_cosine_distance": 0.39435872435569763,
+        "donor_cosine_distance": 0.5944623947143555
+      }
+    },
+    {
+      "key": "case052",
+      "patient_id": "BrEaST@case052",
+      "label": 0,
+      "probabilities": {
+        "original": 0.8992759585380554,
+        "pair0_lesion": 0.5637605786323547,
+        "pair0_background": 0.7422937750816345,
+        "pair1_lesion": 0.6080584526062012,
+        "pair1_background": 0.9379721879959106,
+        "pair2_lesion": 0.39961788058280945,
+        "pair2_background": 0.9263492822647095,
+        "pair3_lesion": 0.5990957617759705,
+        "pair3_background": 0.7137835025787354
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2818831205368042,
+        "donor_relative_norm_change": 0.15745308995246887,
+        "mean_cosine_distance": 0.2857934832572937,
+        "donor_cosine_distance": 0.4730988070368767
+      }
+    },
+    {
+      "key": "case053",
+      "patient_id": "BrEaST@case053",
+      "label": 1,
+      "probabilities": {
+        "original": 0.888651430606842,
+        "pair0_lesion": 0.6509069204330444,
+        "pair0_background": 0.878603994846344,
+        "pair1_lesion": 0.6630376577377319,
+        "pair1_background": 0.8062250018119812,
+        "pair2_lesion": 0.601773738861084,
+        "pair2_background": 0.891474723815918,
+        "pair3_lesion": 0.6531604528427124,
+        "pair3_background": 0.8145182132720947
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.22300352156162262,
+        "donor_relative_norm_change": 0.24225887656211853,
+        "mean_cosine_distance": 0.22928166389465332,
+        "donor_cosine_distance": 0.4422176256775856
+      }
+    },
+    {
+      "key": "case054",
+      "patient_id": "BrEaST@case054",
+      "label": 0,
+      "probabilities": {
+        "original": 0.8232513070106506,
+        "pair0_lesion": 0.6561809182167053,
+        "pair0_background": 0.7211239337921143,
+        "pair1_lesion": 0.7601088881492615,
+        "pair1_background": 0.8323602080345154,
+        "pair2_lesion": 0.7293069362640381,
+        "pair2_background": 0.7720049619674683,
+        "pair3_lesion": 0.7547507286071777,
+        "pair3_background": 0.8368273973464966
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2897384762763977,
+        "donor_relative_norm_change": 0.2525998130440712,
+        "mean_cosine_distance": 0.2941015958786011,
+        "donor_cosine_distance": 0.49832262098789215
+      }
+    },
+    {
+      "key": "case055",
+      "patient_id": "BrEaST@case055",
+      "label": 1,
+      "probabilities": {
+        "original": 0.6282047629356384,
+        "pair0_lesion": 0.5410944819450378,
+        "pair0_background": 0.683217465877533,
+        "pair1_lesion": 0.6153132319450378,
+        "pair1_background": 0.7323576807975769,
+        "pair2_lesion": 0.5816085338592529,
+        "pair2_background": 0.6580244302749634,
+        "pair3_lesion": 0.561177670955658,
+        "pair3_background": 0.6875509023666382
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.24513016641139984,
+        "donor_relative_norm_change": 0.09797010757029057,
+        "mean_cosine_distance": 0.25737884640693665,
+        "donor_cosine_distance": 0.3885955363512039
+      }
+    },
+    {
+      "key": "case056",
+      "patient_id": "BrEaST@case056",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9251652956008911,
+        "pair0_lesion": 0.928187906742096,
+        "pair0_background": 0.9285376667976379,
+        "pair1_lesion": 0.8178862929344177,
+        "pair1_background": 0.8869861960411072,
+        "pair2_lesion": 0.814568281173706,
+        "pair2_background": 0.46557724475860596,
+        "pair3_lesion": 0.9226856827735901,
+        "pair3_background": 0.9399274587631226
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1739584356546402,
+        "donor_relative_norm_change": 0.27840177714824677,
+        "mean_cosine_distance": 0.1909809708595276,
+        "donor_cosine_distance": 0.31601838022470474
+      }
+    },
+    {
+      "key": "case057",
+      "patient_id": "BrEaST@case057",
+      "label": 0,
+      "probabilities": {
+        "original": 0.3421769142150879,
+        "pair0_lesion": 0.6778454184532166,
+        "pair0_background": 0.34827160835266113,
+        "pair1_lesion": 0.7045961618423462,
+        "pair1_background": 0.3219848573207855,
+        "pair2_lesion": 0.6821697354316711,
+        "pair2_background": 0.36594048142433167,
+        "pair3_lesion": 0.7027320265769958,
+        "pair3_background": 0.38266199827194214
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.4671277403831482,
+        "donor_relative_norm_change": 0.28705380111932755,
+        "mean_cosine_distance": 0.4700431823730469,
+        "donor_cosine_distance": 0.6083455830812454
+      }
+    },
+    {
+      "key": "case058",
+      "patient_id": "BrEaST@case058",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9396921396255493,
+        "pair0_lesion": 0.881725549697876,
+        "pair0_background": 0.964584231376648,
+        "pair1_lesion": 0.7308018803596497,
+        "pair1_background": 0.9313225150108337,
+        "pair2_lesion": 0.8387293815612793,
+        "pair2_background": 0.9569928646087646,
+        "pair3_lesion": 0.8266206979751587,
+        "pair3_background": 0.8939671516418457
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3482753038406372,
+        "donor_relative_norm_change": 0.22397201508283615,
+        "mean_cosine_distance": 0.3598126769065857,
+        "donor_cosine_distance": 0.5341642647981644
+      }
+    },
+    {
+      "key": "case059",
+      "patient_id": "BrEaST@case059",
+      "label": 0,
+      "probabilities": {
+        "original": 0.5755348205566406,
+        "pair0_lesion": 0.6993489265441895,
+        "pair0_background": 0.44468432664871216,
+        "pair1_lesion": 0.6799017786979675,
+        "pair1_background": 0.3723331093788147,
+        "pair2_lesion": 0.7307138442993164,
+        "pair2_background": 0.3455895781517029,
+        "pair3_lesion": 0.6828738451004028,
+        "pair3_background": 0.568087100982666
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3427238464355469,
+        "donor_relative_norm_change": 0.2538730874657631,
+        "mean_cosine_distance": 0.35295119881629944,
+        "donor_cosine_distance": 0.5216923505067825
+      }
+    },
+    {
+      "key": "case060",
+      "patient_id": "BrEaST@case060",
+      "label": 1,
+      "probabilities": {
+        "original": 0.15628883242607117,
+        "pair0_lesion": 0.232283815741539,
+        "pair0_background": 0.1123412624001503,
+        "pair1_lesion": 0.2661685049533844,
+        "pair1_background": 0.1732145994901657,
+        "pair2_lesion": 0.27704909443855286,
+        "pair2_background": 0.30739670991897583,
+        "pair3_lesion": 0.25961244106292725,
+        "pair3_background": 0.1167541891336441
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1449473649263382,
+        "donor_relative_norm_change": 0.21415038406848907,
+        "mean_cosine_distance": 0.15822212398052216,
+        "donor_cosine_distance": 0.35100923478603363
+      }
+    },
+    {
+      "key": "case062",
+      "patient_id": "BrEaST@case062",
+      "label": 0,
+      "probabilities": {
+        "original": 0.25515273213386536,
+        "pair0_lesion": 0.3325400650501251,
+        "pair0_background": 0.3475491404533386,
+        "pair1_lesion": 0.2634429335594177,
+        "pair1_background": 0.18278449773788452,
+        "pair2_lesion": 0.2939997911453247,
+        "pair2_background": 0.19851996004581451,
+        "pair3_lesion": 0.31368210911750793,
+        "pair3_background": 0.27648067474365234
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.10773765295743942,
+        "donor_relative_norm_change": 0.1323789469897747,
+        "mean_cosine_distance": 0.10599854588508606,
+        "donor_cosine_distance": 0.2637861408293247
+      }
+    },
+    {
+      "key": "case063",
+      "patient_id": "BrEaST@case063",
+      "label": 1,
+      "probabilities": {
+        "original": 0.6133221983909607,
+        "pair0_lesion": 0.43238505721092224,
+        "pair0_background": 0.4710122346878052,
+        "pair1_lesion": 0.4412437677383423,
+        "pair1_background": 0.7017208933830261,
+        "pair2_lesion": 0.5350465178489685,
+        "pair2_background": 0.4562695324420929,
+        "pair3_lesion": 0.43630093336105347,
+        "pair3_background": 0.43928107619285583
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3644925057888031,
+        "donor_relative_norm_change": 0.2716051824390888,
+        "mean_cosine_distance": 0.37707552313804626,
+        "donor_cosine_distance": 0.5396821200847626
+      }
+    },
+    {
+      "key": "case064",
+      "patient_id": "BrEaST@case064",
+      "label": 0,
+      "probabilities": {
+        "original": 0.06720579415559769,
+        "pair0_lesion": 0.32176902890205383,
+        "pair0_background": 0.07043325155973434,
+        "pair1_lesion": 0.2967648506164551,
+        "pair1_background": 0.03427357226610184,
+        "pair2_lesion": 0.21625563502311707,
+        "pair2_background": 0.05382588505744934,
+        "pair3_lesion": 0.26577019691467285,
+        "pair3_background": 0.038736727088689804
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.46661481261253357,
+        "donor_relative_norm_change": 0.2644406370818615,
+        "mean_cosine_distance": 0.46580106019973755,
+        "donor_cosine_distance": 0.608977809548378
+      }
+    },
+    {
+      "key": "case065",
+      "patient_id": "BrEaST@case065",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7085439562797546,
+        "pair0_lesion": 0.7469446063041687,
+        "pair0_background": 0.6830002665519714,
+        "pair1_lesion": 0.7924850583076477,
+        "pair1_background": 0.6076458692550659,
+        "pair2_lesion": 0.7675837278366089,
+        "pair2_background": 0.7658476233482361,
+        "pair3_lesion": 0.7435617446899414,
+        "pair3_background": 0.6161108613014221
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3367844521999359,
+        "donor_relative_norm_change": 0.21191778406500816,
+        "mean_cosine_distance": 0.3371603488922119,
+        "donor_cosine_distance": 0.5144618526101112
+      }
+    },
+    {
+      "key": "case066",
+      "patient_id": "BrEaST@case066",
+      "label": 1,
+      "probabilities": {
+        "original": 0.952344536781311,
+        "pair0_lesion": 0.6557672023773193,
+        "pair0_background": 0.9413098692893982,
+        "pair1_lesion": 0.6899482011795044,
+        "pair1_background": 0.9352900385856628,
+        "pair2_lesion": 0.7538988590240479,
+        "pair2_background": 0.9732134938240051,
+        "pair3_lesion": 0.650955855846405,
+        "pair3_background": 0.9277873635292053
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.298800528049469,
+        "donor_relative_norm_change": 0.23148594237864017,
+        "mean_cosine_distance": 0.3084559440612793,
+        "donor_cosine_distance": 0.5379006788134575
+      }
+    },
+    {
+      "key": "case067",
+      "patient_id": "BrEaST@case067",
+      "label": 1,
+      "probabilities": {
+        "original": 0.07331544905900955,
+        "pair0_lesion": 0.1717829555273056,
+        "pair0_background": 0.09319715946912766,
+        "pair1_lesion": 0.13334496319293976,
+        "pair1_background": 0.24774602055549622,
+        "pair2_lesion": 0.1423405557870865,
+        "pair2_background": 0.16194787621498108,
+        "pair3_lesion": 0.11735831946134567,
+        "pair3_background": 0.04360167309641838
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2294818013906479,
+        "donor_relative_norm_change": 0.16665753349661827,
+        "mean_cosine_distance": 0.23504090309143066,
+        "donor_cosine_distance": 0.3886662572622299
+      }
+    },
+    {
+      "key": "case068",
+      "patient_id": "BrEaST@case068",
+      "label": 0,
+      "probabilities": {
+        "original": 0.0025697422679513693,
+        "pair0_lesion": 0.006359546910971403,
+        "pair0_background": 0.002824511146172881,
+        "pair1_lesion": 0.010845465585589409,
+        "pair1_background": 0.003148845862597227,
+        "pair2_lesion": 0.010732422582805157,
+        "pair2_background": 0.004506572149693966,
+        "pair3_lesion": 0.007473446894437075,
+        "pair3_background": 0.002014551078900695
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.16141042113304138,
+        "donor_relative_norm_change": 0.14794756472110748,
+        "mean_cosine_distance": 0.16923440992832184,
+        "donor_cosine_distance": 0.2661342993378639
+      }
+    },
+    {
+      "key": "case069",
+      "patient_id": "BrEaST@case069",
+      "label": 0,
+      "probabilities": {
+        "original": 0.10841235518455505,
+        "pair0_lesion": 0.14568129181861877,
+        "pair0_background": 0.07379556447267532,
+        "pair1_lesion": 0.10332083702087402,
+        "pair1_background": 0.06994591653347015,
+        "pair2_lesion": 0.11466807872056961,
+        "pair2_background": 0.07723734527826309,
+        "pair3_lesion": 0.12438179552555084,
+        "pair3_background": 0.05953880771994591
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2668331265449524,
+        "donor_relative_norm_change": 0.21268409863114357,
+        "mean_cosine_distance": 0.2732897698879242,
+        "donor_cosine_distance": 0.5392510294914246
+      }
+    },
+    {
+      "key": "case070",
+      "patient_id": "BrEaST@case070",
+      "label": 0,
+      "probabilities": {
+        "original": 0.8747974634170532,
+        "pair0_lesion": 0.6218189597129822,
+        "pair0_background": 0.8583489060401917,
+        "pair1_lesion": 0.539550244808197,
+        "pair1_background": 0.5989198088645935,
+        "pair2_lesion": 0.5899547338485718,
+        "pair2_background": 0.8357095718383789,
+        "pair3_lesion": 0.5361751317977905,
+        "pair3_background": 0.8683555126190186
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2634701430797577,
+        "donor_relative_norm_change": 0.2974126823246479,
+        "mean_cosine_distance": 0.2673066258430481,
+        "donor_cosine_distance": 0.49814705550670624
+      }
+    },
+    {
+      "key": "case071",
+      "patient_id": "BrEaST@case071",
+      "label": 0,
+      "probabilities": {
+        "original": 0.033817969262599945,
+        "pair0_lesion": 0.052778445184230804,
+        "pair0_background": 0.017696676775813103,
+        "pair1_lesion": 0.04615611582994461,
+        "pair1_background": 0.02604486234486103,
+        "pair2_lesion": 0.03407974913716316,
+        "pair2_background": 0.028497885912656784,
+        "pair3_lesion": 0.05712897330522537,
+        "pair3_background": 0.01458741631358862
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.22486579418182373,
+        "donor_relative_norm_change": 0.1600041687488556,
+        "mean_cosine_distance": 0.23706845939159393,
+        "donor_cosine_distance": 0.36107975244522095
+      }
+    },
+    {
+      "key": "case072",
+      "patient_id": "BrEaST@case072",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9864778518676758,
+        "pair0_lesion": 0.8966666460037231,
+        "pair0_background": 0.993791401386261,
+        "pair1_lesion": 0.885392963886261,
+        "pair1_background": 0.9863130450248718,
+        "pair2_lesion": 0.945097804069519,
+        "pair2_background": 0.9915130734443665,
+        "pair3_lesion": 0.9355764985084534,
+        "pair3_background": 0.9932350516319275
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.25061100721359253,
+        "donor_relative_norm_change": 0.34502141177654266,
+        "mean_cosine_distance": 0.25250592827796936,
+        "donor_cosine_distance": 0.5343589931726456
+      }
+    },
+    {
+      "key": "case073",
+      "patient_id": "BrEaST@case073",
+      "label": 0,
+      "probabilities": {
+        "original": 0.6322306990623474,
+        "pair0_lesion": 0.8736949563026428,
+        "pair0_background": 0.767406165599823,
+        "pair1_lesion": 0.8719690442085266,
+        "pair1_background": 0.7523560523986816,
+        "pair2_lesion": 0.7673326730728149,
+        "pair2_background": 0.6611130237579346,
+        "pair3_lesion": 0.9232203364372253,
+        "pair3_background": 0.703324019908905
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2300741970539093,
+        "donor_relative_norm_change": 0.2516297176480293,
+        "mean_cosine_distance": 0.23869146406650543,
+        "donor_cosine_distance": 0.3948211446404457
+      }
+    },
+    {
+      "key": "case074",
+      "patient_id": "BrEaST@case074",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9572184681892395,
+        "pair0_lesion": 0.9673318266868591,
+        "pair0_background": 0.8762162923812866,
+        "pair1_lesion": 0.9610850811004639,
+        "pair1_background": 0.9706441760063171,
+        "pair2_lesion": 0.949824333190918,
+        "pair2_background": 0.93272864818573,
+        "pair3_lesion": 0.9727025032043457,
+        "pair3_background": 0.9625003337860107
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2978450059890747,
+        "donor_relative_norm_change": 0.12227750010788441,
+        "mean_cosine_distance": 0.3024241626262665,
+        "donor_cosine_distance": 0.45115718990564346
+      }
+    },
+    {
+      "key": "case075",
+      "patient_id": "BrEaST@case075",
+      "label": 1,
+      "probabilities": {
+        "original": 0.8166934251785278,
+        "pair0_lesion": 0.8424094319343567,
+        "pair0_background": 0.7838203310966492,
+        "pair1_lesion": 0.8278812170028687,
+        "pair1_background": 0.645474374294281,
+        "pair2_lesion": 0.8350578546524048,
+        "pair2_background": 0.8357440829277039,
+        "pair3_lesion": 0.8368564248085022,
+        "pair3_background": 0.8205304741859436
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2673547863960266,
+        "donor_relative_norm_change": 0.20894213765859604,
+        "mean_cosine_distance": 0.286423921585083,
+        "donor_cosine_distance": 0.4059375673532486
+      }
+    },
+    {
+      "key": "case076",
+      "patient_id": "BrEaST@case076",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9043500423431396,
+        "pair0_lesion": 0.22025470435619354,
+        "pair0_background": 0.9280788898468018,
+        "pair1_lesion": 0.292915403842926,
+        "pair1_background": 0.9644226431846619,
+        "pair2_lesion": 0.16180358827114105,
+        "pair2_background": 0.8406656384468079,
+        "pair3_lesion": 0.28381407260894775,
+        "pair3_background": 0.9357486963272095
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.15600769221782684,
+        "donor_relative_norm_change": 0.14108994603157043,
+        "mean_cosine_distance": 0.1566680669784546,
+        "donor_cosine_distance": 0.30836593359708786
+      }
+    },
+    {
+      "key": "case079",
+      "patient_id": "BrEaST@case079",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9720906615257263,
+        "pair0_lesion": 0.8656931519508362,
+        "pair0_background": 0.9851480722427368,
+        "pair1_lesion": 0.8782065510749817,
+        "pair1_background": 0.9788402318954468,
+        "pair2_lesion": 0.828381359577179,
+        "pair2_background": 0.932374119758606,
+        "pair3_lesion": 0.737553596496582,
+        "pair3_background": 0.9130097031593323
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1860109120607376,
+        "donor_relative_norm_change": 0.20695307105779648,
+        "mean_cosine_distance": 0.1900613158941269,
+        "donor_cosine_distance": 0.40165096521377563
+      }
+    },
+    {
+      "key": "case080",
+      "patient_id": "BrEaST@case080",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9717068076133728,
+        "pair0_lesion": 0.9771869778633118,
+        "pair0_background": 0.9577199816703796,
+        "pair1_lesion": 0.9812185168266296,
+        "pair1_background": 0.97788405418396,
+        "pair2_lesion": 0.9718706011772156,
+        "pair2_background": 0.9648732542991638,
+        "pair3_lesion": 0.9653869271278381,
+        "pair3_background": 0.9639763236045837
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.27416300773620605,
+        "donor_relative_norm_change": 0.3074960522353649,
+        "mean_cosine_distance": 0.2725295424461365,
+        "donor_cosine_distance": 0.45228277146816254
+      }
+    },
+    {
+      "key": "case081",
+      "patient_id": "BrEaST@case081",
+      "label": 0,
+      "probabilities": {
+        "original": 0.42059770226478577,
+        "pair0_lesion": 0.3242233097553253,
+        "pair0_background": 0.39818331599235535,
+        "pair1_lesion": 0.3574725389480591,
+        "pair1_background": 0.12302206456661224,
+        "pair2_lesion": 0.2994951903820038,
+        "pair2_background": 0.4995444118976593,
+        "pair3_lesion": 0.38940343260765076,
+        "pair3_background": 0.5420148968696594
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.21686780452728271,
+        "donor_relative_norm_change": 0.23335859179496765,
+        "mean_cosine_distance": 0.214117169380188,
+        "donor_cosine_distance": 0.4191681146621704
+      }
+    },
+    {
+      "key": "case082",
+      "patient_id": "BrEaST@case082",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9103668332099915,
+        "pair0_lesion": 0.3090072274208069,
+        "pair0_background": 0.9028276801109314,
+        "pair1_lesion": 0.26210296154022217,
+        "pair1_background": 0.7110554575920105,
+        "pair2_lesion": 0.3075587749481201,
+        "pair2_background": 0.9377995729446411,
+        "pair3_lesion": 0.16765756905078888,
+        "pair3_background": 0.8160441517829895
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.14343968033790588,
+        "donor_relative_norm_change": 0.31409190222620964,
+        "mean_cosine_distance": 0.14641623198986053,
+        "donor_cosine_distance": 0.35545384883880615
+      }
+    },
+    {
+      "key": "case083",
+      "patient_id": "BrEaST@case083",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7798057794570923,
+        "pair0_lesion": 0.2818111777305603,
+        "pair0_background": 0.8075062036514282,
+        "pair1_lesion": 0.32642239332199097,
+        "pair1_background": 0.7943706512451172,
+        "pair2_lesion": 0.539772629737854,
+        "pair2_background": 0.9601033329963684,
+        "pair3_lesion": 0.26379576325416565,
+        "pair3_background": 0.7716332674026489
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2532384991645813,
+        "donor_relative_norm_change": 0.21980144828557968,
+        "mean_cosine_distance": 0.25619155168533325,
+        "donor_cosine_distance": 0.4474503993988037
+      }
+    },
+    {
+      "key": "case084",
+      "patient_id": "BrEaST@case084",
+      "label": 0,
+      "probabilities": {
+        "original": 0.5467528104782104,
+        "pair0_lesion": 0.7640916705131531,
+        "pair0_background": 0.4952448606491089,
+        "pair1_lesion": 0.749762773513794,
+        "pair1_background": 0.6003569960594177,
+        "pair2_lesion": 0.7552279233932495,
+        "pair2_background": 0.5512873530387878,
+        "pair3_lesion": 0.7390733957290649,
+        "pair3_background": 0.472301721572876
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3968055546283722,
+        "donor_relative_norm_change": 0.2594987452030182,
+        "mean_cosine_distance": 0.41905370354652405,
+        "donor_cosine_distance": 0.561589702963829
+      }
+    },
+    {
+      "key": "case085",
+      "patient_id": "BrEaST@case085",
+      "label": 0,
+      "probabilities": {
+        "original": 0.1394820660352707,
+        "pair0_lesion": 0.33062100410461426,
+        "pair0_background": 0.07873129099607468,
+        "pair1_lesion": 0.336525022983551,
+        "pair1_background": 0.10502160340547562,
+        "pair2_lesion": 0.36150839924812317,
+        "pair2_background": 0.14746524393558502,
+        "pair3_lesion": 0.4082423746585846,
+        "pair3_background": 0.1338106244802475
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3468627631664276,
+        "donor_relative_norm_change": 0.23754269629716873,
+        "mean_cosine_distance": 0.3439245820045471,
+        "donor_cosine_distance": 0.5040060952305794
+      }
+    },
+    {
+      "key": "case086",
+      "patient_id": "BrEaST@case086",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9965998530387878,
+        "pair0_lesion": 0.9814852476119995,
+        "pair0_background": 0.9962627291679382,
+        "pair1_lesion": 0.9690877795219421,
+        "pair1_background": 0.9826153516769409,
+        "pair2_lesion": 0.9778940677642822,
+        "pair2_background": 0.9860630631446838,
+        "pair3_lesion": 0.9579588174819946,
+        "pair3_background": 0.9822513461112976
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.16075527667999268,
+        "donor_relative_norm_change": 0.20863676071166992,
+        "mean_cosine_distance": 0.1772192418575287,
+        "donor_cosine_distance": 0.3674902245402336
+      }
+    },
+    {
+      "key": "case087",
+      "patient_id": "BrEaST@case087",
+      "label": 1,
+      "probabilities": {
+        "original": 0.07290901988744736,
+        "pair0_lesion": 0.025141224265098572,
+        "pair0_background": 0.056194767355918884,
+        "pair1_lesion": 0.035482440143823624,
+        "pair1_background": 0.05616093799471855,
+        "pair2_lesion": 0.029011905193328857,
+        "pair2_background": 0.05724464729428291,
+        "pair3_lesion": 0.03047335147857666,
+        "pair3_background": 0.06228349357843399
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.26397475600242615,
+        "donor_relative_norm_change": 0.32409001141786575,
+        "mean_cosine_distance": 0.26405587792396545,
+        "donor_cosine_distance": 0.4513855651021004
+      }
+    },
+    {
+      "key": "case088",
+      "patient_id": "BrEaST@case088",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9807817935943604,
+        "pair0_lesion": 0.8432482481002808,
+        "pair0_background": 0.9634812474250793,
+        "pair1_lesion": 0.880657970905304,
+        "pair1_background": 0.9565274715423584,
+        "pair2_lesion": 0.8042558431625366,
+        "pair2_background": 0.961811900138855,
+        "pair3_lesion": 0.8601410984992981,
+        "pair3_background": 0.8804513216018677
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.13948200643062592,
+        "donor_relative_norm_change": 0.15162233263254166,
+        "mean_cosine_distance": 0.1311064064502716,
+        "donor_cosine_distance": 0.31962301582098007
+      }
+    },
+    {
+      "key": "case089",
+      "patient_id": "BrEaST@case089",
+      "label": 1,
+      "probabilities": {
+        "original": 0.7639981508255005,
+        "pair0_lesion": 0.4926762282848358,
+        "pair0_background": 0.6288807392120361,
+        "pair1_lesion": 0.6875180602073669,
+        "pair1_background": 0.6233370900154114,
+        "pair2_lesion": 0.6983009576797485,
+        "pair2_background": 0.6618092060089111,
+        "pair3_lesion": 0.6942467093467712,
+        "pair3_background": 0.739126980304718
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3064468801021576,
+        "donor_relative_norm_change": 0.23726030066609383,
+        "mean_cosine_distance": 0.31101736426353455,
+        "donor_cosine_distance": 0.43946415185928345
+      }
+    },
+    {
+      "key": "case090",
+      "patient_id": "BrEaST@case090",
+      "label": 1,
+      "probabilities": {
+        "original": 0.35118260979652405,
+        "pair0_lesion": 0.27420181035995483,
+        "pair0_background": 0.35952067375183105,
+        "pair1_lesion": 0.26820069551467896,
+        "pair1_background": 0.24658603966236115,
+        "pair2_lesion": 0.2899157702922821,
+        "pair2_background": 0.2831955552101135,
+        "pair3_lesion": 0.24935126304626465,
+        "pair3_background": 0.4050915837287903
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1991749405860901,
+        "donor_relative_norm_change": 0.15633688122034073,
+        "mean_cosine_distance": 0.20130285620689392,
+        "donor_cosine_distance": 0.41041141003370285
+      }
+    },
+    {
+      "key": "case091",
+      "patient_id": "BrEaST@case091",
+      "label": 0,
+      "probabilities": {
+        "original": 0.013631108216941357,
+        "pair0_lesion": 0.010868002660572529,
+        "pair0_background": 0.025668775662779808,
+        "pair1_lesion": 0.013573789969086647,
+        "pair1_background": 0.039860036224126816,
+        "pair2_lesion": 0.01467700581997633,
+        "pair2_background": 0.11223997175693512,
+        "pair3_lesion": 0.011783832684159279,
+        "pair3_background": 0.01229134202003479
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.36193451285362244,
+        "donor_relative_norm_change": 0.2928914427757263,
+        "mean_cosine_distance": 0.37550151348114014,
+        "donor_cosine_distance": 0.5458370894193649
+      }
+    },
+    {
+      "key": "case092",
+      "patient_id": "BrEaST@case092",
+      "label": 0,
+      "probabilities": {
+        "original": 0.6021909713745117,
+        "pair0_lesion": 0.4954136312007904,
+        "pair0_background": 0.5068612098693848,
+        "pair1_lesion": 0.549020528793335,
+        "pair1_background": 0.602927029132843,
+        "pair2_lesion": 0.5473649501800537,
+        "pair2_background": 0.4609158933162689,
+        "pair3_lesion": 0.6273630261421204,
+        "pair3_background": 0.6821032166481018
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.4347436726093292,
+        "donor_relative_norm_change": 0.24040622636675835,
+        "mean_cosine_distance": 0.4406808912754059,
+        "donor_cosine_distance": 0.5889521539211273
+      }
+    },
+    {
+      "key": "case093",
+      "patient_id": "BrEaST@case093",
+      "label": 0,
+      "probabilities": {
+        "original": 0.405316025018692,
+        "pair0_lesion": 0.3304900527000427,
+        "pair0_background": 0.5698891878128052,
+        "pair1_lesion": 0.19262124598026276,
+        "pair1_background": 0.12035457789897919,
+        "pair2_lesion": 0.32996249198913574,
+        "pair2_background": 0.3938171863555908,
+        "pair3_lesion": 0.2931552529335022,
+        "pair3_background": 0.4655860960483551
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3413550853729248,
+        "donor_relative_norm_change": 0.2408246137201786,
+        "mean_cosine_distance": 0.34867602586746216,
+        "donor_cosine_distance": 0.517839252948761
+      }
+    },
+    {
+      "key": "case094",
+      "patient_id": "BrEaST@case094",
+      "label": 1,
+      "probabilities": {
+        "original": 0.7968501448631287,
+        "pair0_lesion": 0.4038849472999573,
+        "pair0_background": 0.8070401549339294,
+        "pair1_lesion": 0.5370164513587952,
+        "pair1_background": 0.7253508567810059,
+        "pair2_lesion": 0.5459415912628174,
+        "pair2_background": 0.8221737742424011,
+        "pair3_lesion": 0.5238081812858582,
+        "pair3_background": 0.7901499271392822
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.22637823224067688,
+        "donor_relative_norm_change": 0.19706399738788605,
+        "mean_cosine_distance": 0.2381097823381424,
+        "donor_cosine_distance": 0.36101245135068893
+      }
+    },
+    {
+      "key": "case095",
+      "patient_id": "BrEaST@case095",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7912901043891907,
+        "pair0_lesion": 0.34441715478897095,
+        "pair0_background": 0.7436215877532959,
+        "pair1_lesion": 0.3279014527797699,
+        "pair1_background": 0.8099287152290344,
+        "pair2_lesion": 0.3939998149871826,
+        "pair2_background": 0.6877850294113159,
+        "pair3_lesion": 0.4147395193576813,
+        "pair3_background": 0.8137446641921997
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.43533504009246826,
+        "donor_relative_norm_change": 0.23521891236305237,
+        "mean_cosine_distance": 0.4369097352027893,
+        "donor_cosine_distance": 0.594730369746685
+      }
+    },
+    {
+      "key": "case096",
+      "patient_id": "BrEaST@case096",
+      "label": 0,
+      "probabilities": {
+        "original": 0.22744245827198029,
+        "pair0_lesion": 0.3082180321216583,
+        "pair0_background": 0.26654690504074097,
+        "pair1_lesion": 0.3090525269508362,
+        "pair1_background": 0.17479513585567474,
+        "pair2_lesion": 0.35219261050224304,
+        "pair2_background": 0.2596452236175537,
+        "pair3_lesion": 0.26946112513542175,
+        "pair3_background": 0.1318139135837555
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.25397035479545593,
+        "donor_relative_norm_change": 0.3190859295427799,
+        "mean_cosine_distance": 0.2686419188976288,
+        "donor_cosine_distance": 0.4937257617712021
+      }
+    },
+    {
+      "key": "case097",
+      "patient_id": "BrEaST@case097",
+      "label": 0,
+      "probabilities": {
+        "original": 0.10985783487558365,
+        "pair0_lesion": 0.08495381474494934,
+        "pair0_background": 0.04623469337821007,
+        "pair1_lesion": 0.07505493611097336,
+        "pair1_background": 0.03814360499382019,
+        "pair2_lesion": 0.044003114104270935,
+        "pair2_background": 0.07110724598169327,
+        "pair3_lesion": 0.06928993761539459,
+        "pair3_background": 0.10756602883338928
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2782936990261078,
+        "donor_relative_norm_change": 0.2912161201238632,
+        "mean_cosine_distance": 0.29044675827026367,
+        "donor_cosine_distance": 0.544321745634079
+      }
+    },
+    {
+      "key": "case098",
+      "patient_id": "BrEaST@case098",
+      "label": 0,
+      "probabilities": {
+        "original": 0.23890571296215057,
+        "pair0_lesion": 0.19477537274360657,
+        "pair0_background": 0.19355283677577972,
+        "pair1_lesion": 0.2483108639717102,
+        "pair1_background": 0.05868373438715935,
+        "pair2_lesion": 0.19520911574363708,
+        "pair2_background": 0.1885538101196289,
+        "pair3_lesion": 0.2812097370624542,
+        "pair3_background": 0.2895841598510742
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.24748043715953827,
+        "donor_relative_norm_change": 0.1447625868022442,
+        "mean_cosine_distance": 0.2700379490852356,
+        "donor_cosine_distance": 0.40265487879514694
+      }
+    },
+    {
+      "key": "case099",
+      "patient_id": "BrEaST@case099",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9035380482673645,
+        "pair0_lesion": 0.8310363292694092,
+        "pair0_background": 0.929922342300415,
+        "pair1_lesion": 0.8952605128288269,
+        "pair1_background": 0.8864668011665344,
+        "pair2_lesion": 0.8463945388793945,
+        "pair2_background": 0.9066364765167236,
+        "pair3_lesion": 0.8126798868179321,
+        "pair3_background": 0.857285737991333
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.16915194690227509,
+        "donor_relative_norm_change": 0.17403685674071312,
+        "mean_cosine_distance": 0.17050938308238983,
+        "donor_cosine_distance": 0.36919091641902924
+      }
+    },
+    {
+      "key": "case100",
+      "patient_id": "BrEaST@case100",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7533475160598755,
+        "pair0_lesion": 0.18451185524463654,
+        "pair0_background": 0.8203579783439636,
+        "pair1_lesion": 0.21667559444904327,
+        "pair1_background": 0.5376490950584412,
+        "pair2_lesion": 0.30509060621261597,
+        "pair2_background": 0.814481258392334,
+        "pair3_lesion": 0.19429168105125427,
+        "pair3_background": 0.805457353591919
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.21007488667964935,
+        "donor_relative_norm_change": 0.18023059144616127,
+        "mean_cosine_distance": 0.2229454517364502,
+        "donor_cosine_distance": 0.36128994822502136
+      }
+    },
+    {
+      "key": "case101",
+      "patient_id": "BrEaST@case101",
+      "label": 1,
+      "probabilities": {
+        "original": 0.6397866010665894,
+        "pair0_lesion": 0.39580610394477844,
+        "pair0_background": 0.6125695109367371,
+        "pair1_lesion": 0.5024697780609131,
+        "pair1_background": 0.4968717694282532,
+        "pair2_lesion": 0.48475882411003113,
+        "pair2_background": 0.4738917648792267,
+        "pair3_lesion": 0.48113611340522766,
+        "pair3_background": 0.47135666012763977
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3609428405761719,
+        "donor_relative_norm_change": 0.2520195171236992,
+        "mean_cosine_distance": 0.37028369307518005,
+        "donor_cosine_distance": 0.5319580510258675
+      }
+    },
+    {
+      "key": "case102",
+      "patient_id": "BrEaST@case102",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9479489922523499,
+        "pair0_lesion": 0.9223223924636841,
+        "pair0_background": 0.9577468633651733,
+        "pair1_lesion": 0.9469732046127319,
+        "pair1_background": 0.9715023636817932,
+        "pair2_lesion": 0.9343560934066772,
+        "pair2_background": 0.921011209487915,
+        "pair3_lesion": 0.9065485000610352,
+        "pair3_background": 0.9291049242019653
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.29871249198913574,
+        "donor_relative_norm_change": 0.26941097900271416,
+        "mean_cosine_distance": 0.30095115303993225,
+        "donor_cosine_distance": 0.4942547082901001
+      }
+    },
+    {
+      "key": "case103",
+      "patient_id": "BrEaST@case103",
+      "label": 1,
+      "probabilities": {
+        "original": 0.16602139174938202,
+        "pair0_lesion": 0.09846778959035873,
+        "pair0_background": 0.22572170197963715,
+        "pair1_lesion": 0.08907728642225266,
+        "pair1_background": 0.15232336521148682,
+        "pair2_lesion": 0.11948627233505249,
+        "pair2_background": 0.3390355408191681,
+        "pair3_lesion": 0.0840286836028099,
+        "pair3_background": 0.17821356654167175
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.13300885260105133,
+        "donor_relative_norm_change": 0.13070039078593254,
+        "mean_cosine_distance": 0.13538110256195068,
+        "donor_cosine_distance": 0.25598466396331787
+      }
+    },
+    {
+      "key": "case104",
+      "patient_id": "BrEaST@case104",
+      "label": 0,
+      "probabilities": {
+        "original": 0.011524390429258347,
+        "pair0_lesion": 0.08108016103506088,
+        "pair0_background": 0.007724897935986519,
+        "pair1_lesion": 0.06578866392374039,
+        "pair1_background": 0.0019772169180214405,
+        "pair2_lesion": 0.06859630346298218,
+        "pair2_background": 0.015915852040052414,
+        "pair3_lesion": 0.062123607844114304,
+        "pair3_background": 0.007837050594389439
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.27300167083740234,
+        "donor_relative_norm_change": 0.22499391064047813,
+        "mean_cosine_distance": 0.27662020921707153,
+        "donor_cosine_distance": 0.4751880615949631
+      }
+    },
+    {
+      "key": "case106",
+      "patient_id": "BrEaST@case106",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9457064270973206,
+        "pair0_lesion": 0.5271283388137817,
+        "pair0_background": 0.9662542939186096,
+        "pair1_lesion": 0.4817901849746704,
+        "pair1_background": 0.9177599549293518,
+        "pair2_lesion": 0.5578703880310059,
+        "pair2_background": 0.9526018500328064,
+        "pair3_lesion": 0.5461453795433044,
+        "pair3_background": 0.9783666729927063
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.09396455436944962,
+        "donor_relative_norm_change": 0.14897851459681988,
+        "mean_cosine_distance": 0.096547931432724,
+        "donor_cosine_distance": 0.1955314539372921
+      }
+    },
+    {
+      "key": "case107",
+      "patient_id": "BrEaST@case107",
+      "label": 1,
+      "probabilities": {
+        "original": 0.39450815320014954,
+        "pair0_lesion": 0.34806028008461,
+        "pair0_background": 0.3996270000934601,
+        "pair1_lesion": 0.37063828110694885,
+        "pair1_background": 0.4243554174900055,
+        "pair2_lesion": 0.37063658237457275,
+        "pair2_background": 0.3483782112598419,
+        "pair3_lesion": 0.3652505576610565,
+        "pair3_background": 0.41119688749313354
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.5435675978660583,
+        "donor_relative_norm_change": 0.2442978359758854,
+        "mean_cosine_distance": 0.5427963137626648,
+        "donor_cosine_distance": 0.7548928558826447
+      }
+    },
+    {
+      "key": "case108",
+      "patient_id": "BrEaST@case108",
+      "label": 0,
+      "probabilities": {
+        "original": 0.1645602434873581,
+        "pair0_lesion": 0.12111327797174454,
+        "pair0_background": 0.17093639075756073,
+        "pair1_lesion": 0.1388615071773529,
+        "pair1_background": 0.17493224143981934,
+        "pair2_lesion": 0.1162736639380455,
+        "pair2_background": 0.07977592200040817,
+        "pair3_lesion": 0.12794674932956696,
+        "pair3_background": 0.13103452324867249
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.43825027346611023,
+        "donor_relative_norm_change": 0.3368140980601311,
+        "mean_cosine_distance": 0.43964144587516785,
+        "donor_cosine_distance": 0.5554312467575073
+      }
+    },
+    {
+      "key": "case109",
+      "patient_id": "BrEaST@case109",
+      "label": 1,
+      "probabilities": {
+        "original": 0.1311611831188202,
+        "pair0_lesion": 0.013141335919499397,
+        "pair0_background": 0.1250358670949936,
+        "pair1_lesion": 0.020784497261047363,
+        "pair1_background": 0.13836373388767242,
+        "pair2_lesion": 0.014504922553896904,
+        "pair2_background": 0.19846288859844208,
+        "pair3_lesion": 0.015051223337650299,
+        "pair3_background": 0.10816772282123566
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.19236819446086884,
+        "donor_relative_norm_change": 0.1838107965886593,
+        "mean_cosine_distance": 0.19207940995693207,
+        "donor_cosine_distance": 0.3882916569709778
+      }
+    },
+    {
+      "key": "case110",
+      "patient_id": "BrEaST@case110",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9612695574760437,
+        "pair0_lesion": 0.6618807911872864,
+        "pair0_background": 0.9653884768486023,
+        "pair1_lesion": 0.6512838006019592,
+        "pair1_background": 0.9285407662391663,
+        "pair2_lesion": 0.5399753451347351,
+        "pair2_background": 0.8337851166725159,
+        "pair3_lesion": 0.46513494849205017,
+        "pair3_background": 0.7435762882232666
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.12475461512804031,
+        "donor_relative_norm_change": 0.28760676458477974,
+        "mean_cosine_distance": 0.13910837471485138,
+        "donor_cosine_distance": 0.3573819622397423
+      }
+    },
+    {
+      "key": "case111",
+      "patient_id": "BrEaST@case111",
+      "label": 1,
+      "probabilities": {
+        "original": 0.30718421936035156,
+        "pair0_lesion": 0.7697207927703857,
+        "pair0_background": 0.2695204019546509,
+        "pair1_lesion": 0.7791570425033569,
+        "pair1_background": 0.3274465501308441,
+        "pair2_lesion": 0.7658393979072571,
+        "pair2_background": 0.33328601717948914,
+        "pair3_lesion": 0.7734989523887634,
+        "pair3_background": 0.19399619102478027
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3060510456562042,
+        "donor_relative_norm_change": 0.3010532855987549,
+        "mean_cosine_distance": 0.31100890040397644,
+        "donor_cosine_distance": 0.5133188515901566
+      }
+    },
+    {
+      "key": "case112",
+      "patient_id": "BrEaST@case112",
+      "label": 1,
+      "probabilities": {
+        "original": 0.638268232345581,
+        "pair0_lesion": 0.20094117522239685,
+        "pair0_background": 0.5214030742645264,
+        "pair1_lesion": 0.2796594500541687,
+        "pair1_background": 0.5413147211074829,
+        "pair2_lesion": 0.248153954744339,
+        "pair2_background": 0.44486701488494873,
+        "pair3_lesion": 0.23793260753154755,
+        "pair3_background": 0.6878411769866943
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.21708013117313385,
+        "donor_relative_norm_change": 0.19620437175035477,
+        "mean_cosine_distance": 0.24688968062400818,
+        "donor_cosine_distance": 0.4211741015315056
+      }
+    },
+    {
+      "key": "case114",
+      "patient_id": "BrEaST@case114",
+      "label": 1,
+      "probabilities": {
+        "original": 0.781579315662384,
+        "pair0_lesion": 0.3719208240509033,
+        "pair0_background": 0.8741470575332642,
+        "pair1_lesion": 0.44349879026412964,
+        "pair1_background": 0.8707748055458069,
+        "pair2_lesion": 0.5082718729972839,
+        "pair2_background": 0.8700554370880127,
+        "pair3_lesion": 0.4246187210083008,
+        "pair3_background": 0.81303870677948
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.17626476287841797,
+        "donor_relative_norm_change": 0.19070693477988243,
+        "mean_cosine_distance": 0.17400817573070526,
+        "donor_cosine_distance": 0.33053184300661087
+      }
+    },
+    {
+      "key": "case115",
+      "patient_id": "BrEaST@case115",
+      "label": 0,
+      "probabilities": {
+        "original": 0.8648755550384521,
+        "pair0_lesion": 0.584296464920044,
+        "pair0_background": 0.7153673768043518,
+        "pair1_lesion": 0.659697949886322,
+        "pair1_background": 0.7612387537956238,
+        "pair2_lesion": 0.671185314655304,
+        "pair2_background": 0.8872665166854858,
+        "pair3_lesion": 0.736656129360199,
+        "pair3_background": 0.8168039321899414
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1445440798997879,
+        "donor_relative_norm_change": 0.20069624483585358,
+        "mean_cosine_distance": 0.14640839397907257,
+        "donor_cosine_distance": 0.3516397476196289
+      }
+    },
+    {
+      "key": "case116",
+      "patient_id": "BrEaST@case116",
+      "label": 0,
+      "probabilities": {
+        "original": 0.31044989824295044,
+        "pair0_lesion": 0.23635868728160858,
+        "pair0_background": 0.4031528830528259,
+        "pair1_lesion": 0.24943915009498596,
+        "pair1_background": 0.28699472546577454,
+        "pair2_lesion": 0.2583712637424469,
+        "pair2_background": 0.2514621317386627,
+        "pair3_lesion": 0.22368091344833374,
+        "pair3_background": 0.2681165933609009
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.25405699014663696,
+        "donor_relative_norm_change": 0.1952592097222805,
+        "mean_cosine_distance": 0.2550960183143616,
+        "donor_cosine_distance": 0.4860128089785576
+      }
+    },
+    {
+      "key": "case117",
+      "patient_id": "BrEaST@case117",
+      "label": 1,
+      "probabilities": {
+        "original": 0.8605180382728577,
+        "pair0_lesion": 0.6559317708015442,
+        "pair0_background": 0.9063499569892883,
+        "pair1_lesion": 0.7218946814537048,
+        "pair1_background": 0.8525632619857788,
+        "pair2_lesion": 0.6934208273887634,
+        "pair2_background": 0.8629325032234192,
+        "pair3_lesion": 0.6339683532714844,
+        "pair3_background": 0.7580259442329407
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.32045677304267883,
+        "donor_relative_norm_change": 0.28740452229976654,
+        "mean_cosine_distance": 0.3284347355365753,
+        "donor_cosine_distance": 0.47707080841064453
+      }
+    },
+    {
+      "key": "case118",
+      "patient_id": "BrEaST@case118",
+      "label": 0,
+      "probabilities": {
+        "original": 0.04224751889705658,
+        "pair0_lesion": 0.6938209533691406,
+        "pair0_background": 0.09404291957616806,
+        "pair1_lesion": 0.76845782995224,
+        "pair1_background": 0.006894987542182207,
+        "pair2_lesion": 0.804397463798523,
+        "pair2_background": 0.07916789501905441,
+        "pair3_lesion": 0.7067877650260925,
+        "pair3_background": 0.02215849794447422
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1751500368118286,
+        "donor_relative_norm_change": 0.23919858783483505,
+        "mean_cosine_distance": 0.192703515291214,
+        "donor_cosine_distance": 0.40304356068372726
+      }
+    },
+    {
+      "key": "case119",
+      "patient_id": "BrEaST@case119",
+      "label": 0,
+      "probabilities": {
+        "original": 0.6011418700218201,
+        "pair0_lesion": 0.7729314565658569,
+        "pair0_background": 0.7609186768531799,
+        "pair1_lesion": 0.7889765501022339,
+        "pair1_background": 0.6916795372962952,
+        "pair2_lesion": 0.8289408087730408,
+        "pair2_background": 0.7646986842155457,
+        "pair3_lesion": 0.7837612628936768,
+        "pair3_background": 0.4832599461078644
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.20262806117534637,
+        "donor_relative_norm_change": 0.16102343052625656,
+        "mean_cosine_distance": 0.2118309736251831,
+        "donor_cosine_distance": 0.3706919327378273
+      }
+    },
+    {
+      "key": "case120",
+      "patient_id": "BrEaST@case120",
+      "label": 0,
+      "probabilities": {
+        "original": 0.6932972073554993,
+        "pair0_lesion": 0.6407166123390198,
+        "pair0_background": 0.7104763388633728,
+        "pair1_lesion": 0.6914244294166565,
+        "pair1_background": 0.8592235445976257,
+        "pair2_lesion": 0.6701148748397827,
+        "pair2_background": 0.6007282733917236,
+        "pair3_lesion": 0.5838258266448975,
+        "pair3_background": 0.5337628722190857
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.15193317830562592,
+        "donor_relative_norm_change": 0.18897540867328644,
+        "mean_cosine_distance": 0.1577913761138916,
+        "donor_cosine_distance": 0.3053918331861496
+      }
+    },
+    {
+      "key": "case121",
+      "patient_id": "BrEaST@case121",
+      "label": 1,
+      "probabilities": {
+        "original": 0.8266175985336304,
+        "pair0_lesion": 0.6178908348083496,
+        "pair0_background": 0.8149181604385376,
+        "pair1_lesion": 0.6134617924690247,
+        "pair1_background": 0.8569592833518982,
+        "pair2_lesion": 0.5949976444244385,
+        "pair2_background": 0.7756606936454773,
+        "pair3_lesion": 0.6052260994911194,
+        "pair3_background": 0.8432280421257019
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.23187802731990814,
+        "donor_relative_norm_change": 0.1931300349533558,
+        "mean_cosine_distance": 0.23211640119552612,
+        "donor_cosine_distance": 0.3831964433193207
+      }
+    },
+    {
+      "key": "case122",
+      "patient_id": "BrEaST@case122",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7037813663482666,
+        "pair0_lesion": 0.258198082447052,
+        "pair0_background": 0.6242830157279968,
+        "pair1_lesion": 0.2460976392030716,
+        "pair1_background": 0.552203893661499,
+        "pair2_lesion": 0.23367664217948914,
+        "pair2_background": 0.4909159541130066,
+        "pair3_lesion": 0.24119623005390167,
+        "pair3_background": 0.6435350179672241
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1830574870109558,
+        "donor_relative_norm_change": 0.46167241781949997,
+        "mean_cosine_distance": 0.19192853569984436,
+        "donor_cosine_distance": 0.41544659435749054
+      }
+    },
+    {
+      "key": "case123",
+      "patient_id": "BrEaST@case123",
+      "label": 0,
+      "probabilities": {
+        "original": 0.009472022764384747,
+        "pair0_lesion": 0.02191791497170925,
+        "pair0_background": 0.009432011283934116,
+        "pair1_lesion": 0.016107099130749702,
+        "pair1_background": 0.002235015155747533,
+        "pair2_lesion": 0.02094021812081337,
+        "pair2_background": 0.010974934324622154,
+        "pair3_lesion": 0.017220385372638702,
+        "pair3_background": 0.005814339965581894
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.4447174668312073,
+        "donor_relative_norm_change": 0.21807290613651276,
+        "mean_cosine_distance": 0.46344685554504395,
+        "donor_cosine_distance": 0.6898485124111176
+      }
+    },
+    {
+      "key": "case124",
+      "patient_id": "BrEaST@case124",
+      "label": 0,
+      "probabilities": {
+        "original": 0.02265629731118679,
+        "pair0_lesion": 0.05409461259841919,
+        "pair0_background": 0.018072936683893204,
+        "pair1_lesion": 0.05547783523797989,
+        "pair1_background": 0.03333279490470886,
+        "pair2_lesion": 0.04148765653371811,
+        "pair2_background": 0.010386847890913486,
+        "pair3_lesion": 0.041686754673719406,
+        "pair3_background": 0.020266782492399216
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2576570510864258,
+        "donor_relative_norm_change": 0.3853660002350807,
+        "mean_cosine_distance": 0.2740161418914795,
+        "donor_cosine_distance": 0.5139947310090065
+      }
+    },
+    {
+      "key": "case125",
+      "patient_id": "BrEaST@case125",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9165073037147522,
+        "pair0_lesion": 0.835033655166626,
+        "pair0_background": 0.8731508255004883,
+        "pair1_lesion": 0.8867232203483582,
+        "pair1_background": 0.8973188996315002,
+        "pair2_lesion": 0.8523455262184143,
+        "pair2_background": 0.7652271389961243,
+        "pair3_lesion": 0.886387825012207,
+        "pair3_background": 0.8979499340057373
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.22891759872436523,
+        "donor_relative_norm_change": 0.1943768858909607,
+        "mean_cosine_distance": 0.23479992151260376,
+        "donor_cosine_distance": 0.37877165526151657
+      }
+    },
+    {
+      "key": "case126",
+      "patient_id": "BrEaST@case126",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9707743525505066,
+        "pair0_lesion": 0.9702363014221191,
+        "pair0_background": 0.9878425598144531,
+        "pair1_lesion": 0.9050639867782593,
+        "pair1_background": 0.8396424055099487,
+        "pair2_lesion": 0.9321194291114807,
+        "pair2_background": 0.8959963321685791,
+        "pair3_lesion": 0.9385389089584351,
+        "pair3_background": 0.9718062281608582
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.30222728848457336,
+        "donor_relative_norm_change": 0.20395276322960854,
+        "mean_cosine_distance": 0.3051311671733856,
+        "donor_cosine_distance": 0.4873792678117752
+      }
+    },
+    {
+      "key": "case127",
+      "patient_id": "BrEaST@case127",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9607611298561096,
+        "pair0_lesion": 0.2109222412109375,
+        "pair0_background": 0.935375988483429,
+        "pair1_lesion": 0.20898357033729553,
+        "pair1_background": 0.8658114075660706,
+        "pair2_lesion": 0.20357440412044525,
+        "pair2_background": 0.8921873569488525,
+        "pair3_lesion": 0.29470348358154297,
+        "pair3_background": 0.9840139746665955
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2042691707611084,
+        "donor_relative_norm_change": 0.21550733223557472,
+        "mean_cosine_distance": 0.2052517682313919,
+        "donor_cosine_distance": 0.43379832059144974
+      }
+    },
+    {
+      "key": "case129",
+      "patient_id": "BrEaST@case129",
+      "label": 0,
+      "probabilities": {
+        "original": 0.5288870930671692,
+        "pair0_lesion": 0.18236657977104187,
+        "pair0_background": 0.7108835577964783,
+        "pair1_lesion": 0.1477324515581131,
+        "pair1_background": 0.3705359995365143,
+        "pair2_lesion": 0.1373390108346939,
+        "pair2_background": 0.47087329626083374,
+        "pair3_lesion": 0.1794581562280655,
+        "pair3_background": 0.48652783036231995
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.19789664447307587,
+        "donor_relative_norm_change": 0.1412191465497017,
+        "mean_cosine_distance": 0.2001246213912964,
+        "donor_cosine_distance": 0.3585087060928345
+      }
+    },
+    {
+      "key": "case130",
+      "patient_id": "BrEaST@case130",
+      "label": 1,
+      "probabilities": {
+        "original": 0.1581794023513794,
+        "pair0_lesion": 0.19499799609184265,
+        "pair0_background": 0.05207456648349762,
+        "pair1_lesion": 0.21919429302215576,
+        "pair1_background": 0.17992153763771057,
+        "pair2_lesion": 0.23044000566005707,
+        "pair2_background": 0.1144469752907753,
+        "pair3_lesion": 0.2666313648223877,
+        "pair3_background": 0.18382737040519714
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.20678827166557312,
+        "donor_relative_norm_change": 0.17525885999202728,
+        "mean_cosine_distance": 0.21139951050281525,
+        "donor_cosine_distance": 0.38991209864616394
+      }
+    },
+    {
+      "key": "case131",
+      "patient_id": "BrEaST@case131",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9781784415245056,
+        "pair0_lesion": 0.9221446514129639,
+        "pair0_background": 0.9910464882850647,
+        "pair1_lesion": 0.9079457521438599,
+        "pair1_background": 0.966831624507904,
+        "pair2_lesion": 0.8942902684211731,
+        "pair2_background": 0.9837856888771057,
+        "pair3_lesion": 0.9257495999336243,
+        "pair3_background": 0.9701136946678162
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.37643250823020935,
+        "donor_relative_norm_change": 0.1951925829052925,
+        "mean_cosine_distance": 0.38071462512016296,
+        "donor_cosine_distance": 0.5793492496013641
+      }
+    },
+    {
+      "key": "case132",
+      "patient_id": "BrEaST@case132",
+      "label": 1,
+      "probabilities": {
+        "original": 0.8309736847877502,
+        "pair0_lesion": 0.8009939789772034,
+        "pair0_background": 0.8796270489692688,
+        "pair1_lesion": 0.7727980017662048,
+        "pair1_background": 0.7411595582962036,
+        "pair2_lesion": 0.8263903856277466,
+        "pair2_background": 0.8148708939552307,
+        "pair3_lesion": 0.8436993360519409,
+        "pair3_background": 0.9118283987045288
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.15015627443790436,
+        "donor_relative_norm_change": 0.1255084779113531,
+        "mean_cosine_distance": 0.14945046603679657,
+        "donor_cosine_distance": 0.2742242366075516
+      }
+    },
+    {
+      "key": "case133",
+      "patient_id": "BrEaST@case133",
+      "label": 1,
+      "probabilities": {
+        "original": 0.7228837609291077,
+        "pair0_lesion": 0.6484431028366089,
+        "pair0_background": 0.8735167980194092,
+        "pair1_lesion": 0.6105153560638428,
+        "pair1_background": 0.8320662975311279,
+        "pair2_lesion": 0.622465968132019,
+        "pair2_background": 0.5494776368141174,
+        "pair3_lesion": 0.67681485414505,
+        "pair3_background": 0.7579852938652039
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.15143196284770966,
+        "donor_relative_norm_change": 0.1921699456870556,
+        "mean_cosine_distance": 0.14630667865276337,
+        "donor_cosine_distance": 0.345171183347702
+      }
+    },
+    {
+      "key": "case134",
+      "patient_id": "BrEaST@case134",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7759860754013062,
+        "pair0_lesion": 0.8508080840110779,
+        "pair0_background": 0.7937480211257935,
+        "pair1_lesion": 0.8150323629379272,
+        "pair1_background": 0.6651049256324768,
+        "pair2_lesion": 0.8571922183036804,
+        "pair2_background": 0.729822039604187,
+        "pair3_lesion": 0.8841298222541809,
+        "pair3_background": 0.7972623705863953
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.4690547585487366,
+        "donor_relative_norm_change": 0.32806383818387985,
+        "mean_cosine_distance": 0.48120778799057007,
+        "donor_cosine_distance": 0.6608643978834152
+      }
+    },
+    {
+      "key": "case135",
+      "patient_id": "BrEaST@case135",
+      "label": 0,
+      "probabilities": {
+        "original": 0.4083762764930725,
+        "pair0_lesion": 0.878406822681427,
+        "pair0_background": 0.41809701919555664,
+        "pair1_lesion": 0.8624274730682373,
+        "pair1_background": 0.2665962874889374,
+        "pair2_lesion": 0.8674805164337158,
+        "pair2_background": 0.7973922491073608,
+        "pair3_lesion": 0.9122413992881775,
+        "pair3_background": 0.35646945238113403
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.38990336656570435,
+        "donor_relative_norm_change": 0.2608930431306362,
+        "mean_cosine_distance": 0.39665552973747253,
+        "donor_cosine_distance": 0.5684006065130234
+      }
+    },
+    {
+      "key": "case136",
+      "patient_id": "BrEaST@case136",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9788599014282227,
+        "pair0_lesion": 0.9713650941848755,
+        "pair0_background": 0.9802550673484802,
+        "pair1_lesion": 0.9745127558708191,
+        "pair1_background": 0.983697235584259,
+        "pair2_lesion": 0.9786398410797119,
+        "pair2_background": 0.9754300713539124,
+        "pair3_lesion": 0.9755879044532776,
+        "pair3_background": 0.9771816730499268
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3877912163734436,
+        "donor_relative_norm_change": 0.2550507262349129,
+        "mean_cosine_distance": 0.39326974749565125,
+        "donor_cosine_distance": 0.5459489524364471
+      }
+    },
+    {
+      "key": "case137",
+      "patient_id": "BrEaST@case137",
+      "label": 0,
+      "probabilities": {
+        "original": 0.8139108419418335,
+        "pair0_lesion": 0.6644198298454285,
+        "pair0_background": 0.8620117902755737,
+        "pair1_lesion": 0.6713716387748718,
+        "pair1_background": 0.7338820695877075,
+        "pair2_lesion": 0.5842199325561523,
+        "pair2_background": 0.7252183556556702,
+        "pair3_lesion": 0.6729260087013245,
+        "pair3_background": 0.7678835988044739
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.341082900762558,
+        "donor_relative_norm_change": 0.23956573754549026,
+        "mean_cosine_distance": 0.34196072816848755,
+        "donor_cosine_distance": 0.5048497170209885
+      }
+    },
+    {
+      "key": "case138",
+      "patient_id": "BrEaST@case138",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9761852622032166,
+        "pair0_lesion": 0.9819741249084473,
+        "pair0_background": 0.9635067582130432,
+        "pair1_lesion": 0.9648392796516418,
+        "pair1_background": 0.945330023765564,
+        "pair2_lesion": 0.964070737361908,
+        "pair2_background": 0.9553773999214172,
+        "pair3_lesion": 0.9845501780509949,
+        "pair3_background": 0.9629925489425659
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.16515302658081055,
+        "donor_relative_norm_change": 0.1930071823298931,
+        "mean_cosine_distance": 0.15863433480262756,
+        "donor_cosine_distance": 0.3420860022306442
+      }
+    },
+    {
+      "key": "case139",
+      "patient_id": "BrEaST@case139",
+      "label": 0,
+      "probabilities": {
+        "original": 0.6904712319374084,
+        "pair0_lesion": 0.7711694240570068,
+        "pair0_background": 0.7216731905937195,
+        "pair1_lesion": 0.7444829940795898,
+        "pair1_background": 0.40333959460258484,
+        "pair2_lesion": 0.7947188019752502,
+        "pair2_background": 0.4766952693462372,
+        "pair3_lesion": 0.818017840385437,
+        "pair3_background": 0.6767949461936951
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.19653448462486267,
+        "donor_relative_norm_change": 0.31626319140195847,
+        "mean_cosine_distance": 0.19364647567272186,
+        "donor_cosine_distance": 0.4174637347459793
+      }
+    },
+    {
+      "key": "case140",
+      "patient_id": "BrEaST@case140",
+      "label": 0,
+      "probabilities": {
+        "original": 0.06127762421965599,
+        "pair0_lesion": 0.09401239454746246,
+        "pair0_background": 0.05322939157485962,
+        "pair1_lesion": 0.12480580061674118,
+        "pair1_background": 0.07055626064538956,
+        "pair2_lesion": 0.10004740208387375,
+        "pair2_background": 0.04684039205312729,
+        "pair3_lesion": 0.08384904265403748,
+        "pair3_background": 0.04949474334716797
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.29501423239707947,
+        "donor_relative_norm_change": 0.3600224331021309,
+        "mean_cosine_distance": 0.2916608154773712,
+        "donor_cosine_distance": 0.46442052721977234
+      }
+    },
+    {
+      "key": "case141",
+      "patient_id": "BrEaST@case141",
+      "label": 0,
+      "probabilities": {
+        "original": 0.8394666314125061,
+        "pair0_lesion": 0.5995558500289917,
+        "pair0_background": 0.8235516548156738,
+        "pair1_lesion": 0.7622771263122559,
+        "pair1_background": 0.9776927828788757,
+        "pair2_lesion": 0.7387082576751709,
+        "pair2_background": 0.9715186357498169,
+        "pair3_lesion": 0.46062448620796204,
+        "pair3_background": 0.840795636177063
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.16631093621253967,
+        "donor_relative_norm_change": 0.3331853672862053,
+        "mean_cosine_distance": 0.1718682199716568,
+        "donor_cosine_distance": 0.423381544649601
+      }
+    },
+    {
+      "key": "case142",
+      "patient_id": "BrEaST@case142",
+      "label": 0,
+      "probabilities": {
+        "original": 0.35648036003112793,
+        "pair0_lesion": 0.2657472491264343,
+        "pair0_background": 0.3577267527580261,
+        "pair1_lesion": 0.3080999553203583,
+        "pair1_background": 0.19836215674877167,
+        "pair2_lesion": 0.3060489892959595,
+        "pair2_background": 0.3571026027202606,
+        "pair3_lesion": 0.26219767332077026,
+        "pair3_background": 0.3081291615962982
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.24713405966758728,
+        "donor_relative_norm_change": 0.2037157453596592,
+        "mean_cosine_distance": 0.252147912979126,
+        "donor_cosine_distance": 0.3843817785382271
+      }
+    },
+    {
+      "key": "case143",
+      "patient_id": "BrEaST@case143",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9224478602409363,
+        "pair0_lesion": 0.6822599768638611,
+        "pair0_background": 0.7715343832969666,
+        "pair1_lesion": 0.7647714018821716,
+        "pair1_background": 0.8029332160949707,
+        "pair2_lesion": 0.6971467137336731,
+        "pair2_background": 0.8964791297912598,
+        "pair3_lesion": 0.7064936757087708,
+        "pair3_background": 0.9049072861671448
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2874453067779541,
+        "donor_relative_norm_change": 0.21467188000679016,
+        "mean_cosine_distance": 0.2950531542301178,
+        "donor_cosine_distance": 0.48081376403570175
+      }
+    },
+    {
+      "key": "case145",
+      "patient_id": "BrEaST@case145",
+      "label": 1,
+      "probabilities": {
+        "original": 0.7614584565162659,
+        "pair0_lesion": 0.2646571397781372,
+        "pair0_background": 0.41630762815475464,
+        "pair1_lesion": 0.23855246603488922,
+        "pair1_background": 0.622719407081604,
+        "pair2_lesion": 0.4731062054634094,
+        "pair2_background": 0.7009285688400269,
+        "pair3_lesion": 0.1889929622411728,
+        "pair3_background": 0.46375998854637146
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.20319116115570068,
+        "donor_relative_norm_change": 0.22456865012645721,
+        "mean_cosine_distance": 0.20662514865398407,
+        "donor_cosine_distance": 0.42849520593881607
+      }
+    },
+    {
+      "key": "case146",
+      "patient_id": "BrEaST@case146",
+      "label": 0,
+      "probabilities": {
+        "original": 0.12655147910118103,
+        "pair0_lesion": 0.4998213052749634,
+        "pair0_background": 0.03241744637489319,
+        "pair1_lesion": 0.5666835904121399,
+        "pair1_background": 0.21400423347949982,
+        "pair2_lesion": 0.562028706073761,
+        "pair2_background": 0.15480883419513702,
+        "pair3_lesion": 0.29306527972221375,
+        "pair3_background": 0.07619844377040863
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3160976767539978,
+        "donor_relative_norm_change": 0.2756793275475502,
+        "mean_cosine_distance": 0.32544440031051636,
+        "donor_cosine_distance": 0.5651219636201859
+      }
+    },
+    {
+      "key": "case148",
+      "patient_id": "BrEaST@case148",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9902893304824829,
+        "pair0_lesion": 0.957206130027771,
+        "pair0_background": 0.9759941101074219,
+        "pair1_lesion": 0.9703514575958252,
+        "pair1_background": 0.9534463882446289,
+        "pair2_lesion": 0.9298685193061829,
+        "pair2_background": 0.9497432112693787,
+        "pair3_lesion": 0.7453480362892151,
+        "pair3_background": 0.9830021262168884
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.26753556728363037,
+        "donor_relative_norm_change": 0.2807580232620239,
+        "mean_cosine_distance": 0.27197155356407166,
+        "donor_cosine_distance": 0.48167672753334045
+      }
+    },
+    {
+      "key": "case149",
+      "patient_id": "BrEaST@case149",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9780886769294739,
+        "pair0_lesion": 0.8228484988212585,
+        "pair0_background": 0.9688349366188049,
+        "pair1_lesion": 0.8467578887939453,
+        "pair1_background": 0.9757288098335266,
+        "pair2_lesion": 0.8499481081962585,
+        "pair2_background": 0.9575890302658081,
+        "pair3_lesion": 0.7425764799118042,
+        "pair3_background": 0.9395825266838074
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.14462560415267944,
+        "donor_relative_norm_change": 0.14204143173992634,
+        "mean_cosine_distance": 0.14138635993003845,
+        "donor_cosine_distance": 0.30937615036964417
+      }
+    },
+    {
+      "key": "case150",
+      "patient_id": "BrEaST@case150",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9998492002487183,
+        "pair0_lesion": 0.9995958209037781,
+        "pair0_background": 0.9999074935913086,
+        "pair1_lesion": 0.9986705780029297,
+        "pair1_background": 0.9995775818824768,
+        "pair2_lesion": 0.9986024498939514,
+        "pair2_background": 0.9995593428611755,
+        "pair3_lesion": 0.9993817806243896,
+        "pair3_background": 0.9996610879898071
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2719075083732605,
+        "donor_relative_norm_change": 0.18030120432376862,
+        "mean_cosine_distance": 0.27285268902778625,
+        "donor_cosine_distance": 0.4818962439894676
+      }
+    },
+    {
+      "key": "case151",
+      "patient_id": "BrEaST@case151",
+      "label": 0,
+      "probabilities": {
+        "original": 0.046746522188186646,
+        "pair0_lesion": 0.09213002771139145,
+        "pair0_background": 0.050417013466358185,
+        "pair1_lesion": 0.08358361572027206,
+        "pair1_background": 0.0443921722471714,
+        "pair2_lesion": 0.09196361154317856,
+        "pair2_background": 0.03621206805109978,
+        "pair3_lesion": 0.10754040628671646,
+        "pair3_background": 0.050754301249980927
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2800780236721039,
+        "donor_relative_norm_change": 0.25550059229135513,
+        "mean_cosine_distance": 0.2896159589290619,
+        "donor_cosine_distance": 0.39518099278211594
+      }
+    },
+    {
+      "key": "case152",
+      "patient_id": "BrEaST@case152",
+      "label": 0,
+      "probabilities": {
+        "original": 0.8231449723243713,
+        "pair0_lesion": 0.41883400082588196,
+        "pair0_background": 0.8252538442611694,
+        "pair1_lesion": 0.4201500117778778,
+        "pair1_background": 0.8369198441505432,
+        "pair2_lesion": 0.22174961864948273,
+        "pair2_background": 0.6126618981361389,
+        "pair3_lesion": 0.3708604574203491,
+        "pair3_background": 0.9005749225616455
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1700785607099533,
+        "donor_relative_norm_change": 0.30369310453534126,
+        "mean_cosine_distance": 0.1717643439769745,
+        "donor_cosine_distance": 0.39026041328907013
+      }
+    },
+    {
+      "key": "case153",
+      "patient_id": "BrEaST@case153",
+      "label": 1,
+      "probabilities": {
+        "original": 0.6868923306465149,
+        "pair0_lesion": 0.5232867002487183,
+        "pair0_background": 0.41476306319236755,
+        "pair1_lesion": 0.33366021513938904,
+        "pair1_background": 0.1935693323612213,
+        "pair2_lesion": 0.2791507840156555,
+        "pair2_background": 0.18917711079120636,
+        "pair3_lesion": 0.5313465595245361,
+        "pair3_background": 0.5869289636611938
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.20553815364837646,
+        "donor_relative_norm_change": 0.13518712483346462,
+        "mean_cosine_distance": 0.20719286799430847,
+        "donor_cosine_distance": 0.39337000995874405
+      }
+    },
+    {
+      "key": "case154",
+      "patient_id": "BrEaST@case154",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9552088975906372,
+        "pair0_lesion": 0.7679414749145508,
+        "pair0_background": 0.928321897983551,
+        "pair1_lesion": 0.8011382222175598,
+        "pair1_background": 0.8853083252906799,
+        "pair2_lesion": 0.7112261652946472,
+        "pair2_background": 0.9501738548278809,
+        "pair3_lesion": 0.788186252117157,
+        "pair3_background": 0.9527252912521362
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.17261400818824768,
+        "donor_relative_norm_change": 0.1833043321967125,
+        "mean_cosine_distance": 0.1794462949037552,
+        "donor_cosine_distance": 0.37804998457431793
+      }
+    },
+    {
+      "key": "case155",
+      "patient_id": "BrEaST@case155",
+      "label": 0,
+      "probabilities": {
+        "original": 0.05585812032222748,
+        "pair0_lesion": 0.315569132566452,
+        "pair0_background": 0.17373515665531158,
+        "pair1_lesion": 0.2546595633029938,
+        "pair1_background": 0.06090113893151283,
+        "pair2_lesion": 0.22337426245212555,
+        "pair2_background": 0.11870981007814407,
+        "pair3_lesion": 0.17114239931106567,
+        "pair3_background": 0.09859505295753479
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.326221764087677,
+        "donor_relative_norm_change": 0.24253329262137413,
+        "mean_cosine_distance": 0.34391874074935913,
+        "donor_cosine_distance": 0.4711015000939369
+      }
+    },
+    {
+      "key": "case156",
+      "patient_id": "BrEaST@case156",
+      "label": 0,
+      "probabilities": {
+        "original": 0.44251593947410583,
+        "pair0_lesion": 0.4656447172164917,
+        "pair0_background": 0.24099309742450714,
+        "pair1_lesion": 0.42203986644744873,
+        "pair1_background": 0.37020447850227356,
+        "pair2_lesion": 0.4876750707626343,
+        "pair2_background": 0.4574819505214691,
+        "pair3_lesion": 0.5162324905395508,
+        "pair3_background": 0.5387154817581177
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.185892254114151,
+        "donor_relative_norm_change": 0.22157790511846542,
+        "mean_cosine_distance": 0.18250545859336853,
+        "donor_cosine_distance": 0.3891162723302841
+      }
+    },
+    {
+      "key": "case158",
+      "patient_id": "BrEaST@case158",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9318392276763916,
+        "pair0_lesion": 0.09824967384338379,
+        "pair0_background": 0.9671672582626343,
+        "pair1_lesion": 0.10566916316747665,
+        "pair1_background": 0.9050005078315735,
+        "pair2_lesion": 0.07949434220790863,
+        "pair2_background": 0.9400341510772705,
+        "pair3_lesion": 0.11536403000354767,
+        "pair3_background": 0.9637691378593445
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.19578346610069275,
+        "donor_relative_norm_change": 0.19263127446174622,
+        "mean_cosine_distance": 0.19995388388633728,
+        "donor_cosine_distance": 0.40437817573547363
+      }
+    },
+    {
+      "key": "case159",
+      "patient_id": "BrEaST@case159",
+      "label": 0,
+      "probabilities": {
+        "original": 0.04263080283999443,
+        "pair0_lesion": 0.06784197688102722,
+        "pair0_background": 0.04688991233706474,
+        "pair1_lesion": 0.07644019275903702,
+        "pair1_background": 0.018544338643550873,
+        "pair2_lesion": 0.07296545058488846,
+        "pair2_background": 0.06200942397117615,
+        "pair3_lesion": 0.06716363877058029,
+        "pair3_background": 0.045243728905916214
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.13606977462768555,
+        "donor_relative_norm_change": 0.23973653092980385,
+        "mean_cosine_distance": 0.1525118350982666,
+        "donor_cosine_distance": 0.3179328963160515
+      }
+    },
+    {
+      "key": "case161",
+      "patient_id": "BrEaST@case161",
+      "label": 0,
+      "probabilities": {
+        "original": 0.16501204669475555,
+        "pair0_lesion": 0.11984162777662277,
+        "pair0_background": 0.15623874962329865,
+        "pair1_lesion": 0.16061252355575562,
+        "pair1_background": 0.09569106251001358,
+        "pair2_lesion": 0.13393285870552063,
+        "pair2_background": 0.05224211886525154,
+        "pair3_lesion": 0.11610407382249832,
+        "pair3_background": 0.17719541490077972
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2117173671722412,
+        "donor_relative_norm_change": 0.09468861110508442,
+        "mean_cosine_distance": 0.21459870040416718,
+        "donor_cosine_distance": 0.4140182211995125
+      }
+    },
+    {
+      "key": "case162",
+      "patient_id": "BrEaST@case162",
+      "label": 0,
+      "probabilities": {
+        "original": 0.2547059953212738,
+        "pair0_lesion": 0.06912413984537125,
+        "pair0_background": 0.359492689371109,
+        "pair1_lesion": 0.062126919627189636,
+        "pair1_background": 0.11034977436065674,
+        "pair2_lesion": 0.13158753514289856,
+        "pair2_background": 0.3515442907810211,
+        "pair3_lesion": 0.10415030270814896,
+        "pair3_background": 0.36145851016044617
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.20869961380958557,
+        "donor_relative_norm_change": 0.3739461861550808,
+        "mean_cosine_distance": 0.20700225234031677,
+        "donor_cosine_distance": 0.4085540696978569
+      }
+    },
+    {
+      "key": "case163",
+      "patient_id": "BrEaST@case163",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9048632383346558,
+        "pair0_lesion": 0.906674325466156,
+        "pair0_background": 0.919397234916687,
+        "pair1_lesion": 0.8428344130516052,
+        "pair1_background": 0.8640193939208984,
+        "pair2_lesion": 0.8804860711097717,
+        "pair2_background": 0.9267851710319519,
+        "pair3_lesion": 0.8872262239456177,
+        "pair3_background": 0.883987545967102
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.5472249388694763,
+        "donor_relative_norm_change": 0.33190111815929413,
+        "mean_cosine_distance": 0.549441933631897,
+        "donor_cosine_distance": 0.6893278807401657
+      }
+    },
+    {
+      "key": "case165",
+      "patient_id": "BrEaST@case165",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9460664987564087,
+        "pair0_lesion": 0.8845561742782593,
+        "pair0_background": 0.9271975755691528,
+        "pair1_lesion": 0.9398015141487122,
+        "pair1_background": 0.9155558943748474,
+        "pair2_lesion": 0.9161841869354248,
+        "pair2_background": 0.9740603566169739,
+        "pair3_lesion": 0.9425925612449646,
+        "pair3_background": 0.9705718755722046
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.31170958280563354,
+        "donor_relative_norm_change": 0.32544778659939766,
+        "mean_cosine_distance": 0.33147627115249634,
+        "donor_cosine_distance": 0.4812120348215103
+      }
+    },
+    {
+      "key": "case166",
+      "patient_id": "BrEaST@case166",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9531165957450867,
+        "pair0_lesion": 0.7342708706855774,
+        "pair0_background": 0.955388605594635,
+        "pair1_lesion": 0.6250674724578857,
+        "pair1_background": 0.7380427718162537,
+        "pair2_lesion": 0.694399893283844,
+        "pair2_background": 0.9439159035682678,
+        "pair3_lesion": 0.599615752696991,
+        "pair3_background": 0.8846735954284668
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.20341725647449493,
+        "donor_relative_norm_change": 0.18387678638100624,
+        "mean_cosine_distance": 0.20527224242687225,
+        "donor_cosine_distance": 0.37469441443681717
+      }
+    },
+    {
+      "key": "case167",
+      "patient_id": "BrEaST@case167",
+      "label": 0,
+      "probabilities": {
+        "original": 0.38088515400886536,
+        "pair0_lesion": 0.3576492667198181,
+        "pair0_background": 0.29836222529411316,
+        "pair1_lesion": 0.45962879061698914,
+        "pair1_background": 0.35639816522598267,
+        "pair2_lesion": 0.4297487735748291,
+        "pair2_background": 0.3968135118484497,
+        "pair3_lesion": 0.3725665211677551,
+        "pair3_background": 0.37770166993141174
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.14686647057533264,
+        "donor_relative_norm_change": 0.18028632923960686,
+        "mean_cosine_distance": 0.16035392880439758,
+        "donor_cosine_distance": 0.30501506477594376
+      }
+    },
+    {
+      "key": "case168",
+      "patient_id": "BrEaST@case168",
+      "label": 0,
+      "probabilities": {
+        "original": 0.38123103976249695,
+        "pair0_lesion": 0.08629736304283142,
+        "pair0_background": 0.4863487184047699,
+        "pair1_lesion": 0.22314785420894623,
+        "pair1_background": 0.564709484577179,
+        "pair2_lesion": 0.12382004410028458,
+        "pair2_background": 0.5735218524932861,
+        "pair3_lesion": 0.2356358915567398,
+        "pair3_background": 0.481169193983078
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.24130776524543762,
+        "donor_relative_norm_change": 0.21852868422865868,
+        "mean_cosine_distance": 0.2559335231781006,
+        "donor_cosine_distance": 0.46980107575654984
+      }
+    },
+    {
+      "key": "case169",
+      "patient_id": "BrEaST@case169",
+      "label": 0,
+      "probabilities": {
+        "original": 0.19086416065692902,
+        "pair0_lesion": 0.13327494263648987,
+        "pair0_background": 0.14951859414577484,
+        "pair1_lesion": 0.19341666996479034,
+        "pair1_background": 0.040709495544433594,
+        "pair2_lesion": 0.2504018545150757,
+        "pair2_background": 0.13693007826805115,
+        "pair3_lesion": 0.1835808902978897,
+        "pair3_background": 0.1984974443912506
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.4417458772659302,
+        "donor_relative_norm_change": 0.25030617415905,
+        "mean_cosine_distance": 0.43724045157432556,
+        "donor_cosine_distance": 0.5840861946344376
+      }
+    },
+    {
+      "key": "case170",
+      "patient_id": "BrEaST@case170",
+      "label": 1,
+      "probabilities": {
+        "original": 0.1249125525355339,
+        "pair0_lesion": 0.8376428484916687,
+        "pair0_background": 0.16084089875221252,
+        "pair1_lesion": 0.8682791590690613,
+        "pair1_background": 0.10559841990470886,
+        "pair2_lesion": 0.815783679485321,
+        "pair2_background": 0.13987277448177338,
+        "pair3_lesion": 0.8785218596458435,
+        "pair3_background": 0.06398670375347137
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.33459869027137756,
+        "donor_relative_norm_change": 0.24123121425509453,
+        "mean_cosine_distance": 0.342828631401062,
+        "donor_cosine_distance": 0.5831398665904999
+      }
+    },
+    {
+      "key": "case171",
+      "patient_id": "BrEaST@case171",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7195520997047424,
+        "pair0_lesion": 0.568878173828125,
+        "pair0_background": 0.7578849196434021,
+        "pair1_lesion": 0.558893084526062,
+        "pair1_background": 0.5310916900634766,
+        "pair2_lesion": 0.5828918814659119,
+        "pair2_background": 0.605892539024353,
+        "pair3_lesion": 0.5462918281555176,
+        "pair3_background": 0.6617893576622009
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2697671353816986,
+        "donor_relative_norm_change": 0.2606341578066349,
+        "mean_cosine_distance": 0.2801856994628906,
+        "donor_cosine_distance": 0.5226886942982674
+      }
+    },
+    {
+      "key": "case173",
+      "patient_id": "BrEaST@case173",
+      "label": 1,
+      "probabilities": {
+        "original": 0.6648920774459839,
+        "pair0_lesion": 0.4466221332550049,
+        "pair0_background": 0.5811372399330139,
+        "pair1_lesion": 0.4508898854255676,
+        "pair1_background": 0.7928592562675476,
+        "pair2_lesion": 0.39086011052131653,
+        "pair2_background": 0.7330430746078491,
+        "pair3_lesion": 0.4121072590351105,
+        "pair3_background": 0.5568650960922241
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.19728800654411316,
+        "donor_relative_norm_change": 0.23035291209816933,
+        "mean_cosine_distance": 0.21986332535743713,
+        "donor_cosine_distance": 0.37175869196653366
+      }
+    },
+    {
+      "key": "case174",
+      "patient_id": "BrEaST@case174",
+      "label": 1,
+      "probabilities": {
+        "original": 0.34945106506347656,
+        "pair0_lesion": 0.10534345358610153,
+        "pair0_background": 0.4608621299266815,
+        "pair1_lesion": 0.10373220592737198,
+        "pair1_background": 0.28849875926971436,
+        "pair2_lesion": 0.06165791675448418,
+        "pair2_background": 0.3824463486671448,
+        "pair3_lesion": 0.15210843086242676,
+        "pair3_background": 0.6233020424842834
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.10495706647634506,
+        "donor_relative_norm_change": 0.2018432691693306,
+        "mean_cosine_distance": 0.10167014598846436,
+        "donor_cosine_distance": 0.2601831778883934
+      }
+    },
+    {
+      "key": "case175",
+      "patient_id": "BrEaST@case175",
+      "label": 0,
+      "probabilities": {
+        "original": 0.2290261685848236,
+        "pair0_lesion": 0.11355885118246078,
+        "pair0_background": 0.22430144250392914,
+        "pair1_lesion": 0.09440910816192627,
+        "pair1_background": 0.34179162979125977,
+        "pair2_lesion": 0.13491839170455933,
+        "pair2_background": 0.2683902382850647,
+        "pair3_lesion": 0.05966855585575104,
+        "pair3_background": 0.19265493750572205
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2936239540576935,
+        "donor_relative_norm_change": 0.23053639009594917,
+        "mean_cosine_distance": 0.29253527522087097,
+        "donor_cosine_distance": 0.45386704057455063
+      }
+    },
+    {
+      "key": "case176",
+      "patient_id": "BrEaST@case176",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9994805455207825,
+        "pair0_lesion": 0.9949049949645996,
+        "pair0_background": 0.9993858337402344,
+        "pair1_lesion": 0.992936909198761,
+        "pair1_background": 0.9983875751495361,
+        "pair2_lesion": 0.9919942617416382,
+        "pair2_background": 0.9994899034500122,
+        "pair3_lesion": 0.9873464703559875,
+        "pair3_background": 0.9990212917327881
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.11454188823699951,
+        "donor_relative_norm_change": 0.18243610858917236,
+        "mean_cosine_distance": 0.114617258310318,
+        "donor_cosine_distance": 0.30053017288446426
+      }
+    },
+    {
+      "key": "case177",
+      "patient_id": "BrEaST@case177",
+      "label": 0,
+      "probabilities": {
+        "original": 0.557426929473877,
+        "pair0_lesion": 0.6550670862197876,
+        "pair0_background": 0.5315648317337036,
+        "pair1_lesion": 0.6331139802932739,
+        "pair1_background": 0.5439538359642029,
+        "pair2_lesion": 0.6351368427276611,
+        "pair2_background": 0.6305309534072876,
+        "pair3_lesion": 0.6372877955436707,
+        "pair3_background": 0.5738741755485535
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.45764070749282837,
+        "donor_relative_norm_change": 0.2620997875928879,
+        "mean_cosine_distance": 0.46145787835121155,
+        "donor_cosine_distance": 0.6230182349681854
+      }
+    },
+    {
+      "key": "case178",
+      "patient_id": "BrEaST@case178",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9181582927703857,
+        "pair0_lesion": 0.7320073246955872,
+        "pair0_background": 0.9294394254684448,
+        "pair1_lesion": 0.7329303026199341,
+        "pair1_background": 0.8925398588180542,
+        "pair2_lesion": 0.7784996628761292,
+        "pair2_background": 0.9014838337898254,
+        "pair3_lesion": 0.7464362978935242,
+        "pair3_background": 0.9147129058837891
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2730962634086609,
+        "donor_relative_norm_change": 0.31031273677945137,
+        "mean_cosine_distance": 0.2896847724914551,
+        "donor_cosine_distance": 0.4677894040942192
+      }
+    },
+    {
+      "key": "case179",
+      "patient_id": "BrEaST@case179",
+      "label": 0,
+      "probabilities": {
+        "original": 0.8638190627098083,
+        "pair0_lesion": 0.5989726185798645,
+        "pair0_background": 0.9244292974472046,
+        "pair1_lesion": 0.5837027430534363,
+        "pair1_background": 0.7637441754341125,
+        "pair2_lesion": 0.5544354915618896,
+        "pair2_background": 0.6875393986701965,
+        "pair3_lesion": 0.5594652891159058,
+        "pair3_background": 0.8680779337882996
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1661394089460373,
+        "donor_relative_norm_change": 0.12109402194619179,
+        "mean_cosine_distance": 0.17147061228752136,
+        "donor_cosine_distance": 0.3466929569840431
+      }
+    },
+    {
+      "key": "case180",
+      "patient_id": "BrEaST@case180",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9067054986953735,
+        "pair0_lesion": 0.872409462928772,
+        "pair0_background": 0.9311089515686035,
+        "pair1_lesion": 0.8241475224494934,
+        "pair1_background": 0.844508945941925,
+        "pair2_lesion": 0.8695371150970459,
+        "pair2_background": 0.9097248911857605,
+        "pair3_lesion": 0.838985025882721,
+        "pair3_background": 0.878434419631958
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3590637743473053,
+        "donor_relative_norm_change": 0.1971533428877592,
+        "mean_cosine_distance": 0.37137553095817566,
+        "donor_cosine_distance": 0.5943745076656342
+      }
+    },
+    {
+      "key": "case181",
+      "patient_id": "BrEaST@case181",
+      "label": 0,
+      "probabilities": {
+        "original": 0.08301394432783127,
+        "pair0_lesion": 0.16424952447414398,
+        "pair0_background": 0.11085698008537292,
+        "pair1_lesion": 0.16546215116977692,
+        "pair1_background": 0.10694707930088043,
+        "pair2_lesion": 0.1564910113811493,
+        "pair2_background": 0.08055117726325989,
+        "pair3_lesion": 0.1430811882019043,
+        "pair3_background": 0.0727933719754219
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.21180665493011475,
+        "donor_relative_norm_change": 0.09945087879896164,
+        "mean_cosine_distance": 0.23026399314403534,
+        "donor_cosine_distance": 0.33393001556396484
+      }
+    },
+    {
+      "key": "case182",
+      "patient_id": "BrEaST@case182",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9047894477844238,
+        "pair0_lesion": 0.34461650252342224,
+        "pair0_background": 0.8869603276252747,
+        "pair1_lesion": 0.39702674746513367,
+        "pair1_background": 0.6763680577278137,
+        "pair2_lesion": 0.39067307114601135,
+        "pair2_background": 0.8840530514717102,
+        "pair3_lesion": 0.36856821179389954,
+        "pair3_background": 0.8947672247886658
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.21117210388183594,
+        "donor_relative_norm_change": 0.1537432111799717,
+        "mean_cosine_distance": 0.22156895697116852,
+        "donor_cosine_distance": 0.3722458854317665
+      }
+    },
+    {
+      "key": "case183",
+      "patient_id": "BrEaST@case183",
+      "label": 0,
+      "probabilities": {
+        "original": 0.23971764743328094,
+        "pair0_lesion": 0.516829788684845,
+        "pair0_background": 0.22691164910793304,
+        "pair1_lesion": 0.4947085380554199,
+        "pair1_background": 0.1415896713733673,
+        "pair2_lesion": 0.5402202606201172,
+        "pair2_background": 0.12481839954853058,
+        "pair3_lesion": 0.443218469619751,
+        "pair3_background": 0.1542748063802719
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3450413644313812,
+        "donor_relative_norm_change": 0.26858795434236526,
+        "mean_cosine_distance": 0.3569542169570923,
+        "donor_cosine_distance": 0.498933844268322
+      }
+    },
+    {
+      "key": "case184",
+      "patient_id": "BrEaST@case184",
+      "label": 0,
+      "probabilities": {
+        "original": 0.0376356802880764,
+        "pair0_lesion": 0.15177388489246368,
+        "pair0_background": 0.024225324392318726,
+        "pair1_lesion": 0.22281034290790558,
+        "pair1_background": 0.020306289196014404,
+        "pair2_lesion": 0.16730442643165588,
+        "pair2_background": 0.035123202949762344,
+        "pair3_lesion": 0.21141768991947174,
+        "pair3_background": 0.0640580877661705
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.23627601563930511,
+        "donor_relative_norm_change": 0.15256199054419994,
+        "mean_cosine_distance": 0.23746490478515625,
+        "donor_cosine_distance": 0.43678805232048035
+      }
+    },
+    {
+      "key": "case185",
+      "patient_id": "BrEaST@case185",
+      "label": 0,
+      "probabilities": {
+        "original": 0.010099826380610466,
+        "pair0_lesion": 0.9501919150352478,
+        "pair0_background": 0.0016101925866678357,
+        "pair1_lesion": 0.9411262273788452,
+        "pair1_background": 0.001383954077027738,
+        "pair2_lesion": 0.9469237327575684,
+        "pair2_background": 0.0009593958384357393,
+        "pair3_lesion": 0.9683786630630493,
+        "pair3_background": 0.0009861327707767487
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.17205804586410522,
+        "donor_relative_norm_change": 0.18623604625463486,
+        "mean_cosine_distance": 0.18330273032188416,
+        "donor_cosine_distance": 0.3198730796575546
+      }
+    },
+    {
+      "key": "case187",
+      "patient_id": "BrEaST@case187",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9433316588401794,
+        "pair0_lesion": 0.9413007497787476,
+        "pair0_background": 0.920170783996582,
+        "pair1_lesion": 0.9470589756965637,
+        "pair1_background": 0.9337220191955566,
+        "pair2_lesion": 0.9552363753318787,
+        "pair2_background": 0.9368276000022888,
+        "pair3_lesion": 0.954058825969696,
+        "pair3_background": 0.9665043354034424
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.37705984711647034,
+        "donor_relative_norm_change": 0.3009934350848198,
+        "mean_cosine_distance": 0.38162848353385925,
+        "donor_cosine_distance": 0.5967899113893509
+      }
+    },
+    {
+      "key": "case188",
+      "patient_id": "BrEaST@case188",
+      "label": 0,
+      "probabilities": {
+        "original": 0.30908048152923584,
+        "pair0_lesion": 0.8738123178482056,
+        "pair0_background": 0.16454006731510162,
+        "pair1_lesion": 0.8596257567405701,
+        "pair1_background": 0.22175824642181396,
+        "pair2_lesion": 0.8786894083023071,
+        "pair2_background": 0.2964182198047638,
+        "pair3_lesion": 0.8933484554290771,
+        "pair3_background": 0.2219979166984558
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.21018929779529572,
+        "donor_relative_norm_change": 0.2103537730872631,
+        "mean_cosine_distance": 0.2254888266324997,
+        "donor_cosine_distance": 0.4435865879058838
+      }
+    },
+    {
+      "key": "case189",
+      "patient_id": "BrEaST@case189",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7971489429473877,
+        "pair0_lesion": 0.8705535531044006,
+        "pair0_background": 0.8288413286209106,
+        "pair1_lesion": 0.8666597604751587,
+        "pair1_background": 0.764897346496582,
+        "pair2_lesion": 0.8569079041481018,
+        "pair2_background": 0.7778478264808655,
+        "pair3_lesion": 0.8714273571968079,
+        "pair3_background": 0.7766820192337036
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3087562918663025,
+        "donor_relative_norm_change": 0.2637261226773262,
+        "mean_cosine_distance": 0.3179130554199219,
+        "donor_cosine_distance": 0.5123339891433716
+      }
+    },
+    {
+      "key": "case190",
+      "patient_id": "BrEaST@case190",
+      "label": 1,
+      "probabilities": {
+        "original": 0.6851446032524109,
+        "pair0_lesion": 0.4876272678375244,
+        "pair0_background": 0.5673784613609314,
+        "pair1_lesion": 0.4972994923591614,
+        "pair1_background": 0.8419349789619446,
+        "pair2_lesion": 0.3097343444824219,
+        "pair2_background": 0.8535993695259094,
+        "pair3_lesion": 0.6113094091415405,
+        "pair3_background": 0.7680287957191467
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.14913059771060944,
+        "donor_relative_norm_change": 0.21408484131097794,
+        "mean_cosine_distance": 0.14626461267471313,
+        "donor_cosine_distance": 0.3471767529845238
+      }
+    },
+    {
+      "key": "case191",
+      "patient_id": "BrEaST@case191",
+      "label": 0,
+      "probabilities": {
+        "original": 0.5202943682670593,
+        "pair0_lesion": 0.6449845433235168,
+        "pair0_background": 0.514331042766571,
+        "pair1_lesion": 0.6171507239341736,
+        "pair1_background": 0.4616539478302002,
+        "pair2_lesion": 0.6406595706939697,
+        "pair2_background": 0.43195903301239014,
+        "pair3_lesion": 0.651244044303894,
+        "pair3_background": 0.5580521821975708
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.4750691056251526,
+        "donor_relative_norm_change": 0.3744490146636963,
+        "mean_cosine_distance": 0.4703406095504761,
+        "donor_cosine_distance": 0.6666732132434845
+      }
+    },
+    {
+      "key": "case192",
+      "patient_id": "BrEaST@case192",
+      "label": 0,
+      "probabilities": {
+        "original": 0.5585486888885498,
+        "pair0_lesion": 0.7214532494544983,
+        "pair0_background": 0.41953733563423157,
+        "pair1_lesion": 0.84268718957901,
+        "pair1_background": 0.8527013659477234,
+        "pair2_lesion": 0.8092657327651978,
+        "pair2_background": 0.46841368079185486,
+        "pair3_lesion": 0.7679799199104309,
+        "pair3_background": 0.3801138997077942
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.47651296854019165,
+        "donor_relative_norm_change": 0.26059598475694656,
+        "mean_cosine_distance": 0.4780297875404358,
+        "donor_cosine_distance": 0.6872251927852631
+      }
+    },
+    {
+      "key": "case193",
+      "patient_id": "BrEaST@case193",
+      "label": 0,
+      "probabilities": {
+        "original": 0.6988188028335571,
+        "pair0_lesion": 0.9002780318260193,
+        "pair0_background": 0.7488617897033691,
+        "pair1_lesion": 0.9015527963638306,
+        "pair1_background": 0.49912258982658386,
+        "pair2_lesion": 0.9064005017280579,
+        "pair2_background": 0.7816650867462158,
+        "pair3_lesion": 0.9152307510375977,
+        "pair3_background": 0.6763174533843994
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.28032833337783813,
+        "donor_relative_norm_change": 0.2816240191459656,
+        "mean_cosine_distance": 0.27991801500320435,
+        "donor_cosine_distance": 0.5780662447214127
+      }
+    },
+    {
+      "key": "case194",
+      "patient_id": "BrEaST@case194",
+      "label": 0,
+      "probabilities": {
+        "original": 0.1690744161605835,
+        "pair0_lesion": 0.5964419841766357,
+        "pair0_background": 0.16013529896736145,
+        "pair1_lesion": 0.6881727576255798,
+        "pair1_background": 0.29263511300086975,
+        "pair2_lesion": 0.6214082837104797,
+        "pair2_background": 0.1764933466911316,
+        "pair3_lesion": 0.6214996576309204,
+        "pair3_background": 0.1228928193449974
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.13579237461090088,
+        "donor_relative_norm_change": 0.31074537336826324,
+        "mean_cosine_distance": 0.14900130033493042,
+        "donor_cosine_distance": 0.38093507289886475
+      }
+    },
+    {
+      "key": "case196",
+      "patient_id": "BrEaST@case196",
+      "label": 0,
+      "probabilities": {
+        "original": 0.2593093812465668,
+        "pair0_lesion": 0.2632971405982971,
+        "pair0_background": 0.27418461441993713,
+        "pair1_lesion": 0.26875415444374084,
+        "pair1_background": 0.18767663836479187,
+        "pair2_lesion": 0.24426881968975067,
+        "pair2_background": 0.3527630567550659,
+        "pair3_lesion": 0.2350052148103714,
+        "pair3_background": 0.33039310574531555
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2972058951854706,
+        "donor_relative_norm_change": 0.24846698343753815,
+        "mean_cosine_distance": 0.30524981021881104,
+        "donor_cosine_distance": 0.5422061681747437
+      }
+    },
+    {
+      "key": "case197",
+      "patient_id": "BrEaST@case197",
+      "label": 0,
+      "probabilities": {
+        "original": 0.17498897016048431,
+        "pair0_lesion": 0.09359815716743469,
+        "pair0_background": 0.06203264370560646,
+        "pair1_lesion": 0.30722182989120483,
+        "pair1_background": 0.1444440335035324,
+        "pair2_lesion": 0.09204330295324326,
+        "pair2_background": 0.13329091668128967,
+        "pair3_lesion": 0.21647697687149048,
+        "pair3_background": 0.15832678973674774
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.13209077715873718,
+        "donor_relative_norm_change": 0.14317637495696545,
+        "mean_cosine_distance": 0.1443822830915451,
+        "donor_cosine_distance": 0.2611970454454422
+      }
+    },
+    {
+      "key": "case198",
+      "patient_id": "BrEaST@case198",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9943205118179321,
+        "pair0_lesion": 0.9576587677001953,
+        "pair0_background": 0.9981204867362976,
+        "pair1_lesion": 0.9591301679611206,
+        "pair1_background": 0.899591326713562,
+        "pair2_lesion": 0.9648943543434143,
+        "pair2_background": 0.994806706905365,
+        "pair3_lesion": 0.9542665481567383,
+        "pair3_background": 0.997306227684021
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.19012215733528137,
+        "donor_relative_norm_change": 0.18180900439620018,
+        "mean_cosine_distance": 0.19305002689361572,
+        "donor_cosine_distance": 0.38206685334444046
+      }
+    },
+    {
+      "key": "case199",
+      "patient_id": "BrEaST@case199",
+      "label": 1,
+      "probabilities": {
+        "original": 0.17772044241428375,
+        "pair0_lesion": 0.10651079565286636,
+        "pair0_background": 0.17270642518997192,
+        "pair1_lesion": 0.10912983119487762,
+        "pair1_background": 0.1763228327035904,
+        "pair2_lesion": 0.11399461328983307,
+        "pair2_background": 0.10162077099084854,
+        "pair3_lesion": 0.12003278732299805,
+        "pair3_background": 0.14758607745170593
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.27859511971473694,
+        "donor_relative_norm_change": 0.1926112212240696,
+        "mean_cosine_distance": 0.30533742904663086,
+        "donor_cosine_distance": 0.3572649210691452
+      }
+    },
+    {
+      "key": "case200",
+      "patient_id": "BrEaST@case200",
+      "label": 0,
+      "probabilities": {
+        "original": 0.16699610650539398,
+        "pair0_lesion": 0.20076990127563477,
+        "pair0_background": 0.10969066619873047,
+        "pair1_lesion": 0.20344054698944092,
+        "pair1_background": 0.17888855934143066,
+        "pair2_lesion": 0.22083815932273865,
+        "pair2_background": 0.17157427966594696,
+        "pair3_lesion": 0.2372055947780609,
+        "pair3_background": 0.16328279674053192
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.18125757575035095,
+        "donor_relative_norm_change": 0.37477289140224457,
+        "mean_cosine_distance": 0.19544222950935364,
+        "donor_cosine_distance": 0.44383756071329117
+      }
+    },
+    {
+      "key": "case201",
+      "patient_id": "BrEaST@case201",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9417740106582642,
+        "pair0_lesion": 0.9573466181755066,
+        "pair0_background": 0.9172757863998413,
+        "pair1_lesion": 0.9567194581031799,
+        "pair1_background": 0.9676021933555603,
+        "pair2_lesion": 0.9471195936203003,
+        "pair2_background": 0.9357816576957703,
+        "pair3_lesion": 0.9483020901679993,
+        "pair3_background": 0.9238697290420532
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.30813923478126526,
+        "donor_relative_norm_change": 0.22213752567768097,
+        "mean_cosine_distance": 0.313332200050354,
+        "donor_cosine_distance": 0.5188483148813248
+      }
+    },
+    {
+      "key": "case202",
+      "patient_id": "BrEaST@case202",
+      "label": 0,
+      "probabilities": {
+        "original": 0.19262288510799408,
+        "pair0_lesion": 0.0241085197776556,
+        "pair0_background": 0.11884643137454987,
+        "pair1_lesion": 0.01814347505569458,
+        "pair1_background": 0.23773561418056488,
+        "pair2_lesion": 0.029500944539904594,
+        "pair2_background": 0.09088324755430222,
+        "pair3_lesion": 0.038883160799741745,
+        "pair3_background": 0.9104443788528442
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.13583138585090637,
+        "donor_relative_norm_change": 0.3251088187098503,
+        "mean_cosine_distance": 0.16033419966697693,
+        "donor_cosine_distance": 0.3480459824204445
+      }
+    },
+    {
+      "key": "case203",
+      "patient_id": "BrEaST@case203",
+      "label": 0,
+      "probabilities": {
+        "original": 0.20343756675720215,
+        "pair0_lesion": 0.04539990425109863,
+        "pair0_background": 0.23579514026641846,
+        "pair1_lesion": 0.049507372081279755,
+        "pair1_background": 0.5606857538223267,
+        "pair2_lesion": 0.033531688153743744,
+        "pair2_background": 0.06852667033672333,
+        "pair3_lesion": 0.02060832269489765,
+        "pair3_background": 0.31581076979637146
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.23374560475349426,
+        "donor_relative_norm_change": 0.22775254398584366,
+        "mean_cosine_distance": 0.2472621500492096,
+        "donor_cosine_distance": 0.480812206864357
+      }
+    },
+    {
+      "key": "case204",
+      "patient_id": "BrEaST@case204",
+      "label": 0,
+      "probabilities": {
+        "original": 0.982951819896698,
+        "pair0_lesion": 0.9748774766921997,
+        "pair0_background": 0.9781553149223328,
+        "pair1_lesion": 0.9797514081001282,
+        "pair1_background": 0.9841403961181641,
+        "pair2_lesion": 0.9773700833320618,
+        "pair2_background": 0.9872831106185913,
+        "pair3_lesion": 0.9789413213729858,
+        "pair3_background": 0.9728110432624817
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.30298763513565063,
+        "donor_relative_norm_change": 0.23204319551587105,
+        "mean_cosine_distance": 0.31161195039749146,
+        "donor_cosine_distance": 0.4882305935025215
+      }
+    },
+    {
+      "key": "case205",
+      "patient_id": "BrEaST@case205",
+      "label": 1,
+      "probabilities": {
+        "original": 0.11146427690982819,
+        "pair0_lesion": 0.3614184856414795,
+        "pair0_background": 0.11332216113805771,
+        "pair1_lesion": 0.39987480640411377,
+        "pair1_background": 0.11805938929319382,
+        "pair2_lesion": 0.30858176946640015,
+        "pair2_background": 0.05315766856074333,
+        "pair3_lesion": 0.3307260572910309,
+        "pair3_background": 0.09079443663358688
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.43238183856010437,
+        "donor_relative_norm_change": 0.38509632647037506,
+        "mean_cosine_distance": 0.44643718004226685,
+        "donor_cosine_distance": 0.48440250009298325
+      }
+    },
+    {
+      "key": "case206",
+      "patient_id": "BrEaST@case206",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9658069610595703,
+        "pair0_lesion": 0.9240270853042603,
+        "pair0_background": 0.9809813499450684,
+        "pair1_lesion": 0.9280070066452026,
+        "pair1_background": 0.9729191064834595,
+        "pair2_lesion": 0.9009856581687927,
+        "pair2_background": 0.9611358046531677,
+        "pair3_lesion": 0.8857291340827942,
+        "pair3_background": 0.9544249773025513
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.18548524379730225,
+        "donor_relative_norm_change": 0.23526553064584732,
+        "mean_cosine_distance": 0.2014741748571396,
+        "donor_cosine_distance": 0.41838230192661285
+      }
+    },
+    {
+      "key": "case207",
+      "patient_id": "BrEaST@case207",
+      "label": 0,
+      "probabilities": {
+        "original": 0.5207313299179077,
+        "pair0_lesion": 0.2362741231918335,
+        "pair0_background": 0.3739006221294403,
+        "pair1_lesion": 0.19322291016578674,
+        "pair1_background": 0.5532984733581543,
+        "pair2_lesion": 0.22814969718456268,
+        "pair2_background": 0.2675800919532776,
+        "pair3_lesion": 0.2374575436115265,
+        "pair3_background": 0.6778682470321655
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.204090878367424,
+        "donor_relative_norm_change": 0.14490171894431114,
+        "mean_cosine_distance": 0.20873527228832245,
+        "donor_cosine_distance": 0.3860907256603241
+      }
+    },
+    {
+      "key": "case208",
+      "patient_id": "BrEaST@case208",
+      "label": 0,
+      "probabilities": {
+        "original": 0.3934004604816437,
+        "pair0_lesion": 0.9039763808250427,
+        "pair0_background": 0.4493385851383209,
+        "pair1_lesion": 0.8614323735237122,
+        "pair1_background": 0.25812387466430664,
+        "pair2_lesion": 0.8828206658363342,
+        "pair2_background": 0.2935795783996582,
+        "pair3_lesion": 0.9059077501296997,
+        "pair3_background": 0.47333824634552
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.44084757566452026,
+        "donor_relative_norm_change": 0.27232689782977104,
+        "mean_cosine_distance": 0.4392971694469452,
+        "donor_cosine_distance": 0.5418352037668228
+      }
+    },
+    {
+      "key": "case210",
+      "patient_id": "BrEaST@case210",
+      "label": 0,
+      "probabilities": {
+        "original": 0.30568599700927734,
+        "pair0_lesion": 0.908953845500946,
+        "pair0_background": 0.2615676522254944,
+        "pair1_lesion": 0.9490256905555725,
+        "pair1_background": 0.08346858620643616,
+        "pair2_lesion": 0.9190467000007629,
+        "pair2_background": 0.4665268361568451,
+        "pair3_lesion": 0.9455968141555786,
+        "pair3_background": 0.3333267569541931
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.18245793879032135,
+        "donor_relative_norm_change": 0.15544331446290016,
+        "mean_cosine_distance": 0.17874492704868317,
+        "donor_cosine_distance": 0.35237085074186325
+      }
+    },
+    {
+      "key": "case211",
+      "patient_id": "BrEaST@case211",
+      "label": 1,
+      "probabilities": {
+        "original": 0.8479079604148865,
+        "pair0_lesion": 0.7874473929405212,
+        "pair0_background": 0.8412860631942749,
+        "pair1_lesion": 0.8513246774673462,
+        "pair1_background": 0.8654988408088684,
+        "pair2_lesion": 0.7944687604904175,
+        "pair2_background": 0.8769880533218384,
+        "pair3_lesion": 0.6298058032989502,
+        "pair3_background": 0.578521728515625
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.204468235373497,
+        "donor_relative_norm_change": 0.31308138743042946,
+        "mean_cosine_distance": 0.2115510106086731,
+        "donor_cosine_distance": 0.46129728108644485
+      }
+    },
+    {
+      "key": "case212",
+      "patient_id": "BrEaST@case212",
+      "label": 1,
+      "probabilities": {
+        "original": 0.2888055145740509,
+        "pair0_lesion": 0.10163071006536484,
+        "pair0_background": 0.48184362053871155,
+        "pair1_lesion": 0.08031704276800156,
+        "pair1_background": 0.19331340491771698,
+        "pair2_lesion": 0.08378662914037704,
+        "pair2_background": 0.2522236108779907,
+        "pair3_lesion": 0.07531977444887161,
+        "pair3_background": 0.16892805695533752
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.15591312944889069,
+        "donor_relative_norm_change": 0.3395424708724022,
+        "mean_cosine_distance": 0.15975652635097504,
+        "donor_cosine_distance": 0.4052409380674362
+      }
+    },
+    {
+      "key": "case214",
+      "patient_id": "BrEaST@case214",
+      "label": 0,
+      "probabilities": {
+        "original": 0.349285751581192,
+        "pair0_lesion": 0.3603764474391937,
+        "pair0_background": 0.419310063123703,
+        "pair1_lesion": 0.4072735011577606,
+        "pair1_background": 0.2893385887145996,
+        "pair2_lesion": 0.35647156834602356,
+        "pair2_background": 0.3560084104537964,
+        "pair3_lesion": 0.3213878571987152,
+        "pair3_background": 0.2804361581802368
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.45407772064208984,
+        "donor_relative_norm_change": 0.2793964296579361,
+        "mean_cosine_distance": 0.46332183480262756,
+        "donor_cosine_distance": 0.610626220703125
+      }
+    },
+    {
+      "key": "case215",
+      "patient_id": "BrEaST@case215",
+      "label": 0,
+      "probabilities": {
+        "original": 0.8331152200698853,
+        "pair0_lesion": 0.35808250308036804,
+        "pair0_background": 0.7720354199409485,
+        "pair1_lesion": 0.4504493176937103,
+        "pair1_background": 0.8697525858879089,
+        "pair2_lesion": 0.3884871304035187,
+        "pair2_background": 0.8350821137428284,
+        "pair3_lesion": 0.3829057216644287,
+        "pair3_background": 0.826132595539093
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.23529879748821259,
+        "donor_relative_norm_change": 0.1928010992705822,
+        "mean_cosine_distance": 0.24821600317955017,
+        "donor_cosine_distance": 0.4265422448515892
+      }
+    },
+    {
+      "key": "case216",
+      "patient_id": "BrEaST@case216",
+      "label": 0,
+      "probabilities": {
+        "original": 0.15034660696983337,
+        "pair0_lesion": 0.6881780028343201,
+        "pair0_background": 0.7018287181854248,
+        "pair1_lesion": 0.7394475340843201,
+        "pair1_background": 0.3122979998588562,
+        "pair2_lesion": 0.5589653253555298,
+        "pair2_background": 0.2863038182258606,
+        "pair3_lesion": 0.6871112585067749,
+        "pair3_background": 0.5380479097366333
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.16359633207321167,
+        "donor_relative_norm_change": 0.19507772848010063,
+        "mean_cosine_distance": 0.15868821740150452,
+        "donor_cosine_distance": 0.32193972170352936
+      }
+    },
+    {
+      "key": "case217",
+      "patient_id": "BrEaST@case217",
+      "label": 0,
+      "probabilities": {
+        "original": 0.2507023811340332,
+        "pair0_lesion": 0.4912918508052826,
+        "pair0_background": 0.06764982640743256,
+        "pair1_lesion": 0.49392226338386536,
+        "pair1_background": 0.2877741754055023,
+        "pair2_lesion": 0.5302339792251587,
+        "pair2_background": 0.17582541704177856,
+        "pair3_lesion": 0.2962417006492615,
+        "pair3_background": 0.1449476182460785
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3371894955635071,
+        "donor_relative_norm_change": 0.34493183344602585,
+        "mean_cosine_distance": 0.3511701226234436,
+        "donor_cosine_distance": 0.5988088995218277
+      }
+    },
+    {
+      "key": "case218",
+      "patient_id": "BrEaST@case218",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9907428622245789,
+        "pair0_lesion": 0.9538596272468567,
+        "pair0_background": 0.9923305511474609,
+        "pair1_lesion": 0.9092614650726318,
+        "pair1_background": 0.9908115863800049,
+        "pair2_lesion": 0.9560071229934692,
+        "pair2_background": 0.9849228858947754,
+        "pair3_lesion": 0.9036222100257874,
+        "pair3_background": 0.9854710102081299
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.28612324595451355,
+        "donor_relative_norm_change": 0.17725465074181557,
+        "mean_cosine_distance": 0.2847385108470917,
+        "donor_cosine_distance": 0.4350716695189476
+      }
+    },
+    {
+      "key": "case219",
+      "patient_id": "BrEaST@case219",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9732972979545593,
+        "pair0_lesion": 0.7549242973327637,
+        "pair0_background": 0.940790593624115,
+        "pair1_lesion": 0.7368105053901672,
+        "pair1_background": 0.9343756437301636,
+        "pair2_lesion": 0.762244701385498,
+        "pair2_background": 0.9678840041160583,
+        "pair3_lesion": 0.7747407555580139,
+        "pair3_background": 0.908449113368988
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.22540345788002014,
+        "donor_relative_norm_change": 0.18659557029604912,
+        "mean_cosine_distance": 0.2324373722076416,
+        "donor_cosine_distance": 0.4258390739560127
+      }
+    },
+    {
+      "key": "case220",
+      "patient_id": "BrEaST@case220",
+      "label": 0,
+      "probabilities": {
+        "original": 0.1292692869901657,
+        "pair0_lesion": 0.10971891134977341,
+        "pair0_background": 0.1290772557258606,
+        "pair1_lesion": 0.0994325503706932,
+        "pair1_background": 0.23465828597545624,
+        "pair2_lesion": 0.13900351524353027,
+        "pair2_background": 0.1340840458869934,
+        "pair3_lesion": 0.12681062519550323,
+        "pair3_background": 0.12473122030496597
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3817487061023712,
+        "donor_relative_norm_change": 0.340224027633667,
+        "mean_cosine_distance": 0.39514482021331787,
+        "donor_cosine_distance": 0.5941157788038254
+      }
+    },
+    {
+      "key": "case221",
+      "patient_id": "BrEaST@case221",
+      "label": 1,
+      "probabilities": {
+        "original": 0.6268286108970642,
+        "pair0_lesion": 0.46486014127731323,
+        "pair0_background": 0.7623839378356934,
+        "pair1_lesion": 0.4281400144100189,
+        "pair1_background": 0.7069024443626404,
+        "pair2_lesion": 0.4897562265396118,
+        "pair2_background": 0.7863653898239136,
+        "pair3_lesion": 0.45855581760406494,
+        "pair3_background": 0.5214108824729919
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.22017845511436462,
+        "donor_relative_norm_change": 0.2906569764018059,
+        "mean_cosine_distance": 0.2255752980709076,
+        "donor_cosine_distance": 0.46915099769830704
+      }
+    },
+    {
+      "key": "case222",
+      "patient_id": "BrEaST@case222",
+      "label": 0,
+      "probabilities": {
+        "original": 0.6910311579704285,
+        "pair0_lesion": 0.7514263391494751,
+        "pair0_background": 0.6641741991043091,
+        "pair1_lesion": 0.7165570855140686,
+        "pair1_background": 0.7687801122665405,
+        "pair2_lesion": 0.7873390913009644,
+        "pair2_background": 0.7949596047401428,
+        "pair3_lesion": 0.795006275177002,
+        "pair3_background": 0.7246010899543762
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2559244930744171,
+        "donor_relative_norm_change": 0.3239373713731766,
+        "mean_cosine_distance": 0.260576456785202,
+        "donor_cosine_distance": 0.4162786453962326
+      }
+    },
+    {
+      "key": "case223",
+      "patient_id": "BrEaST@case223",
+      "label": 0,
+      "probabilities": {
+        "original": 0.04674181342124939,
+        "pair0_lesion": 0.3469187915325165,
+        "pair0_background": 0.07396683096885681,
+        "pair1_lesion": 0.5058639645576477,
+        "pair1_background": 0.04669075086712837,
+        "pair2_lesion": 0.43813663721084595,
+        "pair2_background": 0.03647817671298981,
+        "pair3_lesion": 0.45369648933410645,
+        "pair3_background": 0.04419170692563057
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.32840362191200256,
+        "donor_relative_norm_change": 0.4210924580693245,
+        "mean_cosine_distance": 0.33885353803634644,
+        "donor_cosine_distance": 0.5193543508648872
+      }
+    },
+    {
+      "key": "case226",
+      "patient_id": "BrEaST@case226",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9969503283500671,
+        "pair0_lesion": 0.7045273184776306,
+        "pair0_background": 0.9737709164619446,
+        "pair1_lesion": 0.6247245669364929,
+        "pair1_background": 0.9172703623771667,
+        "pair2_lesion": 0.7445589900016785,
+        "pair2_background": 0.9727886915206909,
+        "pair3_lesion": 0.7775716781616211,
+        "pair3_background": 0.9936105608940125
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.11855342239141464,
+        "donor_relative_norm_change": 0.19380014389753342,
+        "mean_cosine_distance": 0.11438566446304321,
+        "donor_cosine_distance": 0.2926524206995964
+      }
+    },
+    {
+      "key": "case227",
+      "patient_id": "BrEaST@case227",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9055274724960327,
+        "pair0_lesion": 0.18170394003391266,
+        "pair0_background": 0.7361823916435242,
+        "pair1_lesion": 0.32875147461891174,
+        "pair1_background": 0.9673383235931396,
+        "pair2_lesion": 0.3304543197154999,
+        "pair2_background": 0.7697304487228394,
+        "pair3_lesion": 0.1628345102071762,
+        "pair3_background": 0.8120818138122559
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.12212693691253662,
+        "donor_relative_norm_change": 0.10517639294266701,
+        "mean_cosine_distance": 0.12124665826559067,
+        "donor_cosine_distance": 0.2668541967868805
+      }
+    },
+    {
+      "key": "case228",
+      "patient_id": "BrEaST@case228",
+      "label": 1,
+      "probabilities": {
+        "original": 0.7726654410362244,
+        "pair0_lesion": 0.5088587403297424,
+        "pair0_background": 0.7383667826652527,
+        "pair1_lesion": 0.2774168848991394,
+        "pair1_background": 0.297690212726593,
+        "pair2_lesion": 0.2185661792755127,
+        "pair2_background": 0.5225744247436523,
+        "pair3_lesion": 0.400605171918869,
+        "pair3_background": 0.7571741342544556
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2527805268764496,
+        "donor_relative_norm_change": 0.19554145261645317,
+        "mean_cosine_distance": 0.2609333395957947,
+        "donor_cosine_distance": 0.3861384242773056
+      }
+    },
+    {
+      "key": "case229",
+      "patient_id": "BrEaST@case229",
+      "label": 0,
+      "probabilities": {
+        "original": 0.6189529895782471,
+        "pair0_lesion": 0.5413400530815125,
+        "pair0_background": 0.5908361077308655,
+        "pair1_lesion": 0.5428560376167297,
+        "pair1_background": 0.5748917460441589,
+        "pair2_lesion": 0.5262005925178528,
+        "pair2_background": 0.5330880880355835,
+        "pair3_lesion": 0.5595270395278931,
+        "pair3_background": 0.7033283114433289
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.29920172691345215,
+        "donor_relative_norm_change": 0.4167817533016205,
+        "mean_cosine_distance": 0.304020494222641,
+        "donor_cosine_distance": 0.5604967623949051
+      }
+    },
+    {
+      "key": "case230",
+      "patient_id": "BrEaST@case230",
+      "label": 1,
+      "probabilities": {
+        "original": 0.7721351981163025,
+        "pair0_lesion": 0.6015843152999878,
+        "pair0_background": 0.4791826605796814,
+        "pair1_lesion": 0.6456041932106018,
+        "pair1_background": 0.8128789067268372,
+        "pair2_lesion": 0.468605637550354,
+        "pair2_background": 0.5096034407615662,
+        "pair3_lesion": 0.5402461290359497,
+        "pair3_background": 0.8830137848854065
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.22826018929481506,
+        "donor_relative_norm_change": 0.3067966476082802,
+        "mean_cosine_distance": 0.2345552146434784,
+        "donor_cosine_distance": 0.480843648314476
+      }
+    },
+    {
+      "key": "case231",
+      "patient_id": "BrEaST@case231",
+      "label": 0,
+      "probabilities": {
+        "original": 0.1082175225019455,
+        "pair0_lesion": 0.37420418858528137,
+        "pair0_background": 0.13752955198287964,
+        "pair1_lesion": 0.42064860463142395,
+        "pair1_background": 0.07869047671556473,
+        "pair2_lesion": 0.4417162835597992,
+        "pair2_background": 0.13756686449050903,
+        "pair3_lesion": 0.3634500503540039,
+        "pair3_background": 0.08379030972719193
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.20784075558185577,
+        "donor_relative_norm_change": 0.24398989602923393,
+        "mean_cosine_distance": 0.21292078495025635,
+        "donor_cosine_distance": 0.4176354631781578
+      }
+    },
+    {
+      "key": "case232",
+      "patient_id": "BrEaST@case232",
+      "label": 0,
+      "probabilities": {
+        "original": 0.39859241247177124,
+        "pair0_lesion": 0.577019214630127,
+        "pair0_background": 0.33596962690353394,
+        "pair1_lesion": 0.5652558207511902,
+        "pair1_background": 0.5180986523628235,
+        "pair2_lesion": 0.5652259588241577,
+        "pair2_background": 0.20872560143470764,
+        "pair3_lesion": 0.5760203003883362,
+        "pair3_background": 0.20356127619743347
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.24664165079593658,
+        "donor_relative_norm_change": 0.3744371086359024,
+        "mean_cosine_distance": 0.25522303581237793,
+        "donor_cosine_distance": 0.5114238858222961
+      }
+    },
+    {
+      "key": "case233",
+      "patient_id": "BrEaST@case233",
+      "label": 1,
+      "probabilities": {
+        "original": 0.8231257796287537,
+        "pair0_lesion": 0.6330631971359253,
+        "pair0_background": 0.8090029954910278,
+        "pair1_lesion": 0.5197764039039612,
+        "pair1_background": 0.8033232092857361,
+        "pair2_lesion": 0.7112086415290833,
+        "pair2_background": 0.3471601903438568,
+        "pair3_lesion": 0.7717058658599854,
+        "pair3_background": 0.9433996677398682
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.17019566893577576,
+        "donor_relative_norm_change": 0.268549557775259,
+        "mean_cosine_distance": 0.17597660422325134,
+        "donor_cosine_distance": 0.37690430134534836
+      }
+    },
+    {
+      "key": "case234",
+      "patient_id": "BrEaST@case234",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9587222933769226,
+        "pair0_lesion": 0.6257967948913574,
+        "pair0_background": 0.8859273791313171,
+        "pair1_lesion": 0.6258342862129211,
+        "pair1_background": 0.8865231871604919,
+        "pair2_lesion": 0.6902421712875366,
+        "pair2_background": 0.8612045645713806,
+        "pair3_lesion": 0.5105358958244324,
+        "pair3_background": 0.9380229711532593
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2832928001880646,
+        "donor_relative_norm_change": 0.31457119807600975,
+        "mean_cosine_distance": 0.2955451011657715,
+        "donor_cosine_distance": 0.5078161433339119
+      }
+    },
+    {
+      "key": "case235",
+      "patient_id": "BrEaST@case235",
+      "label": 0,
+      "probabilities": {
+        "original": 0.1503521353006363,
+        "pair0_lesion": 0.11202941834926605,
+        "pair0_background": 0.15940044820308685,
+        "pair1_lesion": 0.06472402811050415,
+        "pair1_background": 0.06895099580287933,
+        "pair2_lesion": 0.13916118443012238,
+        "pair2_background": 0.19113419950008392,
+        "pair3_lesion": 0.1367458999156952,
+        "pair3_background": 0.2152184396982193
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1504179686307907,
+        "donor_relative_norm_change": 0.23275730572640896,
+        "mean_cosine_distance": 0.18184372782707214,
+        "donor_cosine_distance": 0.3386252894997597
+      }
+    },
+    {
+      "key": "case236",
+      "patient_id": "BrEaST@case236",
+      "label": 0,
+      "probabilities": {
+        "original": 0.931046724319458,
+        "pair0_lesion": 0.9461480379104614,
+        "pair0_background": 0.9116365909576416,
+        "pair1_lesion": 0.9200990200042725,
+        "pair1_background": 0.8537126779556274,
+        "pair2_lesion": 0.9493022561073303,
+        "pair2_background": 0.879429042339325,
+        "pair3_lesion": 0.960991382598877,
+        "pair3_background": 0.9310963153839111
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.359687477350235,
+        "donor_relative_norm_change": 0.32324518635869026,
+        "mean_cosine_distance": 0.3735329806804657,
+        "donor_cosine_distance": 0.5487831681966782
+      }
+    },
+    {
+      "key": "case237",
+      "patient_id": "BrEaST@case237",
+      "label": 0,
+      "probabilities": {
+        "original": 0.6688230037689209,
+        "pair0_lesion": 0.7126123905181885,
+        "pair0_background": 0.6964443325996399,
+        "pair1_lesion": 0.7039628624916077,
+        "pair1_background": 0.6762261986732483,
+        "pair2_lesion": 0.7098385691642761,
+        "pair2_background": 0.4553970992565155,
+        "pair3_lesion": 0.6734203696250916,
+        "pair3_background": 0.654093325138092
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2750595808029175,
+        "donor_relative_norm_change": 0.1719935480505228,
+        "mean_cosine_distance": 0.26732689142227173,
+        "donor_cosine_distance": 0.4084521532058716
+      }
+    },
+    {
+      "key": "case238",
+      "patient_id": "BrEaST@case238",
+      "label": 1,
+      "probabilities": {
+        "original": 0.6370656490325928,
+        "pair0_lesion": 0.3837367594242096,
+        "pair0_background": 0.563696563243866,
+        "pair1_lesion": 0.35858210921287537,
+        "pair1_background": 0.7457219362258911,
+        "pair2_lesion": 0.3519923985004425,
+        "pair2_background": 0.8065058588981628,
+        "pair3_lesion": 0.3496027886867523,
+        "pair3_background": 0.49134841561317444
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.22859284281730652,
+        "donor_relative_norm_change": 0.1803966425359249,
+        "mean_cosine_distance": 0.23453901708126068,
+        "donor_cosine_distance": 0.3893708139657974
+      }
+    },
+    {
+      "key": "case239",
+      "patient_id": "BrEaST@case239",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9966157078742981,
+        "pair0_lesion": 0.6545853614807129,
+        "pair0_background": 0.997492790222168,
+        "pair1_lesion": 0.6645429730415344,
+        "pair1_background": 0.9949772953987122,
+        "pair2_lesion": 0.4358772337436676,
+        "pair2_background": 0.9949408769607544,
+        "pair3_lesion": 0.5920844674110413,
+        "pair3_background": 0.9955059289932251
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2567426562309265,
+        "donor_relative_norm_change": 0.23433607444167137,
+        "mean_cosine_distance": 0.2635490298271179,
+        "donor_cosine_distance": 0.45513469725847244
+      }
+    },
+    {
+      "key": "case240",
+      "patient_id": "BrEaST@case240",
+      "label": 0,
+      "probabilities": {
+        "original": 0.006649989169090986,
+        "pair0_lesion": 0.8304901123046875,
+        "pair0_background": 0.0084141306579113,
+        "pair1_lesion": 0.9060730934143066,
+        "pair1_background": 0.00990341603755951,
+        "pair2_lesion": 0.8485045433044434,
+        "pair2_background": 0.004893771838396788,
+        "pair3_lesion": 0.6560497879981995,
+        "pair3_background": 0.009118280373513699
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.20448586344718933,
+        "donor_relative_norm_change": 0.3135322406888008,
+        "mean_cosine_distance": 0.21989604830741882,
+        "donor_cosine_distance": 0.47223883867263794
+      }
+    },
+    {
+      "key": "case241",
+      "patient_id": "BrEaST@case241",
+      "label": 0,
+      "probabilities": {
+        "original": 0.5880427956581116,
+        "pair0_lesion": 0.458284467458725,
+        "pair0_background": 0.6544145941734314,
+        "pair1_lesion": 0.43053433299064636,
+        "pair1_background": 0.5908714532852173,
+        "pair2_lesion": 0.4238443374633789,
+        "pair2_background": 0.602644145488739,
+        "pair3_lesion": 0.49558189511299133,
+        "pair3_background": 0.7178221940994263
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.13781790435314178,
+        "donor_relative_norm_change": 0.1292989794164896,
+        "mean_cosine_distance": 0.14336465299129486,
+        "donor_cosine_distance": 0.25345800817012787
+      }
+    },
+    {
+      "key": "case242",
+      "patient_id": "BrEaST@case242",
+      "label": 0,
+      "probabilities": {
+        "original": 0.35883867740631104,
+        "pair0_lesion": 0.9279625415802002,
+        "pair0_background": 0.1845056265592575,
+        "pair1_lesion": 0.9302980303764343,
+        "pair1_background": 0.13675159215927124,
+        "pair2_lesion": 0.8995044231414795,
+        "pair2_background": 0.19147638976573944,
+        "pair3_lesion": 0.9699169397354126,
+        "pair3_background": 0.5036956071853638
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3340078592300415,
+        "donor_relative_norm_change": 0.2072821781039238,
+        "mean_cosine_distance": 0.33123236894607544,
+        "donor_cosine_distance": 0.5550761818885803
+      }
+    },
+    {
+      "key": "case243",
+      "patient_id": "BrEaST@case243",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9993705153465271,
+        "pair0_lesion": 0.9674251079559326,
+        "pair0_background": 0.9991624355316162,
+        "pair1_lesion": 0.9702234268188477,
+        "pair1_background": 0.9997385144233704,
+        "pair2_lesion": 0.9531012177467346,
+        "pair2_background": 0.9989577531814575,
+        "pair3_lesion": 0.9428349137306213,
+        "pair3_background": 0.9988604784011841
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2909089922904968,
+        "donor_relative_norm_change": 0.2943444401025772,
+        "mean_cosine_distance": 0.304700642824173,
+        "donor_cosine_distance": 0.5390595197677612
+      }
+    },
+    {
+      "key": "case244",
+      "patient_id": "BrEaST@case244",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9201443195343018,
+        "pair0_lesion": 0.9790719151496887,
+        "pair0_background": 0.9460570216178894,
+        "pair1_lesion": 0.9600056409835815,
+        "pair1_background": 0.8634091019630432,
+        "pair2_lesion": 0.9677570462226868,
+        "pair2_background": 0.7771950364112854,
+        "pair3_lesion": 0.9761579036712646,
+        "pair3_background": 0.9273822903633118
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.21968725323677063,
+        "donor_relative_norm_change": 0.2963256165385246,
+        "mean_cosine_distance": 0.22346995770931244,
+        "donor_cosine_distance": 0.48536305874586105
+      }
+    },
+    {
+      "key": "case245",
+      "patient_id": "BrEaST@case245",
+      "label": 1,
+      "probabilities": {
+        "original": 0.987864077091217,
+        "pair0_lesion": 0.9110111594200134,
+        "pair0_background": 0.9936461448669434,
+        "pair1_lesion": 0.8965980410575867,
+        "pair1_background": 0.9942670464515686,
+        "pair2_lesion": 0.8873189091682434,
+        "pair2_background": 0.9953538179397583,
+        "pair3_lesion": 0.815823495388031,
+        "pair3_background": 0.9810876250267029
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.22261743247509003,
+        "donor_relative_norm_change": 0.2746882848441601,
+        "mean_cosine_distance": 0.23264503479003906,
+        "donor_cosine_distance": 0.4716996029019356
+      }
+    },
+    {
+      "key": "case246",
+      "patient_id": "BrEaST@case246",
+      "label": 0,
+      "probabilities": {
+        "original": 0.6405985951423645,
+        "pair0_lesion": 0.5411106944084167,
+        "pair0_background": 0.740381121635437,
+        "pair1_lesion": 0.5619471669197083,
+        "pair1_background": 0.7431858777999878,
+        "pair2_lesion": 0.5291138887405396,
+        "pair2_background": 0.6113531589508057,
+        "pair3_lesion": 0.5635892152786255,
+        "pair3_background": 0.7297424674034119
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2988065481185913,
+        "donor_relative_norm_change": 0.21794616151601076,
+        "mean_cosine_distance": 0.31492555141448975,
+        "donor_cosine_distance": 0.5791059285402298
+      }
+    },
+    {
+      "key": "case247",
+      "patient_id": "BrEaST@case247",
+      "label": 1,
+      "probabilities": {
+        "original": 0.8296641111373901,
+        "pair0_lesion": 0.37783995270729065,
+        "pair0_background": 0.7587355971336365,
+        "pair1_lesion": 0.46784263849258423,
+        "pair1_background": 0.7835495471954346,
+        "pair2_lesion": 0.44841164350509644,
+        "pair2_background": 0.8901041150093079,
+        "pair3_lesion": 0.45073115825653076,
+        "pair3_background": 0.8312147855758667
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.13802340626716614,
+        "donor_relative_norm_change": 0.0971476174890995,
+        "mean_cosine_distance": 0.13832028210163116,
+        "donor_cosine_distance": 0.2961099296808243
+      }
+    },
+    {
+      "key": "case248",
+      "patient_id": "BrEaST@case248",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9096511006355286,
+        "pair0_lesion": 0.19982731342315674,
+        "pair0_background": 0.7537747025489807,
+        "pair1_lesion": 0.27924925088882446,
+        "pair1_background": 0.8744334578514099,
+        "pair2_lesion": 0.27003470063209534,
+        "pair2_background": 0.7481989860534668,
+        "pair3_lesion": 0.3307749927043915,
+        "pair3_background": 0.8225206136703491
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.26205211877822876,
+        "donor_relative_norm_change": 0.25038764625787735,
+        "mean_cosine_distance": 0.2736212909221649,
+        "donor_cosine_distance": 0.4537581205368042
+      }
+    },
+    {
+      "key": "case249",
+      "patient_id": "BrEaST@case249",
+      "label": 1,
+      "probabilities": {
+        "original": 0.14749644696712494,
+        "pair0_lesion": 0.12428605556488037,
+        "pair0_background": 0.04878731817007065,
+        "pair1_lesion": 0.08643124997615814,
+        "pair1_background": 0.48236456513404846,
+        "pair2_lesion": 0.07877244800329208,
+        "pair2_background": 0.2548176944255829,
+        "pair3_lesion": 0.15377521514892578,
+        "pair3_background": 0.6762311458587646
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.15318503975868225,
+        "donor_relative_norm_change": 0.14504097029566765,
+        "mean_cosine_distance": 0.14813028275966644,
+        "donor_cosine_distance": 0.30763404816389084
+      }
+    },
+    {
+      "key": "case250",
+      "patient_id": "BrEaST@case250",
+      "label": 1,
+      "probabilities": {
+        "original": 0.7279921770095825,
+        "pair0_lesion": 0.6958565711975098,
+        "pair0_background": 0.6158337593078613,
+        "pair1_lesion": 0.7014373540878296,
+        "pair1_background": 0.7304165363311768,
+        "pair2_lesion": 0.7326037287712097,
+        "pair2_background": 0.7598963379859924,
+        "pair3_lesion": 0.5618269443511963,
+        "pair3_background": 0.486095130443573
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.19428716599941254,
+        "donor_relative_norm_change": 0.25800538435578346,
+        "mean_cosine_distance": 0.21392975747585297,
+        "donor_cosine_distance": 0.4378672167658806
+      }
+    },
+    {
+      "key": "case251",
+      "patient_id": "BrEaST@case251",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9656401872634888,
+        "pair0_lesion": 0.1580384075641632,
+        "pair0_background": 0.9550935626029968,
+        "pair1_lesion": 0.13936589658260345,
+        "pair1_background": 0.9418550133705139,
+        "pair2_lesion": 0.1887906789779663,
+        "pair2_background": 0.8282709121704102,
+        "pair3_lesion": 0.42357102036476135,
+        "pair3_background": 0.9114717245101929
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.22763870656490326,
+        "donor_relative_norm_change": 0.2777277007699013,
+        "mean_cosine_distance": 0.24798570573329926,
+        "donor_cosine_distance": 0.4925527647137642
+      }
+    },
+    {
+      "key": "case252",
+      "patient_id": "BrEaST@case252",
+      "label": 0,
+      "probabilities": {
+        "original": 0.054779618978500366,
+        "pair0_lesion": 0.1863831728696823,
+        "pair0_background": 0.07011763006448746,
+        "pair1_lesion": 0.16168087720870972,
+        "pair1_background": 0.07315938919782639,
+        "pair2_lesion": 0.1095290333032608,
+        "pair2_background": 0.05305861681699753,
+        "pair3_lesion": 0.2021486759185791,
+        "pair3_background": 0.11052408069372177
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.36608457565307617,
+        "donor_relative_norm_change": 0.3845592439174652,
+        "mean_cosine_distance": 0.3806587755680084,
+        "donor_cosine_distance": 0.5800238698720932
+      }
+    },
+    {
+      "key": "case253",
+      "patient_id": "BrEaST@case253",
+      "label": 0,
+      "probabilities": {
+        "original": 0.4062037765979767,
+        "pair0_lesion": 0.529055655002594,
+        "pair0_background": 0.40102335810661316,
+        "pair1_lesion": 0.5733296871185303,
+        "pair1_background": 0.7982302308082581,
+        "pair2_lesion": 0.6189029216766357,
+        "pair2_background": 0.7380856275558472,
+        "pair3_lesion": 0.5444025993347168,
+        "pair3_background": 0.57606041431427
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.19645752012729645,
+        "donor_relative_norm_change": 0.2053741030395031,
+        "mean_cosine_distance": 0.1899806410074234,
+        "donor_cosine_distance": 0.3476698324084282
+      }
+    },
+    {
+      "key": "case254",
+      "patient_id": "BrEaST@case254",
+      "label": 1,
+      "probabilities": {
+        "original": 0.8651487827301025,
+        "pair0_lesion": 0.690625011920929,
+        "pair0_background": 0.8852969408035278,
+        "pair1_lesion": 0.6223627328872681,
+        "pair1_background": 0.781355619430542,
+        "pair2_lesion": 0.6679732799530029,
+        "pair2_background": 0.9123857617378235,
+        "pair3_lesion": 0.6201527714729309,
+        "pair3_background": 0.8528500199317932
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.21682040393352509,
+        "donor_relative_norm_change": 0.21775707602500916,
+        "mean_cosine_distance": 0.22143521904945374,
+        "donor_cosine_distance": 0.4487641528248787
+      }
+    },
+    {
+      "key": "case255",
+      "patient_id": "BrEaST@case255",
+      "label": 1,
+      "probabilities": {
+        "original": 0.6795541644096375,
+        "pair0_lesion": 0.7919284105300903,
+        "pair0_background": 0.7474098205566406,
+        "pair1_lesion": 0.41379687190055847,
+        "pair1_background": 0.47593680024147034,
+        "pair2_lesion": 0.6668283939361572,
+        "pair2_background": 0.2973911762237549,
+        "pair3_lesion": 0.859296441078186,
+        "pair3_background": 0.5246099829673767
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.20627838373184204,
+        "donor_relative_norm_change": 0.177438672631979,
+        "mean_cosine_distance": 0.22330522537231445,
+        "donor_cosine_distance": 0.3885565772652626
+      }
+    },
+    {
+      "key": "case256",
+      "patient_id": "BrEaST@case256",
+      "label": 0,
+      "probabilities": {
+        "original": 0.0018067179480567575,
+        "pair0_lesion": 0.38570624589920044,
+        "pair0_background": 0.001904685515910387,
+        "pair1_lesion": 0.34360089898109436,
+        "pair1_background": 0.003046588972210884,
+        "pair2_lesion": 0.20027926564216614,
+        "pair2_background": 0.0011338881449773908,
+        "pair3_lesion": 0.4051918089389801,
+        "pair3_background": 0.0010905462549999356
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2890825569629669,
+        "donor_relative_norm_change": 0.22476625815033913,
+        "mean_cosine_distance": 0.29284772276878357,
+        "donor_cosine_distance": 0.4322936534881592
+      }
+    }
+  ]
+}

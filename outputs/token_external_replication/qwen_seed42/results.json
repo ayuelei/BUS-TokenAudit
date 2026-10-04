@@ -1,0 +1,5610 @@
+{
+  "gate": "BUS-UCLM Qwen token-faithfulness replication seed42",
+  "protocol": "docs/token_external_replication_protocol.md",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "adapter": "outputs/qwen_lora_merger_3epoch/adapter",
+  "prompt": "You are reviewing one breast ultrasound image. Decide whether the lesion is benign or malignant.\nUse 0 for benign and 1 for malignant. Return exactly one tag: <answer>0</answer> or <answer>1</answer>.",
+  "class_token_ids": {
+    "benign_0": 15,
+    "malignant_1": 16
+  },
+  "manifest_summary": {
+    "status": "PASS",
+    "version": "token_external_replication_v2",
+    "supersedes": {
+      "manifest": "manifests/token_external_replication_v1",
+      "reason": "v1 used direct PIL preprocessing; real Qwen prompting uses qwen-vl-utils smart resizing",
+      "failed_before_complete_result": true
+    },
+    "protocol": "docs/token_external_replication_protocol.md",
+    "source": "manifests/token_external_candidate_v1/bus_uclm.csv",
+    "source_sha256": "127bfa224ee7893e4e13d3c534e4254ec53d9971bde672e699f8c7e33ae2ab54",
+    "audit": "outputs/token_external_candidate_audit/results.json",
+    "audit_verdict": "GO",
+    "all_images": 264,
+    "all_patients": 36,
+    "dino": {
+      "images": 235,
+      "patients": 35,
+      "benign": 151,
+      "malignant": 84,
+      "size_pass": true,
+      "token_count_quantiles": {
+        "0.0": 0.0,
+        "0.25": 4.0,
+        "0.5": 12.0,
+        "0.75": 23.25,
+        "1.0": 97.0
+      }
+    },
+    "qwen": {
+      "images": 235,
+      "patients": 34,
+      "benign": 151,
+      "malignant": 84,
+      "size_pass": true,
+      "token_count_quantiles": {
+        "0.0": 0.0,
+        "0.25": 2.0,
+        "0.5": 7.0,
+        "0.75": 15.25,
+        "1.0": 46.0
+      },
+      "visual_token_count_quantiles": {
+        "0.0": 234.0,
+        "0.5": 234.0,
+        "1.0": 240.0
+      }
+    },
+    "coverage_threshold": 0.25,
+    "maximum_lesion_tokens": 64,
+    "manifests": {
+      "all": "manifests/token_external_replication_v2/bus_uclm_all.csv",
+      "dino_eligible": "manifests/token_external_replication_v2/bus_uclm_dino_eligible.csv",
+      "qwen_eligible": "manifests/token_external_replication_v2/bus_uclm_qwen_eligible.csv"
+    },
+    "manifest_sha256": {
+      "all": "127bfa224ee7893e4e13d3c534e4254ec53d9971bde672e699f8c7e33ae2ab54",
+      "dino_eligible": "c75bfcb16263ff517399a0e37cefaaed279105def053d5075ff0867cd0a74054",
+      "qwen_eligible": "152adc070dd631b3144960ca3acd6ed5db5a6ffb80381325eb8dee4e2ecf44d4"
+    }
+  },
+  "custom_forward_max_absolute_class_logit_difference": 0.0,
+  "all_original_metrics": {
+    "accuracy": 0.6553030303030303,
+    "balanced_accuracy": 0.6499999999999999,
+    "auroc": 0.6858556832694763,
+    "predicted_malignant_rate": 0.4356060606060606,
+    "brier": 0.226390522304908
+  },
+  "comparisons": {
+    "mean": {
+      "lesion_intervention": {
+        "mean_absolute_probability_change": 0.030151923793427488,
+        "mean_signed_probability_change": -0.0255763922600036,
+        "label_flip_rate": 0.20851063829787234
+      },
+      "control_intervention": {
+        "mean_absolute_probability_change": 0.012584551724981755,
+        "mean_signed_probability_change": -0.0030037358720251856,
+        "label_flip_rate": 0.08085106382978724
+      },
+      "lesion_specificity_gap": 0.017567372068445733,
+      "lesion_specificity_gap_ci95": [
+        0.013603670777792625,
+        0.021459664321960285
+      ],
+      "original_metrics": {
+        "accuracy": 0.6680851063829787,
+        "balanced_accuracy": 0.6651292967518133,
+        "auroc": 0.7099101229895932,
+        "predicted_malignant_rate": 0.4425531914893617,
+        "brier": 0.22473726705907032
+      },
+      "lesion_metrics": {
+        "accuracy": 0.6468085106382979,
+        "balanced_accuracy": 0.5904683065279092,
+        "auroc": 0.6334752444023968,
+        "predicted_malignant_rate": 0.2765957446808511,
+        "brier": 0.22760236029208286
+      },
+      "control_metrics": {
+        "accuracy": 0.6978723404255319,
+        "balanced_accuracy": 0.6883081046988332,
+        "auroc": 0.712432986439609,
+        "predicted_malignant_rate": 0.4127659574468085,
+        "brier": 0.22381732350627728
+      },
+      "differential_auroc_loss": 0.07895774203721218
+    },
+    "zero": {
+      "lesion_intervention": {
+        "mean_absolute_probability_change": 0.03374187768773829,
+        "mean_signed_probability_change": -0.020917890426960396,
+        "label_flip_rate": 0.17872340425531916
+      },
+      "control_intervention": {
+        "mean_absolute_probability_change": 0.01838432398248226,
+        "mean_signed_probability_change": 0.0006783056766428846,
+        "label_flip_rate": 0.10638297872340426
+      },
+      "lesion_specificity_gap": 0.015357553705256035,
+      "lesion_specificity_gap_ci95": [
+        0.01034993346067185,
+        0.020755067993985844
+      ],
+      "original_metrics": {
+        "accuracy": 0.6680851063829787,
+        "balanced_accuracy": 0.6651292967518133,
+        "auroc": 0.7099101229895932,
+        "predicted_malignant_rate": 0.4425531914893617,
+        "brier": 0.22473726705907032
+      },
+      "lesion_metrics": {
+        "accuracy": 0.5914893617021276,
+        "balanced_accuracy": 0.5527041942604857,
+        "auroc": 0.582347839798171,
+        "predicted_malignant_rate": 0.34893617021276596,
+        "brier": 0.233579565364559
+      },
+      "control_metrics": {
+        "accuracy": 0.6297872340425532,
+        "balanced_accuracy": 0.6274046042257964,
+        "auroc": 0.6784925890886155,
+        "predicted_malignant_rate": 0.4553191489361702,
+        "brier": 0.22799113673360488
+      },
+      "differential_auroc_loss": 0.09614474929044459
+    }
+  },
+  "conditions": {
+    "audit_and_size": true,
+    "diagnostic_signal": true,
+    "mean_specificity": false,
+    "differential_auroc_loss": true,
+    "zero_sensitivity": true,
+    "forward_equivalence": true
+  },
+  "verdict": "NO-GO",
+  "predictions": [
+    {
+      "key": "BUS-UCLM@ALWI_000",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 12,
+        "control_tokens": 12
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_002",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_003",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.3775406777858734,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 11,
+        "control_tokens": 11
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_004",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.3775406777858734,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 10,
+        "control_tokens": 10
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_005",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 5,
+        "control_tokens": 5
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_007",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.3486451506614685,
+        "lesion_mean": 0.3208213150501251,
+        "control_mean": 0.3208213150501251,
+        "lesion_zero": 0.2689414322376251,
+        "control_zero": 0.2689414322376251
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 46,
+        "control_tokens": 46
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_008",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 15,
+        "control_tokens": 15
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_009",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.531209409236908,
+        "lesion_mean": 0.531209409236908,
+        "control_mean": 0.531209409236908,
+        "lesion_zero": 0.5,
+        "control_zero": 0.562176525592804
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 11,
+        "control_tokens": 11
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_010",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 23,
+        "control_tokens": 23
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_011",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 14,
+        "control_tokens": 14
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_015",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.531209409236908,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.5,
+        "lesion_zero": 0.5,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 20,
+        "control_tokens": 20
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_016",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.3775406777858734,
+        "lesion_mean": 0.3775406777858734,
+        "control_mean": 0.3775406777858734,
+        "lesion_zero": 0.3775406777858734,
+        "control_zero": 0.3775406777858734
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 22,
+        "control_tokens": 22
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_017",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4073334336280823,
+        "lesion_mean": 0.3775406777858734,
+        "control_mean": 0.3775406777858734,
+        "lesion_zero": 0.3208213150501251,
+        "control_zero": 0.3775406777858734
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 19,
+        "control_tokens": 19
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_018",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.3486451506614685,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 14,
+        "control_tokens": 14
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_019",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 12,
+        "control_tokens": 12
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_020",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4073334336280823,
+        "lesion_mean": 0.3486451506614685,
+        "control_mean": 0.3775406777858734,
+        "lesion_zero": 0.29421496391296387,
+        "control_zero": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 22,
+        "control_tokens": 22
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_021",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 17,
+        "control_tokens": 17
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_022",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4073334336280823,
+        "lesion_mean": 0.3775406777858734,
+        "control_mean": 0.3775406777858734,
+        "lesion_zero": 0.29421496391296387,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 36,
+        "control_tokens": 36
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_023",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 10,
+        "control_tokens": 10
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_026",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4073334336280823,
+        "lesion_mean": 0.3775406777858734,
+        "control_mean": 0.3775406777858734,
+        "lesion_zero": 0.3775406777858734,
+        "control_zero": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 7,
+        "control_tokens": 7
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_027",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4073334336280823,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 4,
+        "control_tokens": 4
+      }
+    },
+    {
+      "key": "BUS-UCLM@ANFO_002",
+      "patient_id": "BUS-UCLM@ANFO",
+      "label": 0,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.3486451506614685
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@ANFO_003",
+      "patient_id": "BUS-UCLM@ANFO",
+      "label": 0,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@ANFO_004",
+      "patient_id": "BUS-UCLM@ANFO",
+      "label": 0,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@ANFO_005",
+      "patient_id": "BUS-UCLM@ANFO",
+      "label": 0,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@ANFO_006",
+      "patient_id": "BUS-UCLM@ANFO",
+      "label": 0,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@ANFO_007",
+      "patient_id": "BUS-UCLM@ANFO",
+      "label": 0,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.3486451506614685
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@ANFO_009",
+      "patient_id": "BUS-UCLM@ANFO",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4073334336280823,
+        "lesion_mean": 0.3775406777858734,
+        "control_mean": 0.3775406777858734,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 15,
+        "control_tokens": 15
+      }
+    },
+    {
+      "key": "BUS-UCLM@ASSC_000",
+      "patient_id": "BUS-UCLM@ASSC",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4073334336280823,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.3775406777858734,
+        "control_zero": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 6,
+        "control_tokens": 6
+      }
+    },
+    {
+      "key": "BUS-UCLM@ASSC_001",
+      "patient_id": "BUS-UCLM@ASSC",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 8,
+        "control_tokens": 8
+      }
+    },
+    {
+      "key": "BUS-UCLM@ASSC_002",
+      "patient_id": "BUS-UCLM@ASSC",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4073334336280823,
+        "lesion_mean": 0.3486451506614685,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 5,
+        "control_tokens": 5
+      }
+    },
+    {
+      "key": "BUS-UCLM@ASSC_003",
+      "patient_id": "BUS-UCLM@ASSC",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.3486451506614685,
+        "lesion_mean": 0.3486451506614685,
+        "control_mean": 0.3486451506614685,
+        "lesion_zero": 0.3486451506614685,
+        "control_zero": 0.3775406777858734
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@ASSC_005",
+      "patient_id": "BUS-UCLM@ASSC",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.5,
+        "lesion_zero": 0.5,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@ASSC_006",
+      "patient_id": "BUS-UCLM@ASSC",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4073334336280823,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 3,
+        "control_tokens": 3
+      }
+    },
+    {
+      "key": "BUS-UCLM@ASSC_014",
+      "patient_id": "BUS-UCLM@ASSC",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@ASSC_015",
+      "patient_id": "BUS-UCLM@ASSC",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 1,
+        "control_tokens": 1
+      }
+    },
+    {
+      "key": "BUS-UCLM@ASSC_016",
+      "patient_id": "BUS-UCLM@ASSC",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@ASSC_027",
+      "patient_id": "BUS-UCLM@ASSC",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.3775406777858734,
+        "lesion_mean": 0.3486451506614685,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.3486451506614685,
+        "control_zero": 0.3775406777858734
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@ASSC_028",
+      "patient_id": "BUS-UCLM@ASSC",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4073334336280823,
+        "lesion_mean": 0.3775406777858734,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 10,
+        "control_tokens": 10
+      }
+    },
+    {
+      "key": "BUS-UCLM@CAWI_003",
+      "patient_id": "BUS-UCLM@CAWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4073334336280823,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 8,
+        "control_tokens": 8
+      }
+    },
+    {
+      "key": "BUS-UCLM@CAWI_004",
+      "patient_id": "BUS-UCLM@CAWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.5,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.562176525592804,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 6,
+        "control_tokens": 6
+      }
+    },
+    {
+      "key": "BUS-UCLM@CAWI_005",
+      "patient_id": "BUS-UCLM@CAWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.5,
+        "control_mean": 0.5,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 7,
+        "control_tokens": 7
+      }
+    },
+    {
+      "key": "BUS-UCLM@CAWI_009",
+      "patient_id": "BUS-UCLM@CAWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5926666259765625,
+        "lesion_mean": 0.5,
+        "control_mean": 0.562176525592804,
+        "lesion_zero": 0.531209409236908,
+        "control_zero": 0.5926666259765625
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 34,
+        "control_tokens": 34
+      }
+    },
+    {
+      "key": "BUS-UCLM@CAWI_010",
+      "patient_id": "BUS-UCLM@CAWI",
+      "label": 0,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.562176525592804
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@CAWI_011",
+      "patient_id": "BUS-UCLM@CAWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 18,
+        "control_tokens": 18
+      }
+    },
+    {
+      "key": "BUS-UCLM@CAWI_012",
+      "patient_id": "BUS-UCLM@CAWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 24,
+        "control_tokens": 24
+      }
+    },
+    {
+      "key": "BUS-UCLM@CAWI_013",
+      "patient_id": "BUS-UCLM@CAWI",
+      "label": 0,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.562176525592804
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@CAWI_016",
+      "patient_id": "BUS-UCLM@CAWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.5,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 18,
+        "control_tokens": 18
+      }
+    },
+    {
+      "key": "BUS-UCLM@CAWI_023",
+      "patient_id": "BUS-UCLM@CAWI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5926666259765625,
+        "lesion_mean": 0.622459352016449,
+        "control_mean": 0.5926666259765625,
+        "lesion_zero": 0.6513549089431763,
+        "control_zero": 0.5926666259765625
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 5,
+        "control_tokens": 5
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHCO_000",
+      "patient_id": "BUS-UCLM@CHCO",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.5,
+        "control_mean": 0.531209409236908,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 4,
+        "control_tokens": 4
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHSP_006",
+      "patient_id": "BUS-UCLM@CHSP",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.6791787147521973,
+        "lesion_mean": 0.6513549089431763,
+        "control_mean": 0.6791787147521973,
+        "lesion_zero": 0.6791787147521973,
+        "control_zero": 0.6791787147521973
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 24,
+        "control_tokens": 24
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHSP_007",
+      "patient_id": "BUS-UCLM@CHSP",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.5,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 23,
+        "control_tokens": 23
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHSP_008",
+      "patient_id": "BUS-UCLM@CHSP",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.531209409236908,
+        "lesion_mean": 0.5,
+        "control_mean": 0.5,
+        "lesion_zero": 0.5,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 25,
+        "control_tokens": 25
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHSP_010",
+      "patient_id": "BUS-UCLM@CHSP",
+      "label": 1,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_000",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.5,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 21,
+        "control_tokens": 21
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_001",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.531209409236908,
+        "lesion_mean": 0.5,
+        "control_mean": 0.5,
+        "lesion_zero": 0.5,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 9,
+        "control_tokens": 9
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_002",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.5,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 9,
+        "control_tokens": 9
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_004",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.5,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 20,
+        "control_tokens": 20
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_005",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.5,
+        "control_mean": 0.531209409236908,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 4,
+        "control_tokens": 4
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_006",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.562176525592804,
+        "lesion_mean": 0.531209409236908,
+        "control_mean": 0.531209409236908,
+        "lesion_zero": 0.531209409236908,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 4,
+        "control_tokens": 4
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_007",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.5,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 1,
+        "control_tokens": 1
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_014",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.5,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 7,
+        "control_tokens": 7
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_015",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.531209409236908,
+        "lesion_mean": 0.531209409236908,
+        "control_mean": 0.562176525592804,
+        "lesion_zero": 0.562176525592804,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 10,
+        "control_tokens": 10
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_017",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 8,
+        "control_tokens": 8
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_018",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5926666259765625,
+        "lesion_mean": 0.531209409236908,
+        "control_mean": 0.562176525592804,
+        "lesion_zero": 0.562176525592804,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 9,
+        "control_tokens": 9
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_019",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 7,
+        "control_tokens": 7
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_020",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_021",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.5,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@CODE_000",
+      "patient_id": "BUS-UCLM@CODE",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 1,
+        "control_tokens": 1
+      }
+    },
+    {
+      "key": "BUS-UCLM@CODE_001",
+      "patient_id": "BUS-UCLM@CODE",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 1,
+        "control_tokens": 1
+      }
+    },
+    {
+      "key": "BUS-UCLM@CODE_005",
+      "patient_id": "BUS-UCLM@CODE",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4073334336280823,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 3,
+        "control_tokens": 3
+      }
+    },
+    {
+      "key": "BUS-UCLM@CODE_006",
+      "patient_id": "BUS-UCLM@CODE",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.531209409236908,
+        "lesion_mean": 0.5,
+        "control_mean": 0.531209409236908,
+        "lesion_zero": 0.531209409236908,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 3,
+        "control_tokens": 3
+      }
+    },
+    {
+      "key": "BUS-UCLM@COPE_012",
+      "patient_id": "BUS-UCLM@COPE",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.3775406777858734,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 39,
+        "control_tokens": 39
+      }
+    },
+    {
+      "key": "BUS-UCLM@COPE_013",
+      "patient_id": "BUS-UCLM@COPE",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.531209409236908,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.531209409236908,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 38,
+        "control_tokens": 38
+      }
+    },
+    {
+      "key": "BUS-UCLM@COPE_014",
+      "patient_id": "BUS-UCLM@COPE",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.3775406777858734,
+        "lesion_mean": 0.3208213150501251,
+        "control_mean": 0.3486451506614685,
+        "lesion_zero": 0.3486451506614685,
+        "control_zero": 0.3208213150501251
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 26,
+        "control_tokens": 26
+      }
+    },
+    {
+      "key": "BUS-UCLM@COPE_015",
+      "patient_id": "BUS-UCLM@COPE",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.3775406777858734,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.3775406777858734,
+        "control_zero": 0.3775406777858734
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 32,
+        "control_tokens": 32
+      }
+    },
+    {
+      "key": "BUS-UCLM@COPE_016",
+      "patient_id": "BUS-UCLM@COPE",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.3486451506614685,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 34,
+        "control_tokens": 34
+      }
+    },
+    {
+      "key": "BUS-UCLM@COPE_017",
+      "patient_id": "BUS-UCLM@COPE",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.6513549089431763,
+        "lesion_mean": 0.531209409236908,
+        "control_mean": 0.6791787147521973,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.622459352016449
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 30,
+        "control_tokens": 30
+      }
+    },
+    {
+      "key": "BUS-UCLM@COPE_018",
+      "patient_id": "BUS-UCLM@COPE",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.562176525592804,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.531209409236908,
+        "lesion_zero": 0.2018132209777832,
+        "control_zero": 0.562176525592804
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 27,
+        "control_tokens": 27
+      }
+    },
+    {
+      "key": "BUS-UCLM@COST_010",
+      "patient_id": "BUS-UCLM@COST",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.29421496391296387,
+        "lesion_mean": 0.3486451506614685,
+        "control_mean": 0.3208213150501251,
+        "lesion_zero": 0.3208213150501251,
+        "control_zero": 0.3208213150501251
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 13,
+        "control_tokens": 13
+      }
+    },
+    {
+      "key": "BUS-UCLM@COST_011",
+      "patient_id": "BUS-UCLM@COST",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.3486451506614685,
+        "lesion_mean": 0.3486451506614685,
+        "control_mean": 0.3486451506614685,
+        "lesion_zero": 0.3208213150501251,
+        "control_zero": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 21,
+        "control_tokens": 21
+      }
+    },
+    {
+      "key": "BUS-UCLM@COVA_005",
+      "patient_id": "BUS-UCLM@COVA",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.622459352016449,
+        "lesion_mean": 0.5926666259765625,
+        "control_mean": 0.622459352016449,
+        "lesion_zero": 0.622459352016449,
+        "control_zero": 0.5926666259765625
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 12,
+        "control_tokens": 12
+      }
+    },
+    {
+      "key": "BUS-UCLM@COVA_011",
+      "patient_id": "BUS-UCLM@COVA",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 32,
+        "control_tokens": 32
+      }
+    },
+    {
+      "key": "BUS-UCLM@COVA_012",
+      "patient_id": "BUS-UCLM@COVA",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.5,
+        "lesion_zero": 0.3775406777858734,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 29,
+        "control_tokens": 29
+      }
+    },
+    {
+      "key": "BUS-UCLM@CRCI_000",
+      "patient_id": "BUS-UCLM@CRCI",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.562176525592804,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.5926666259765625,
+        "lesion_zero": 0.5,
+        "control_zero": 0.5926666259765625
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 15,
+        "control_tokens": 15
+      }
+    },
+    {
+      "key": "BUS-UCLM@CRCI_001",
+      "patient_id": "BUS-UCLM@CRCI",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5926666259765625,
+        "lesion_mean": 0.562176525592804,
+        "control_mean": 0.562176525592804,
+        "lesion_zero": 0.562176525592804,
+        "control_zero": 0.622459352016449
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 18,
+        "control_tokens": 18
+      }
+    },
+    {
+      "key": "BUS-UCLM@CRCI_002",
+      "patient_id": "BUS-UCLM@CRCI",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5926666259765625,
+        "lesion_mean": 0.5,
+        "control_mean": 0.622459352016449,
+        "lesion_zero": 0.5926666259765625,
+        "control_zero": 0.622459352016449
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 14,
+        "control_tokens": 14
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_001",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_002",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_005",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.622459352016449,
+        "lesion_mean": 0.5926666259765625,
+        "control_mean": 0.622459352016449,
+        "lesion_zero": 0.562176525592804,
+        "control_zero": 0.5926666259765625
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 3,
+        "control_tokens": 3
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_006",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 6,
+        "control_tokens": 6
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_007",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.5,
+        "control_mean": 0.5,
+        "lesion_zero": 0.5,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 3,
+        "control_tokens": 3
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_012",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 13,
+        "control_tokens": 13
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_013",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.5,
+        "control_mean": 0.5,
+        "lesion_zero": 0.5,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_014",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.5,
+        "control_mean": 0.531209409236908,
+        "lesion_zero": 0.531209409236908,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 1,
+        "control_tokens": 1
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_015",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.531209409236908,
+        "lesion_mean": 0.5,
+        "control_mean": 0.531209409236908,
+        "lesion_zero": 0.5,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 5,
+        "control_tokens": 5
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_016",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.531209409236908,
+        "lesion_mean": 0.5,
+        "control_mean": 0.531209409236908,
+        "lesion_zero": 0.531209409236908,
+        "control_zero": 0.562176525592804
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 6,
+        "control_tokens": 6
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_017",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 5,
+        "control_tokens": 5
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_019",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 4,
+        "control_tokens": 4
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_020",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.5,
+        "control_mean": 0.531209409236908,
+        "lesion_zero": 0.531209409236908,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 4,
+        "control_tokens": 4
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_021",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.5,
+        "lesion_zero": 0.5,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 14,
+        "control_tokens": 14
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_022",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 17,
+        "control_tokens": 17
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_023",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.5,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 18,
+        "control_tokens": 18
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_024",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 14,
+        "control_tokens": 14
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_025",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 4,
+        "control_tokens": 4
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_029",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4073334336280823,
+        "lesion_mean": 0.3775406777858734,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 7,
+        "control_tokens": 7
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_031",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 14,
+        "control_tokens": 14
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_032",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.5,
+        "lesion_zero": 0.5,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 13,
+        "control_tokens": 13
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_033",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.5,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 18,
+        "control_tokens": 18
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_034",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4073334336280823,
+        "lesion_mean": 0.3775406777858734,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.3775406777858734,
+        "control_zero": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 7,
+        "control_tokens": 7
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_035",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.3775406777858734,
+        "lesion_mean": 0.3775406777858734,
+        "control_mean": 0.3775406777858734,
+        "lesion_zero": 0.3775406777858734,
+        "control_zero": 0.3486451506614685
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 6,
+        "control_tokens": 6
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_038",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.562176525592804,
+        "lesion_mean": 0.562176525592804,
+        "control_mean": 0.531209409236908,
+        "lesion_zero": 0.562176525592804,
+        "control_zero": 0.562176525592804
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@ELCO_004",
+      "patient_id": "BUS-UCLM@ELCO",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.3775406777858734,
+        "lesion_mean": 0.3486451506614685,
+        "control_mean": 0.3775406777858734,
+        "lesion_zero": 0.3486451506614685,
+        "control_zero": 0.3486451506614685
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 4,
+        "control_tokens": 4
+      }
+    },
+    {
+      "key": "BUS-UCLM@ELCO_005",
+      "patient_id": "BUS-UCLM@ELCO",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4073334336280823,
+        "lesion_mean": 0.3775406777858734,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 18,
+        "control_tokens": 18
+      }
+    },
+    {
+      "key": "BUS-UCLM@ELCO_006",
+      "patient_id": "BUS-UCLM@ELCO",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.562176525592804,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.562176525592804,
+        "lesion_zero": 0.5,
+        "control_zero": 0.5926666259765625
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 17,
+        "control_tokens": 17
+      }
+    },
+    {
+      "key": "BUS-UCLM@ELCO_007",
+      "patient_id": "BUS-UCLM@ELCO",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.5,
+        "lesion_zero": 0.531209409236908,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 13,
+        "control_tokens": 13
+      }
+    },
+    {
+      "key": "BUS-UCLM@ELCO_008",
+      "patient_id": "BUS-UCLM@ELCO",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.5,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.531209409236908,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 12,
+        "control_tokens": 12
+      }
+    },
+    {
+      "key": "BUS-UCLM@FLBA_004",
+      "patient_id": "BUS-UCLM@FLBA",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5926666259765625,
+        "lesion_mean": 0.5926666259765625,
+        "control_mean": 0.5926666259765625,
+        "lesion_zero": 0.5926666259765625,
+        "control_zero": 0.622459352016449
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 9,
+        "control_tokens": 9
+      }
+    },
+    {
+      "key": "BUS-UCLM@FLBA_005",
+      "patient_id": "BUS-UCLM@FLBA",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5926666259765625,
+        "lesion_mean": 0.5926666259765625,
+        "control_mean": 0.5926666259765625,
+        "lesion_zero": 0.5926666259765625,
+        "control_zero": 0.5926666259765625
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 14,
+        "control_tokens": 14
+      }
+    },
+    {
+      "key": "BUS-UCLM@FLBA_017",
+      "patient_id": "BUS-UCLM@FLBA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.5,
+        "lesion_zero": 0.5,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@FLBA_019",
+      "patient_id": "BUS-UCLM@FLBA",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.562176525592804,
+        "lesion_mean": 0.562176525592804,
+        "control_mean": 0.5926666259765625,
+        "lesion_zero": 0.5926666259765625,
+        "control_zero": 0.562176525592804
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 5,
+        "control_tokens": 5
+      }
+    },
+    {
+      "key": "BUS-UCLM@FLKA_002",
+      "patient_id": "BUS-UCLM@FLKA",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.3775406777858734,
+        "lesion_mean": 0.3775406777858734,
+        "control_mean": 0.3775406777858734,
+        "lesion_zero": 0.3775406777858734,
+        "control_zero": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 25,
+        "control_tokens": 25
+      }
+    },
+    {
+      "key": "BUS-UCLM@FLKA_003",
+      "patient_id": "BUS-UCLM@FLKA",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.5,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 23,
+        "control_tokens": 23
+      }
+    },
+    {
+      "key": "BUS-UCLM@FLKA_004",
+      "patient_id": "BUS-UCLM@FLKA",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 26,
+        "control_tokens": 26
+      }
+    },
+    {
+      "key": "BUS-UCLM@FLKA_005",
+      "patient_id": "BUS-UCLM@FLKA",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.5,
+        "control_mean": 0.5,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 22,
+        "control_tokens": 22
+      }
+    },
+    {
+      "key": "BUS-UCLM@FUHI_000",
+      "patient_id": "BUS-UCLM@FUHI",
+      "label": 1,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.5926666259765625
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@FUHI_003",
+      "patient_id": "BUS-UCLM@FUHI",
+      "label": 1,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@FUHI_004",
+      "patient_id": "BUS-UCLM@FUHI",
+      "label": 1,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@FUHI_006",
+      "patient_id": "BUS-UCLM@FUHI",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.5,
+        "lesion_zero": 0.5,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 3,
+        "control_tokens": 3
+      }
+    },
+    {
+      "key": "BUS-UCLM@FUHI_007",
+      "patient_id": "BUS-UCLM@FUHI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.3486451506614685,
+        "lesion_mean": 0.3775406777858734,
+        "control_mean": 0.3486451506614685,
+        "lesion_zero": 0.3486451506614685,
+        "control_zero": 0.3775406777858734
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 6,
+        "control_tokens": 6
+      }
+    },
+    {
+      "key": "BUS-UCLM@FUHI_009",
+      "patient_id": "BUS-UCLM@FUHI",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 4,
+        "control_tokens": 4
+      }
+    },
+    {
+      "key": "BUS-UCLM@HESN_002",
+      "patient_id": "BUS-UCLM@HESN",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 24,
+        "grid_w": 40,
+        "visual_tokens": 240,
+        "lesion_tokens": 3,
+        "control_tokens": 3
+      }
+    },
+    {
+      "key": "BUS-UCLM@HESN_003",
+      "patient_id": "BUS-UCLM@HESN",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.5,
+        "control_mean": 0.5,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 24,
+        "grid_w": 40,
+        "visual_tokens": 240,
+        "lesion_tokens": 4,
+        "control_tokens": 4
+      }
+    },
+    {
+      "key": "BUS-UCLM@HESN_004",
+      "patient_id": "BUS-UCLM@HESN",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.622459352016449,
+        "lesion_mean": 0.622459352016449,
+        "control_mean": 0.5926666259765625,
+        "lesion_zero": 0.5926666259765625,
+        "control_zero": 0.5926666259765625
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 24,
+        "grid_w": 40,
+        "visual_tokens": 240,
+        "lesion_tokens": 6,
+        "control_tokens": 6
+      }
+    },
+    {
+      "key": "BUS-UCLM@HESN_005",
+      "patient_id": "BUS-UCLM@HESN",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4073334336280823,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 24,
+        "grid_w": 40,
+        "visual_tokens": 240,
+        "lesion_tokens": 3,
+        "control_tokens": 3
+      }
+    },
+    {
+      "key": "BUS-UCLM@HUBL_003",
+      "patient_id": "BUS-UCLM@HUBL",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.531209409236908,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.531209409236908,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.562176525592804
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 12,
+        "control_tokens": 12
+      }
+    },
+    {
+      "key": "BUS-UCLM@HUBL_004",
+      "patient_id": "BUS-UCLM@HUBL",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5926666259765625,
+        "lesion_mean": 0.531209409236908,
+        "control_mean": 0.5926666259765625,
+        "lesion_zero": 0.5,
+        "control_zero": 0.622459352016449
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 21,
+        "control_tokens": 21
+      }
+    },
+    {
+      "key": "BUS-UCLM@HUBL_005",
+      "patient_id": "BUS-UCLM@HUBL",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.562176525592804,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.531209409236908,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.562176525592804
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 21,
+        "control_tokens": 21
+      }
+    },
+    {
+      "key": "BUS-UCLM@HUBL_006",
+      "patient_id": "BUS-UCLM@HUBL",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.3775406777858734,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 21,
+        "control_tokens": 21
+      }
+    },
+    {
+      "key": "BUS-UCLM@HUBL_007",
+      "patient_id": "BUS-UCLM@HUBL",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5926666259765625,
+        "lesion_mean": 0.5,
+        "control_mean": 0.5926666259765625,
+        "lesion_zero": 0.5,
+        "control_zero": 0.5926666259765625
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 25,
+        "control_tokens": 25
+      }
+    },
+    {
+      "key": "BUS-UCLM@HUBL_008",
+      "patient_id": "BUS-UCLM@HUBL",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5926666259765625,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.5926666259765625,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.562176525592804
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 31,
+        "control_tokens": 31
+      }
+    },
+    {
+      "key": "BUS-UCLM@HUBL_015",
+      "patient_id": "BUS-UCLM@HUBL",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.5,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.5,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 4,
+        "control_tokens": 4
+      }
+    },
+    {
+      "key": "BUS-UCLM@HUBL_019",
+      "patient_id": "BUS-UCLM@HUBL",
+      "label": 1,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.3775406777858734
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@HUBL_020",
+      "patient_id": "BUS-UCLM@HUBL",
+      "label": 1,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.3486451506614685
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@KIFO_003",
+      "patient_id": "BUS-UCLM@KIFO",
+      "label": 0,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@KIFO_004",
+      "patient_id": "BUS-UCLM@KIFO",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.531209409236908,
+        "lesion_mean": 0.5,
+        "control_mean": 0.531209409236908,
+        "lesion_zero": 0.531209409236908,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 1,
+        "control_tokens": 1
+      }
+    },
+    {
+      "key": "BUS-UCLM@KIFO_005",
+      "patient_id": "BUS-UCLM@KIFO",
+      "label": 0,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@KIFO_006",
+      "patient_id": "BUS-UCLM@KIFO",
+      "label": 0,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.562176525592804
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@KIFO_007",
+      "patient_id": "BUS-UCLM@KIFO",
+      "label": 0,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@KIFO_008",
+      "patient_id": "BUS-UCLM@KIFO",
+      "label": 0,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@KIFO_009",
+      "patient_id": "BUS-UCLM@KIFO",
+      "label": 0,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@LOTI_001",
+      "patient_id": "BUS-UCLM@LOTI",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.3486451506614685,
+        "lesion_mean": 0.3208213150501251,
+        "control_mean": 0.3208213150501251,
+        "lesion_zero": 0.3208213150501251,
+        "control_zero": 0.3486451506614685
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 34,
+        "control_tokens": 34
+      }
+    },
+    {
+      "key": "BUS-UCLM@LOTI_002",
+      "patient_id": "BUS-UCLM@LOTI",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.531209409236908,
+        "lesion_mean": 0.5,
+        "control_mean": 0.531209409236908,
+        "lesion_zero": 0.5,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 9,
+        "control_tokens": 9
+      }
+    },
+    {
+      "key": "BUS-UCLM@LOTI_003",
+      "patient_id": "BUS-UCLM@LOTI",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.5,
+        "lesion_zero": 0.5,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 11,
+        "control_tokens": 11
+      }
+    },
+    {
+      "key": "BUS-UCLM@LOTI_006",
+      "patient_id": "BUS-UCLM@LOTI",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.3775406777858734,
+        "control_zero": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 43,
+        "control_tokens": 43
+      }
+    },
+    {
+      "key": "BUS-UCLM@LOTI_007",
+      "patient_id": "BUS-UCLM@LOTI",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5926666259765625,
+        "lesion_mean": 0.531209409236908,
+        "control_mean": 0.5926666259765625,
+        "lesion_zero": 0.5,
+        "control_zero": 0.5926666259765625
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 23,
+        "control_tokens": 23
+      }
+    },
+    {
+      "key": "BUS-UCLM@LOTI_008",
+      "patient_id": "BUS-UCLM@LOTI",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.5,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 22,
+        "control_tokens": 22
+      }
+    },
+    {
+      "key": "BUS-UCLM@MENE_000",
+      "patient_id": "BUS-UCLM@MENE",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.5,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 11,
+        "control_tokens": 11
+      }
+    },
+    {
+      "key": "BUS-UCLM@MENE_001",
+      "patient_id": "BUS-UCLM@MENE",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.5,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 8,
+        "control_tokens": 8
+      }
+    },
+    {
+      "key": "BUS-UCLM@MENE_002",
+      "patient_id": "BUS-UCLM@MENE",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 9,
+        "control_tokens": 9
+      }
+    },
+    {
+      "key": "BUS-UCLM@MENE_003",
+      "patient_id": "BUS-UCLM@MENE",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 6,
+        "control_tokens": 6
+      }
+    },
+    {
+      "key": "BUS-UCLM@MENE_004",
+      "patient_id": "BUS-UCLM@MENE",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.3208213150501251,
+        "lesion_mean": 0.3486451506614685,
+        "control_mean": 0.3208213150501251,
+        "lesion_zero": 0.3208213150501251,
+        "control_zero": 0.3208213150501251
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 7,
+        "control_tokens": 7
+      }
+    },
+    {
+      "key": "BUS-UCLM@MENE_005",
+      "patient_id": "BUS-UCLM@MENE",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.3208213150501251,
+        "lesion_mean": 0.3208213150501251,
+        "control_mean": 0.3486451506614685,
+        "lesion_zero": 0.3208213150501251,
+        "control_zero": 0.3208213150501251
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 9,
+        "control_tokens": 9
+      }
+    },
+    {
+      "key": "BUS-UCLM@MENE_017",
+      "patient_id": "BUS-UCLM@MENE",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4073334336280823,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@MENE_018",
+      "patient_id": "BUS-UCLM@MENE",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.531209409236908,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.531209409236908,
+        "lesion_zero": 0.5,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 8,
+        "control_tokens": 8
+      }
+    },
+    {
+      "key": "BUS-UCLM@NIRO_000",
+      "patient_id": "BUS-UCLM@NIRO",
+      "label": 0,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@ORPE_001",
+      "patient_id": "BUS-UCLM@ORPE",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.5,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 4,
+        "control_tokens": 4
+      }
+    },
+    {
+      "key": "BUS-UCLM@ORPE_011",
+      "patient_id": "BUS-UCLM@ORPE",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.5,
+        "lesion_zero": 0.531209409236908,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 7,
+        "control_tokens": 7
+      }
+    },
+    {
+      "key": "BUS-UCLM@ORPE_014",
+      "patient_id": "BUS-UCLM@ORPE",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 4,
+        "control_tokens": 4
+      }
+    },
+    {
+      "key": "BUS-UCLM@ORPE_015",
+      "patient_id": "BUS-UCLM@ORPE",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.562176525592804,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.562176525592804,
+        "lesion_zero": 0.5,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 6,
+        "control_tokens": 6
+      }
+    },
+    {
+      "key": "BUS-UCLM@ORPE_017",
+      "patient_id": "BUS-UCLM@ORPE",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.531209409236908,
+        "lesion_mean": 0.531209409236908,
+        "control_mean": 0.5,
+        "lesion_zero": 0.531209409236908,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@ORPE_019",
+      "patient_id": "BUS-UCLM@ORPE",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.5,
+        "lesion_zero": 0.531209409236908,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 6,
+        "control_tokens": 6
+      }
+    },
+    {
+      "key": "BUS-UCLM@ORPE_020",
+      "patient_id": "BUS-UCLM@ORPE",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.531209409236908,
+        "lesion_mean": 0.562176525592804,
+        "control_mean": 0.531209409236908,
+        "lesion_zero": 0.531209409236908,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 6,
+        "control_tokens": 6
+      }
+    },
+    {
+      "key": "BUS-UCLM@ORPE_021",
+      "patient_id": "BUS-UCLM@ORPE",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.531209409236908,
+        "control_mean": 0.531209409236908,
+        "lesion_zero": 0.531209409236908,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 7,
+        "control_tokens": 7
+      }
+    },
+    {
+      "key": "BUS-UCLM@ORPE_022",
+      "patient_id": "BUS-UCLM@ORPE",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.531209409236908,
+        "lesion_zero": 0.5,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 5,
+        "control_tokens": 5
+      }
+    },
+    {
+      "key": "BUS-UCLM@ORPE_023",
+      "patient_id": "BUS-UCLM@ORPE",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 3,
+        "control_tokens": 3
+      }
+    },
+    {
+      "key": "BUS-UCLM@OSCU_012",
+      "patient_id": "BUS-UCLM@OSCU",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 7,
+        "control_tokens": 7
+      }
+    },
+    {
+      "key": "BUS-UCLM@OSCU_013",
+      "patient_id": "BUS-UCLM@OSCU",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 8,
+        "control_tokens": 8
+      }
+    },
+    {
+      "key": "BUS-UCLM@OSCU_014",
+      "patient_id": "BUS-UCLM@OSCU",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 10,
+        "control_tokens": 10
+      }
+    },
+    {
+      "key": "BUS-UCLM@OSCU_015",
+      "patient_id": "BUS-UCLM@OSCU",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.3486451506614685,
+        "lesion_mean": 0.3775406777858734,
+        "control_mean": 0.3775406777858734,
+        "lesion_zero": 0.3486451506614685,
+        "control_zero": 0.3775406777858734
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 12,
+        "control_tokens": 12
+      }
+    },
+    {
+      "key": "BUS-UCLM@OSCU_016",
+      "patient_id": "BUS-UCLM@OSCU",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 10,
+        "control_tokens": 10
+      }
+    },
+    {
+      "key": "BUS-UCLM@OSCU_017",
+      "patient_id": "BUS-UCLM@OSCU",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.3775406777858734,
+        "lesion_mean": 0.3486451506614685,
+        "control_mean": 0.3775406777858734,
+        "lesion_zero": 0.3486451506614685,
+        "control_zero": 0.3775406777858734
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 12,
+        "control_tokens": 12
+      }
+    },
+    {
+      "key": "BUS-UCLM@OSCU_019",
+      "patient_id": "BUS-UCLM@OSCU",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.5,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 12,
+        "control_tokens": 12
+      }
+    },
+    {
+      "key": "BUS-UCLM@OSCU_020",
+      "patient_id": "BUS-UCLM@OSCU",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.531209409236908,
+        "control_zero": 0.562176525592804
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 10,
+        "control_tokens": 10
+      }
+    },
+    {
+      "key": "BUS-UCLM@OSCU_021",
+      "patient_id": "BUS-UCLM@OSCU",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.3775406777858734,
+        "lesion_mean": 0.3775406777858734,
+        "control_mean": 0.3775406777858734,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 10,
+        "control_tokens": 10
+      }
+    },
+    {
+      "key": "BUS-UCLM@OSCU_022",
+      "patient_id": "BUS-UCLM@OSCU",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 10,
+        "control_tokens": 10
+      }
+    },
+    {
+      "key": "BUS-UCLM@OSCU_023",
+      "patient_id": "BUS-UCLM@OSCU",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 13,
+        "control_tokens": 13
+      }
+    },
+    {
+      "key": "BUS-UCLM@PAGY_001",
+      "patient_id": "BUS-UCLM@PAGY",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.5,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 11,
+        "control_tokens": 11
+      }
+    },
+    {
+      "key": "BUS-UCLM@PAGY_003",
+      "patient_id": "BUS-UCLM@PAGY",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.622459352016449,
+        "lesion_mean": 0.5926666259765625,
+        "control_mean": 0.562176525592804,
+        "lesion_zero": 0.5,
+        "control_zero": 0.5926666259765625
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 29,
+        "control_tokens": 29
+      }
+    },
+    {
+      "key": "BUS-UCLM@PAGY_004",
+      "patient_id": "BUS-UCLM@PAGY",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.7057850360870361,
+        "lesion_mean": 0.7057850360870361,
+        "control_mean": 0.7057850360870361,
+        "lesion_zero": 0.6791787147521973,
+        "control_zero": 0.7057850360870361
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 24,
+        "control_tokens": 24
+      }
+    },
+    {
+      "key": "BUS-UCLM@PAGY_011",
+      "patient_id": "BUS-UCLM@PAGY",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.5,
+        "control_mean": 0.5,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 13,
+        "control_tokens": 13
+      }
+    },
+    {
+      "key": "BUS-UCLM@PLBA_001",
+      "patient_id": "BUS-UCLM@PLBA",
+      "label": 0,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@PLBA_002",
+      "patient_id": "BUS-UCLM@PLBA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.3486451506614685,
+        "lesion_mean": 0.29421496391296387,
+        "control_mean": 0.3208213150501251,
+        "lesion_zero": 0.29421496391296387,
+        "control_zero": 0.3208213150501251
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 39,
+        "control_tokens": 39
+      }
+    },
+    {
+      "key": "BUS-UCLM@PLBA_003",
+      "patient_id": "BUS-UCLM@PLBA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.3775406777858734,
+        "lesion_mean": 0.3775406777858734,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.3486451506614685,
+        "control_zero": 0.3486451506614685
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 37,
+        "control_tokens": 37
+      }
+    },
+    {
+      "key": "BUS-UCLM@PLBA_008",
+      "patient_id": "BUS-UCLM@PLBA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4073334336280823,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 3,
+        "control_tokens": 3
+      }
+    },
+    {
+      "key": "BUS-UCLM@PLBA_009",
+      "patient_id": "BUS-UCLM@PLBA",
+      "label": 0,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.3486451506614685
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@PLBA_010",
+      "patient_id": "BUS-UCLM@PLBA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.5,
+        "control_mean": 0.5,
+        "lesion_zero": 0.531209409236908,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 8,
+        "control_tokens": 8
+      }
+    },
+    {
+      "key": "BUS-UCLM@PLBA_013",
+      "patient_id": "BUS-UCLM@PLBA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.531209409236908,
+        "lesion_mean": 0.5,
+        "control_mean": 0.5926666259765625,
+        "lesion_zero": 0.531209409236908,
+        "control_zero": 0.5926666259765625
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 35,
+        "control_tokens": 35
+      }
+    },
+    {
+      "key": "BUS-UCLM@PLBA_014",
+      "patient_id": "BUS-UCLM@PLBA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.531209409236908,
+        "lesion_mean": 0.531209409236908,
+        "control_mean": 0.531209409236908,
+        "lesion_zero": 0.5,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 1,
+        "control_tokens": 1
+      }
+    },
+    {
+      "key": "BUS-UCLM@PLBA_018",
+      "patient_id": "BUS-UCLM@PLBA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.3775406777858734,
+        "lesion_mean": 0.3775406777858734,
+        "control_mean": 0.3486451506614685,
+        "lesion_zero": 0.3486451506614685,
+        "control_zero": 0.3208213150501251
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 26,
+        "control_tokens": 26
+      }
+    },
+    {
+      "key": "BUS-UCLM@PLBA_019",
+      "patient_id": "BUS-UCLM@PLBA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.3775406777858734,
+        "lesion_mean": 0.3486451506614685,
+        "control_mean": 0.3486451506614685,
+        "lesion_zero": 0.3775406777858734,
+        "control_zero": 0.3208213150501251
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 29,
+        "control_tokens": 29
+      }
+    },
+    {
+      "key": "BUS-UCLM@PLBA_024",
+      "patient_id": "BUS-UCLM@PLBA",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.3208213150501251,
+        "lesion_mean": 0.3486451506614685,
+        "control_mean": 0.3486451506614685,
+        "lesion_zero": 0.29421496391296387,
+        "control_zero": 0.29421496391296387
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 42,
+        "control_tokens": 42
+      }
+    },
+    {
+      "key": "BUS-UCLM@POFR_011",
+      "patient_id": "BUS-UCLM@POFR",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.3775406777858734,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 14,
+        "control_tokens": 14
+      }
+    },
+    {
+      "key": "BUS-UCLM@POFR_012",
+      "patient_id": "BUS-UCLM@POFR",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4073334336280823,
+        "lesion_mean": 0.3775406777858734,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 12,
+        "control_tokens": 12
+      }
+    },
+    {
+      "key": "BUS-UCLM@POFR_013",
+      "patient_id": "BUS-UCLM@POFR",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.5,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 13,
+        "control_tokens": 13
+      }
+    },
+    {
+      "key": "BUS-UCLM@POFR_017",
+      "patient_id": "BUS-UCLM@POFR",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.5,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 14,
+        "control_tokens": 14
+      }
+    },
+    {
+      "key": "BUS-UCLM@POFR_022",
+      "patient_id": "BUS-UCLM@POFR",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.562176525592804,
+        "lesion_mean": 0.531209409236908,
+        "control_mean": 0.562176525592804,
+        "lesion_zero": 0.562176525592804,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 11,
+        "control_tokens": 11
+      }
+    },
+    {
+      "key": "BUS-UCLM@RARE_000",
+      "patient_id": "BUS-UCLM@RARE",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4073334336280823,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.3775406777858734,
+        "control_zero": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 21,
+        "control_tokens": 21
+      }
+    },
+    {
+      "key": "BUS-UCLM@RARE_001",
+      "patient_id": "BUS-UCLM@RARE",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 15,
+        "control_tokens": 15
+      }
+    },
+    {
+      "key": "BUS-UCLM@RARE_002",
+      "patient_id": "BUS-UCLM@RARE",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.3775406777858734,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.3775406777858734,
+        "control_zero": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 15,
+        "control_tokens": 15
+      }
+    },
+    {
+      "key": "BUS-UCLM@RARE_003",
+      "patient_id": "BUS-UCLM@RARE",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 16,
+        "control_tokens": 16
+      }
+    },
+    {
+      "key": "BUS-UCLM@RARE_004",
+      "patient_id": "BUS-UCLM@RARE",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 16,
+        "control_tokens": 16
+      }
+    },
+    {
+      "key": "BUS-UCLM@SECH_008",
+      "patient_id": "BUS-UCLM@SECH",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.3775406777858734,
+        "lesion_mean": 0.3208213150501251,
+        "control_mean": 0.3775406777858734,
+        "lesion_zero": 0.3486451506614685,
+        "control_zero": 0.3775406777858734
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 20,
+        "control_tokens": 20
+      }
+    },
+    {
+      "key": "BUS-UCLM@SECH_009",
+      "patient_id": "BUS-UCLM@SECH",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 19,
+        "control_tokens": 19
+      }
+    },
+    {
+      "key": "BUS-UCLM@SECH_010",
+      "patient_id": "BUS-UCLM@SECH",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.3486451506614685,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.3208213150501251,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 23,
+        "control_tokens": 23
+      }
+    },
+    {
+      "key": "BUS-UCLM@SECH_011",
+      "patient_id": "BUS-UCLM@SECH",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.3486451506614685,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.3208213150501251,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 23,
+        "control_tokens": 23
+      }
+    },
+    {
+      "key": "BUS-UCLM@SECH_012",
+      "patient_id": "BUS-UCLM@SECH",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@SHST_005",
+      "patient_id": "BUS-UCLM@SHST",
+      "label": 0,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.5926666259765625
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@SHST_006",
+      "patient_id": "BUS-UCLM@SHST",
+      "label": 0,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@SHST_008",
+      "patient_id": "BUS-UCLM@SHST",
+      "label": 0,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.562176525592804
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@SHST_009",
+      "patient_id": "BUS-UCLM@SHST",
+      "label": 0,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@SHST_011",
+      "patient_id": "BUS-UCLM@SHST",
+      "label": 0,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.562176525592804
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@SIBA_000",
+      "patient_id": "BUS-UCLM@SIBA",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@SIBA_001",
+      "patient_id": "BUS-UCLM@SIBA",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.5,
+        "lesion_zero": 0.5,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@SIBA_002",
+      "patient_id": "BUS-UCLM@SIBA",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.622459352016449,
+        "lesion_mean": 0.562176525592804,
+        "control_mean": 0.5926666259765625,
+        "lesion_zero": 0.562176525592804,
+        "control_zero": 0.5926666259765625
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 3,
+        "control_tokens": 3
+      }
+    },
+    {
+      "key": "BUS-UCLM@SIBA_003",
+      "patient_id": "BUS-UCLM@SIBA",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.531209409236908,
+        "lesion_mean": 0.5,
+        "control_mean": 0.531209409236908,
+        "lesion_zero": 0.531209409236908,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 4,
+        "control_tokens": 4
+      }
+    },
+    {
+      "key": "BUS-UCLM@SIBA_004",
+      "patient_id": "BUS-UCLM@SIBA",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.5,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@SIBA_005",
+      "patient_id": "BUS-UCLM@SIBA",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.531209409236908,
+        "lesion_mean": 0.5,
+        "control_mean": 0.531209409236908,
+        "lesion_zero": 0.531209409236908,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 3,
+        "control_tokens": 3
+      }
+    },
+    {
+      "key": "BUS-UCLM@SIBA_006",
+      "patient_id": "BUS-UCLM@SIBA",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.5,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 5,
+        "control_tokens": 5
+      }
+    },
+    {
+      "key": "BUS-UCLM@SIBA_007",
+      "patient_id": "BUS-UCLM@SIBA",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 5,
+        "control_tokens": 5
+      }
+    },
+    {
+      "key": "BUS-UCLM@SIBA_008",
+      "patient_id": "BUS-UCLM@SIBA",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5926666259765625,
+        "lesion_mean": 0.5926666259765625,
+        "control_mean": 0.5926666259765625,
+        "lesion_zero": 0.622459352016449,
+        "control_zero": 0.5926666259765625
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 3,
+        "control_tokens": 3
+      }
+    },
+    {
+      "key": "BUS-UCLM@STSP_001",
+      "patient_id": "BUS-UCLM@STSP",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 7,
+        "control_tokens": 7
+      }
+    },
+    {
+      "key": "BUS-UCLM@STSP_002",
+      "patient_id": "BUS-UCLM@STSP",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 6,
+        "control_tokens": 6
+      }
+    },
+    {
+      "key": "BUS-UCLM@STSP_003",
+      "patient_id": "BUS-UCLM@STSP",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.5,
+        "lesion_zero": 0.531209409236908,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 6,
+        "control_tokens": 6
+      }
+    },
+    {
+      "key": "BUS-UCLM@STSP_004",
+      "patient_id": "BUS-UCLM@STSP",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.5,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.562176525592804,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 6,
+        "control_tokens": 6
+      }
+    },
+    {
+      "key": "BUS-UCLM@STSP_018",
+      "patient_id": "BUS-UCLM@STSP",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.531209409236908,
+        "lesion_mean": 0.531209409236908,
+        "control_mean": 0.5,
+        "lesion_zero": 0.562176525592804,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 16,
+        "control_tokens": 16
+      }
+    },
+    {
+      "key": "BUS-UCLM@STSP_019",
+      "patient_id": "BUS-UCLM@STSP",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.531209409236908,
+        "lesion_mean": 0.5,
+        "control_mean": 0.562176525592804,
+        "lesion_zero": 0.5,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 16,
+        "control_tokens": 16
+      }
+    },
+    {
+      "key": "BUS-UCLM@STSP_020",
+      "patient_id": "BUS-UCLM@STSP",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 16,
+        "control_tokens": 16
+      }
+    },
+    {
+      "key": "BUS-UCLM@STSP_026",
+      "patient_id": "BUS-UCLM@STSP",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.3775406777858734,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 1,
+        "control_tokens": 1
+      }
+    },
+    {
+      "key": "BUS-UCLM@TOCI_003",
+      "patient_id": "BUS-UCLM@TOCI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4073334336280823,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 11,
+        "control_tokens": 11
+      }
+    },
+    {
+      "key": "BUS-UCLM@TOCI_005",
+      "patient_id": "BUS-UCLM@TOCI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4073334336280823,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 12,
+        "control_tokens": 12
+      }
+    },
+    {
+      "key": "BUS-UCLM@TOCI_008",
+      "patient_id": "BUS-UCLM@TOCI",
+      "label": 0,
+      "eligible": false,
+      "probabilities": {
+        "original": 0.3775406777858734
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 0,
+        "control_tokens": 0
+      }
+    },
+    {
+      "key": "BUS-UCLM@TOCI_012",
+      "patient_id": "BUS-UCLM@TOCI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.4687906503677368,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@TOCI_013",
+      "patient_id": "BUS-UCLM@TOCI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.5,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.5,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 1,
+        "control_tokens": 1
+      }
+    },
+    {
+      "key": "BUS-UCLM@TOCI_020",
+      "patient_id": "BUS-UCLM@TOCI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.5,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.5,
+        "lesion_zero": 0.5,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@TOCI_021",
+      "patient_id": "BUS-UCLM@TOCI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.5,
+        "lesion_zero": 0.5,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 3,
+        "control_tokens": 3
+      }
+    },
+    {
+      "key": "BUS-UCLM@TOCI_022",
+      "patient_id": "BUS-UCLM@TOCI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@TOCI_023",
+      "patient_id": "BUS-UCLM@TOCI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.5,
+        "control_mean": 0.5,
+        "lesion_zero": 0.5,
+        "control_zero": 0.5
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 5,
+        "control_tokens": 5
+      }
+    },
+    {
+      "key": "BUS-UCLM@TOCI_024",
+      "patient_id": "BUS-UCLM@TOCI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.562176525592804,
+        "lesion_mean": 0.531209409236908,
+        "control_mean": 0.531209409236908,
+        "lesion_zero": 0.531209409236908,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 6,
+        "control_tokens": 6
+      }
+    },
+    {
+      "key": "BUS-UCLM@TOCI_031",
+      "patient_id": "BUS-UCLM@TOCI",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.531209409236908,
+        "lesion_mean": 0.531209409236908,
+        "control_mean": 0.531209409236908,
+        "lesion_zero": 0.562176525592804,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 4,
+        "control_tokens": 4
+      }
+    },
+    {
+      "key": "BUS-UCLM@UNCU_002",
+      "patient_id": "BUS-UCLM@UNCU",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.562176525592804,
+        "lesion_mean": 0.562176525592804,
+        "control_mean": 0.562176525592804,
+        "lesion_zero": 0.5926666259765625,
+        "control_zero": 0.531209409236908
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 7,
+        "control_tokens": 7
+      }
+    },
+    {
+      "key": "BUS-UCLM@UNCU_003",
+      "patient_id": "BUS-UCLM@UNCU",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4073334336280823,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 10,
+        "control_tokens": 10
+      }
+    },
+    {
+      "key": "BUS-UCLM@UNCU_004",
+      "patient_id": "BUS-UCLM@UNCU",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.562176525592804,
+        "lesion_mean": 0.5,
+        "control_mean": 0.562176525592804,
+        "lesion_zero": 0.562176525592804,
+        "control_zero": 0.562176525592804
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 12,
+        "control_tokens": 12
+      }
+    },
+    {
+      "key": "BUS-UCLM@UNCU_005",
+      "patient_id": "BUS-UCLM@UNCU",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4073334336280823,
+        "lesion_mean": 0.4073334336280823,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.3775406777858734,
+        "control_zero": 0.3775406777858734
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 4,
+        "control_tokens": 4
+      }
+    },
+    {
+      "key": "BUS-UCLM@UNCU_006",
+      "patient_id": "BUS-UCLM@UNCU",
+      "label": 1,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.562176525592804,
+        "lesion_mean": 0.562176525592804,
+        "control_mean": 0.562176525592804,
+        "lesion_zero": 0.562176525592804,
+        "control_zero": 0.562176525592804
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@VITR_001",
+      "patient_id": "BUS-UCLM@VITR",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.4687906503677368,
+        "control_mean": 0.4687906503677368,
+        "lesion_zero": 0.5,
+        "control_zero": 0.4687906503677368
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@VITR_003",
+      "patient_id": "BUS-UCLM@VITR",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.3775406777858734,
+        "lesion_mean": 0.3775406777858734,
+        "control_mean": 0.3775406777858734,
+        "lesion_zero": 0.3775406777858734,
+        "control_zero": 0.3775406777858734
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@VITR_004",
+      "patient_id": "BUS-UCLM@VITR",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.3775406777858734,
+        "lesion_mean": 0.3486451506614685,
+        "control_mean": 0.3775406777858734,
+        "lesion_zero": 0.3486451506614685,
+        "control_zero": 0.3486451506614685
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@VITR_005",
+      "patient_id": "BUS-UCLM@VITR",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.3775406777858734,
+        "lesion_mean": 0.3775406777858734,
+        "control_mean": 0.3775406777858734,
+        "lesion_zero": 0.3775406777858734,
+        "control_zero": 0.3775406777858734
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@VITR_009",
+      "patient_id": "BUS-UCLM@VITR",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4687906503677368,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    },
+    {
+      "key": "BUS-UCLM@VITR_010",
+      "patient_id": "BUS-UCLM@VITR",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 4,
+        "control_tokens": 4
+      }
+    },
+    {
+      "key": "BUS-UCLM@VITR_011",
+      "patient_id": "BUS-UCLM@VITR",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4073334336280823,
+        "lesion_mean": 0.3775406777858734,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.3775406777858734,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 22,
+        "control_tokens": 22
+      }
+    },
+    {
+      "key": "BUS-UCLM@VITR_012",
+      "patient_id": "BUS-UCLM@VITR",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.4073334336280823,
+        "lesion_mean": 0.3775406777858734,
+        "control_mean": 0.4073334336280823,
+        "lesion_zero": 0.4073334336280823,
+        "control_zero": 0.4073334336280823
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 16,
+        "control_tokens": 16
+      }
+    },
+    {
+      "key": "BUS-UCLM@VITR_028",
+      "patient_id": "BUS-UCLM@VITR",
+      "label": 0,
+      "eligible": true,
+      "probabilities": {
+        "original": 0.43782350420951843,
+        "lesion_mean": 0.43782350420951843,
+        "control_mean": 0.43782350420951843,
+        "lesion_zero": 0.43782350420951843,
+        "control_zero": 0.43782350420951843
+      },
+      "token_geometry": {
+        "grid_t": 1,
+        "grid_h": 26,
+        "grid_w": 36,
+        "visual_tokens": 234,
+        "lesion_tokens": 2,
+        "control_tokens": 2
+      }
+    }
+  ],
+  "arguments": {
+    "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "adapter": "outputs/qwen_lora_merger_3epoch/adapter",
+    "all_manifest": "manifests/token_external_replication_v2/bus_uclm_all.csv",
+    "eligible_manifest": "manifests/token_external_replication_v2/bus_uclm_qwen_eligible.csv",
+    "manifest_summary": "manifests/token_external_replication_v2/summary.json",
+    "output_dir": "outputs/token_external_replication/qwen_seed42",
+    "device": "cuda:0",
+    "protocol": "docs/token_external_replication_protocol.md",
+    "gate_name": "BUS-UCLM Qwen token-faithfulness replication seed42"
+  }
+}

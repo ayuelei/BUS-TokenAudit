@@ -1,0 +1,12 @@
+{
+  "event_date": "2026-09-27",
+  "cohort": "BUS-CoT official test",
+  "exposed_cases": 20,
+  "selection": "patient-unique, class-balanced",
+  "activity": "zero-shot Qwen2.5-VL inference in an abandoned feasibility pilot",
+  "internal_artifact": "outputs/qwen_zero_shot/results.json",
+  "internal_artifact_sha256": "e2afbdd5cffeb683e010bd8ca36e929300badddb1544ac4f4c68b410c7228297",
+  "distributed_result_contains_test_labels": false,
+  "bus_token_audit_case_use": 0,
+  "status": "excluded from BUS-TokenAudit and not eligible as a pristine confirmation cohort"
+}

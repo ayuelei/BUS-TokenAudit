@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "breast_images": 252,
+  "buscot_reference_images": 4030,
+  "exact_or_near_overlap_candidates": 0,
+  "near_threshold": 4,
+  "minimum_phash_distance": 12,
+  "phash_distance_quantiles": {
+    "0.01": 12.0,
+    "0.05": 14.0,
+    "0.5": 16.0
+  },
+  "eligible_images": 239,
+  "eligible_label_counts": {
+    "benign": 150,
+    "malignant": 89
+  },
+  "eligible_size_pass": true,
+  "token_count_quantiles_all": {
+    "0.0": 2.0,
+    "0.25": 8.0,
+    "0.5": 15.0,
+    "0.75": 27.0,
+    "1.0": 131.0
+  },
+  "mask_coverage_threshold": 0.25,
+  "maximum_lesion_tokens": 64,
+  "breast_manifest": "manifests/bus_faithbench_gate0_v1/breast_all.csv",
+  "reference_manifests": [
+    "manifests/buscot_lora_v1/train.csv",
+    "manifests/buscot_lora_v1/val.csv"
+  ]
+}

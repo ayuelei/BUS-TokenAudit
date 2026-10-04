@@ -1,0 +1,1325 @@
+{
+  "export": "BUS-TokenAudit-code",
+  "date": "2026-10-04",
+  "raw_images_included": false,
+  "model_weights_included": false,
+  "original_artifacts_modified": false,
+  "entries": [
+    {
+      "path": ".github/workflows/offline-checks.yml",
+      "source_path": "release_assets/BUS-TokenAudit/github/.github/workflows/offline-checks.yml",
+      "source_sha256": "a783ea07d6f74960320b0a05295a85b6b49da027a879468908457292e8339706",
+      "export_sha256": "a783ea07d6f74960320b0a05295a85b6b49da027a879468908457292e8339706",
+      "transformed": false
+    },
+    {
+      "path": ".gitignore",
+      "source_path": "release_assets/BUS-TokenAudit/github/.gitignore",
+      "source_sha256": "e6387afedad733a872001ca20bd6e07660ef2414aa8f3a61ef4f2050ef5dd2bc",
+      "export_sha256": "e6387afedad733a872001ca20bd6e07660ef2414aa8f3a61ef4f2050ef5dd2bc",
+      "transformed": false
+    },
+    {
+      "path": "CITATION.cff",
+      "source_path": "release_assets/BUS-TokenAudit/github/CITATION.cff",
+      "source_sha256": "61dfe36b2aef074ea46d97eea28d3acad2ddfb825b44047759c514568bdfd1d0",
+      "export_sha256": "61dfe36b2aef074ea46d97eea28d3acad2ddfb825b44047759c514568bdfd1d0",
+      "transformed": false
+    },
+    {
+      "path": "DATASETS.md",
+      "source_path": "release_assets/BUS-TokenAudit/github/DATASETS.md",
+      "source_sha256": "781be32c6d3a84f985b401188467f761fbb3440e5f75c366170fac8c6c8b0564",
+      "export_sha256": "781be32c6d3a84f985b401188467f761fbb3440e5f75c366170fac8c6c8b0564",
+      "transformed": false
+    },
+    {
+      "path": "EXPERIMENTS.md",
+      "source_path": "release_assets/BUS-TokenAudit/github/EXPERIMENTS.md",
+      "source_sha256": "632eb7dee989037be8f29d5b54129662f6a4ebcd9ad5349eb493a50a56fe0d5d",
+      "export_sha256": "632eb7dee989037be8f29d5b54129662f6a4ebcd9ad5349eb493a50a56fe0d5d",
+      "transformed": false
+    },
+    {
+      "path": "EXPORT_POLICY.md",
+      "source_path": "release_assets/BUS-TokenAudit/github/EXPORT_POLICY.md",
+      "source_sha256": "8ca1dc404fc1abd6a06c0d052a66cdabce34525ba1a0056f15ed5fc69cf4ed26",
+      "export_sha256": "8ca1dc404fc1abd6a06c0d052a66cdabce34525ba1a0056f15ed5fc69cf4ed26",
+      "transformed": false
+    },
+    {
+      "path": "LICENSE_STATUS.md",
+      "source_path": "release_assets/BUS-TokenAudit/github/LICENSE_STATUS.md",
+      "source_sha256": "dadcdb6c290457a355adc33852df191a7229a867d66f258bda3c8dc069c64288",
+      "export_sha256": "dadcdb6c290457a355adc33852df191a7229a867d66f258bda3c8dc069c64288",
+      "transformed": false
+    },
+    {
+      "path": "MODEL_CARD.md",
+      "source_path": "release_assets/BUS-TokenAudit/github/MODEL_CARD.md",
+      "source_sha256": "1ec7750b328fc2f343005ef7d5ea698509015da4c061c081648f05320a6a7488",
+      "export_sha256": "1ec7750b328fc2f343005ef7d5ea698509015da4c061c081648f05320a6a7488",
+      "transformed": false
+    },
+    {
+      "path": "README.md",
+      "source_path": "release_assets/BUS-TokenAudit/github/README.md",
+      "source_sha256": "e69469e79095d8a2b439f00e2e7d6954b00312de42a699e2048085d83a771489",
+      "export_sha256": "e69469e79095d8a2b439f00e2e7d6954b00312de42a699e2048085d83a771489",
+      "transformed": false
+    },
+    {
+      "path": "RELATED_REPOSITORIES.md",
+      "source_path": "release_assets/BUS-TokenAudit/github/RELATED_REPOSITORIES.md",
+      "source_sha256": "c85dd16190c1a840c5cb22d8b19035e09ee22beb86d9a77d11581b6a551df702",
+      "export_sha256": "c85dd16190c1a840c5cb22d8b19035e09ee22beb86d9a77d11581b6a551df702",
+      "transformed": false
+    },
+    {
+      "path": "REPRODUCIBILITY.md",
+      "source_path": "release_assets/BUS-TokenAudit/github/REPRODUCIBILITY.md",
+      "source_sha256": "045feb754a6ef684a5bccb80faa3e73294c702869d5e4fdde0f65c05f54a425f",
+      "export_sha256": "045feb754a6ef684a5bccb80faa3e73294c702869d5e4fdde0f65c05f54a425f",
+      "transformed": false
+    },
+    {
+      "path": "VALIDATION.md",
+      "source_path": "release_assets/BUS-TokenAudit/github/VALIDATION.md",
+      "source_sha256": "4b1d304f21b986d9b8fa85f27e9130c00a20b02c0a31243587d97f43f8663f96",
+      "export_sha256": "4b1d304f21b986d9b8fa85f27e9130c00a20b02c0a31243587d97f43f8663f96",
+      "transformed": false
+    },
+    {
+      "path": "configs/README.md",
+      "source_path": "release_assets/BUS-TokenAudit/github/configs/README.md",
+      "source_sha256": "0f48c55385194c72ca708b5874e32dbfb04793e82bb989007d9513153b0d647f",
+      "export_sha256": "0f48c55385194c72ca708b5874e32dbfb04793e82bb989007d9513153b0d647f",
+      "transformed": false
+    },
+    {
+      "path": "configs/dino_seed42.json",
+      "source_path": "outputs/dinov2_base_last2_fulltrain/results.json#arguments",
+      "source_sha256": "a2da6ac86da89f13e15a2d9e24df06af9afefd89592c91a12b630bfd3c1300e6",
+      "export_sha256": "a2da6ac86da89f13e15a2d9e24df06af9afefd89592c91a12b630bfd3c1300e6",
+      "transformed": false
+    },
+    {
+      "path": "configs/dino_seed43.json",
+      "source_path": "outputs/dinov2_base_last2_fulltrain_seed43/results.json#arguments",
+      "source_sha256": "b191d4e510763e89ba2fda1f6cdff0b62dfbf9883061152b700297d6503279af",
+      "export_sha256": "b191d4e510763e89ba2fda1f6cdff0b62dfbf9883061152b700297d6503279af",
+      "transformed": false
+    },
+    {
+      "path": "configs/dino_seed44.json",
+      "source_path": "outputs/dinov2_base_last2_fulltrain_seed44/results.json#arguments",
+      "source_sha256": "b29387b6fe273ad3c9a3cd5be5c3e69b4104f0a814bf3e9a286ffc26a1092674",
+      "export_sha256": "b29387b6fe273ad3c9a3cd5be5c3e69b4104f0a814bf3e9a286ffc26a1092674",
+      "transformed": false
+    },
+    {
+      "path": "configs/qwen_seed42.json",
+      "source_path": "outputs/qwen_lora_merger_3epoch/results.json#arguments",
+      "source_sha256": "7e03ac27c8b93643d775a11d725e77dd869ccd0e6ca1f39750cc2d8a41cc55c9",
+      "export_sha256": "7e03ac27c8b93643d775a11d725e77dd869ccd0e6ca1f39750cc2d8a41cc55c9",
+      "transformed": false
+    },
+    {
+      "path": "configs/qwen_seed43.json",
+      "source_path": "outputs/qwen_token_replication_seed43/results.json#arguments",
+      "source_sha256": "58c8634dcd59e8b6cf3937d050b4b33f728c1b4e67bd0d3b0dbb64dbaaf40f89",
+      "export_sha256": "58c8634dcd59e8b6cf3937d050b4b33f728c1b4e67bd0d3b0dbb64dbaaf40f89",
+      "transformed": false
+    },
+    {
+      "path": "configs/qwen_seed44.json",
+      "source_path": "outputs/qwen_token_replication_seed44/results.json#arguments",
+      "source_sha256": "7b50c907d4056fc5f8059d8d77e3515ce4098a33e4080c83887544337619295a",
+      "export_sha256": "7b50c907d4056fc5f8059d8d77e3515ce4098a33e4080c83887544337619295a",
+      "transformed": false
+    },
+    {
+      "path": "docs/bus_faithbench_gate0_decision.md",
+      "source_path": "docs/bus_faithbench_gate0_decision.md",
+      "source_sha256": "622f2025fe73ae7c1c7adcb1221c4038cc6c14f5fd76779dc95e5032b554c46a",
+      "export_sha256": "622f2025fe73ae7c1c7adcb1221c4038cc6c14f5fd76779dc95e5032b554c46a",
+      "transformed": false
+    },
+    {
+      "path": "docs/bus_faithbench_gate0_protocol.md",
+      "source_path": "docs/bus_faithbench_gate0_protocol.md",
+      "source_sha256": "52a60ab95eecd5a72d5f429468bc717325aa01d113f1d1f589ce5fdda6b70a38",
+      "export_sha256": "52a60ab95eecd5a72d5f429468bc717325aa01d113f1d1f589ce5fdda6b70a38",
+      "transformed": false
+    },
+    {
+      "path": "docs/bus_faithbench_gate1_decision.md",
+      "source_path": "docs/bus_faithbench_gate1_decision.md",
+      "source_sha256": "f19ff29f1864f1da0b4640237c864711ad85f5ecaac42de1fa8439e37fca19a9",
+      "export_sha256": "f19ff29f1864f1da0b4640237c864711ad85f5ecaac42de1fa8439e37fca19a9",
+      "transformed": false
+    },
+    {
+      "path": "docs/bus_faithbench_gate1_protocol.md",
+      "source_path": "docs/bus_faithbench_gate1_protocol.md",
+      "source_sha256": "a1bdcb7d9321373e808b0e74136a9fc51dd3c8bb325bdb65b48c5d6210cfbf53",
+      "export_sha256": "a1bdcb7d9321373e808b0e74136a9fc51dd3c8bb325bdb65b48c5d6210cfbf53",
+      "transformed": false
+    },
+    {
+      "path": "docs/buscot_official_test_exposure_erratum.md",
+      "source_path": "docs/buscot_official_test_exposure_erratum.md",
+      "source_sha256": "3d3e45ffaac8a0f58e7b3d1010b1f4ba67aaa991c6e75c1ed34b3accc44516d5",
+      "export_sha256": "3d3e45ffaac8a0f58e7b3d1010b1f4ba67aaa991c6e75c1ed34b3accc44516d5",
+      "transformed": false
+    },
+    {
+      "path": "docs/buscot_official_test_exposure_record.json",
+      "source_path": "docs/buscot_official_test_exposure_record.json",
+      "source_sha256": "d040ba2ccb5f9b90f68c2c7a5f8446c4ce9b4fc317575fcf5b7ca4154d2d4047",
+      "export_sha256": "d040ba2ccb5f9b90f68c2c7a5f8446c4ce9b4fc317575fcf5b7ca4154d2d4047",
+      "transformed": false
+    },
+    {
+      "path": "docs/dino_token_faithfulness_gate_decision.md",
+      "source_path": "docs/dino_token_faithfulness_gate_decision.md",
+      "source_sha256": "96f83baea643f253dadc12fbf39d867c27e6e4afa9a38d282360c8290f4edcf1",
+      "export_sha256": "96f83baea643f253dadc12fbf39d867c27e6e4afa9a38d282360c8290f4edcf1",
+      "transformed": false
+    },
+    {
+      "path": "docs/dino_token_faithfulness_gate_protocol.md",
+      "source_path": "docs/dino_token_faithfulness_gate_protocol.md",
+      "source_sha256": "8e64e12c5dfeed07d8ff37941dc3614636fe47bbda3c396e98014f7518c249a5",
+      "export_sha256": "8e64e12c5dfeed07d8ff37941dc3614636fe47bbda3c396e98014f7518c249a5",
+      "transformed": false
+    },
+    {
+      "path": "docs/qwen_token_faithfulness_gate_decision.md",
+      "source_path": "docs/qwen_token_faithfulness_gate_decision.md",
+      "source_sha256": "d293be8d603cbc3f3a10c62792e30a5b255a5c8d005e9fc3b03d5d6edf513a3f",
+      "export_sha256": "d293be8d603cbc3f3a10c62792e30a5b255a5c8d005e9fc3b03d5d6edf513a3f",
+      "transformed": false
+    },
+    {
+      "path": "docs/qwen_token_faithfulness_gate_protocol.md",
+      "source_path": "docs/qwen_token_faithfulness_gate_protocol.md",
+      "source_sha256": "76c20827a2d54aecd31d531d63aea5e2851bf2e59d7da4266c7d811f3114515e",
+      "export_sha256": "76c20827a2d54aecd31d531d63aea5e2851bf2e59d7da4266c7d811f3114515e",
+      "transformed": false
+    },
+    {
+      "path": "docs/qwen_token_seed_replication_decision.md",
+      "source_path": "docs/qwen_token_seed_replication_decision.md",
+      "source_sha256": "d88b030103f74ecd2fe809e07a19ecfe92a12c3af63dfd556536cd7943b8961e",
+      "export_sha256": "d88b030103f74ecd2fe809e07a19ecfe92a12c3af63dfd556536cd7943b8961e",
+      "transformed": false
+    },
+    {
+      "path": "docs/qwen_token_seed_replication_protocol.md",
+      "source_path": "docs/qwen_token_seed_replication_protocol.md",
+      "source_sha256": "09eeca1267a0a831160782404148289b7ca39bb9b9e6fc2604897625a4a155ea",
+      "export_sha256": "09eeca1267a0a831160782404148289b7ca39bb9b9e6fc2604897625a4a155ea",
+      "transformed": false
+    },
+    {
+      "path": "docs/token_external_candidate_audit_decision.md",
+      "source_path": "docs/token_external_candidate_audit_decision.md",
+      "source_sha256": "2d8c8702ffda20bbae1af79ad479107870c5c4195e61f512bef3c97fa09eff6a",
+      "export_sha256": "2d8c8702ffda20bbae1af79ad479107870c5c4195e61f512bef3c97fa09eff6a",
+      "transformed": false
+    },
+    {
+      "path": "docs/token_external_candidate_audit_protocol.md",
+      "source_path": "docs/token_external_candidate_audit_protocol.md",
+      "source_sha256": "26a678ac6cdbd35bb507aea1a1832fa28920815e7e6ad824a9594d21269d8f0c",
+      "export_sha256": "26a678ac6cdbd35bb507aea1a1832fa28920815e7e6ad824a9594d21269d8f0c",
+      "transformed": false
+    },
+    {
+      "path": "docs/token_external_replication_decision.md",
+      "source_path": "docs/token_external_replication_decision.md",
+      "source_sha256": "a19ff9e8f30ab43c1952f7b84d0b773b9cece13a0fc9253dd3ceb0f0689cd865",
+      "export_sha256": "a19ff9e8f30ab43c1952f7b84d0b773b9cece13a0fc9253dd3ceb0f0689cd865",
+      "transformed": false
+    },
+    {
+      "path": "docs/token_external_replication_manifest_erratum.md",
+      "source_path": "docs/token_external_replication_manifest_erratum.md",
+      "source_sha256": "587b828c64a12ef0373da276189a87a534789bf7247fc9457e0456f407695dea",
+      "export_sha256": "587b828c64a12ef0373da276189a87a534789bf7247fc9457e0456f407695dea",
+      "transformed": false
+    },
+    {
+      "path": "docs/token_external_replication_protocol.md",
+      "source_path": "docs/token_external_replication_protocol.md",
+      "source_sha256": "b71cfedb82df5107b76eb88fcf947a562dbc6aba2a40f3ec09af1b70b455c82b",
+      "export_sha256": "b71cfedb82df5107b76eb88fcf947a562dbc6aba2a40f3ec09af1b70b455c82b",
+      "transformed": false
+    },
+    {
+      "path": "docs/token_faithfulness_novelty_audit_2026-09-29.md",
+      "source_path": "docs/token_faithfulness_novelty_audit_2026-09-29.md",
+      "source_sha256": "83d9e90d11a538e3f2fd6b36305cd664e7258970f60b0f633e1bf3424f8ccf5e",
+      "export_sha256": "83d9e90d11a538e3f2fd6b36305cd664e7258970f60b0f633e1bf3424f8ccf5e",
+      "transformed": false
+    },
+    {
+      "path": "docs/token_intervention_distribution_decision.md",
+      "source_path": "docs/token_intervention_distribution_decision.md",
+      "source_sha256": "b4283e9d83062d449de07828ed0b2171e355d49c70d87b639edba87014f7e27b",
+      "export_sha256": "b4283e9d83062d449de07828ed0b2171e355d49c70d87b639edba87014f7e27b",
+      "transformed": false
+    },
+    {
+      "path": "docs/token_intervention_distribution_protocol.md",
+      "source_path": "docs/token_intervention_distribution_protocol.md",
+      "source_sha256": "477cde340c8345bebce46b15f21452aae2c5673d7b74fa9f156b4fd6b624b797",
+      "export_sha256": "477cde340c8345bebce46b15f21452aae2c5673d7b74fa9f156b4fd6b624b797",
+      "transformed": false
+    },
+    {
+      "path": "docs/token_reliability_gate_decision.md",
+      "source_path": "docs/token_reliability_gate_decision.md",
+      "source_sha256": "1d9dc25a92a53dd7f07dd8924d257d4dc44faa67b701b2c7a5a71103b8c7878c",
+      "export_sha256": "1d9dc25a92a53dd7f07dd8924d257d4dc44faa67b701b2c7a5a71103b8c7878c",
+      "transformed": false
+    },
+    {
+      "path": "docs/token_reliability_gate_protocol.md",
+      "source_path": "docs/token_reliability_gate_protocol.md",
+      "source_sha256": "211087ed480fbcf154b162f6a0a751cf93b3f31276531d2fc02105a183418964",
+      "export_sha256": "211087ed480fbcf154b162f6a0a751cf93b3f31276531d2fc02105a183418964",
+      "transformed": false
+    },
+    {
+      "path": "docs/token_spatial_controls_decision.md",
+      "source_path": "docs/token_spatial_controls_decision.md",
+      "source_sha256": "b04374d9dd3740169f188132ef772af9c5ccf325238659053e9139489c6b66df",
+      "export_sha256": "b04374d9dd3740169f188132ef772af9c5ccf325238659053e9139489c6b66df",
+      "transformed": false
+    },
+    {
+      "path": "docs/token_spatial_controls_inference_erratum.md",
+      "source_path": "docs/token_spatial_controls_inference_erratum.md",
+      "source_sha256": "02c24c7b568d32cafc8f927375729b5852ef39a8356ebb1766bd1ff9b037d5bc",
+      "export_sha256": "02c24c7b568d32cafc8f927375729b5852ef39a8356ebb1766bd1ff9b037d5bc",
+      "transformed": false
+    },
+    {
+      "path": "docs/token_spatial_controls_manifest_erratum.md",
+      "source_path": "docs/token_spatial_controls_manifest_erratum.md",
+      "source_sha256": "4a1f6eb1cb82f4d164207d0efd0488e88f859dbdb89e9bfbdd5d986317fb1795",
+      "export_sha256": "4a1f6eb1cb82f4d164207d0efd0488e88f859dbdb89e9bfbdd5d986317fb1795",
+      "transformed": false
+    },
+    {
+      "path": "docs/token_spatial_controls_protocol.md",
+      "source_path": "docs/token_spatial_controls_protocol.md",
+      "source_sha256": "c7fb177c9bbe1efebb9ecb0318204fd7bd023fd20fec646ee9812701540438f1",
+      "export_sha256": "c7fb177c9bbe1efebb9ecb0318204fd7bd023fd20fec646ee9812701540438f1",
+      "transformed": false
+    },
+    {
+      "path": "docs/token_spatial_controls_protocol_amendment.md",
+      "source_path": "docs/token_spatial_controls_protocol_amendment.md",
+      "source_sha256": "351ac60dc5934621e929f4fd7914c05a4c7109e8c6569c1470768be99d241b6b",
+      "export_sha256": "351ac60dc5934621e929f4fd7914c05a4c7109e8c6569c1470768be99d241b6b",
+      "transformed": false
+    },
+    {
+      "path": "manifests/bus_faithbench_gate0_v1/breast_all.csv",
+      "source_path": "manifests/bus_faithbench_gate0_v1/breast_all.csv",
+      "source_sha256": "38a30cad4dd012736e890303cdf59bebcc2a59fa27bc51cd56990e947bf5d2fd",
+      "export_sha256": "fd5bd58e93db50e2fdb9ae0376fa3fe36d1a47a014dddee56a9cec910da917a1",
+      "transformed": true
+    },
+    {
+      "path": "manifests/bus_faithbench_gate0_v1/breast_primary_deletion.csv",
+      "source_path": "manifests/bus_faithbench_gate0_v1/breast_primary_deletion.csv",
+      "source_sha256": "655da28b7dc53e3d007b81abe9532d06c8b26afc079e07b8e2d8a0d5908b93bd",
+      "export_sha256": "2bf14620bf1c217ca7a906e7b33f286017162c7484561f83b8bcb9af7d410954",
+      "transformed": true
+    },
+    {
+      "path": "manifests/bus_faithbench_gate0_v1/overlap_candidates.csv",
+      "source_path": "manifests/bus_faithbench_gate0_v1/overlap_candidates.csv",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transformed": false
+    },
+    {
+      "path": "manifests/bus_faithbench_gate0_v1/summary.json",
+      "source_path": "manifests/bus_faithbench_gate0_v1/summary.json",
+      "source_sha256": "1594d6988d9f722f55607680151bd36450a08b068b9b77f267d7b878e03c5fc3",
+      "export_sha256": "1594d6988d9f722f55607680151bd36450a08b068b9b77f267d7b878e03c5fc3",
+      "transformed": false
+    },
+    {
+      "path": "manifests/buscot_lora_v1/summary.json",
+      "source_path": "manifests/buscot_lora_v1/summary.json",
+      "source_sha256": "b0e65449b39d924b8e5d28a704aa8b73f2357cbcb25789e31d87ede4a87d655a",
+      "export_sha256": "b0e65449b39d924b8e5d28a704aa8b73f2357cbcb25789e31d87ede4a87d655a",
+      "transformed": false
+    },
+    {
+      "path": "manifests/buscot_lora_v1/train.csv",
+      "source_path": "manifests/buscot_lora_v1/train.csv",
+      "source_sha256": "b828f66c456c71ecd9e768875a501966d44ede356e8695322b1f1b4d48fa69ec",
+      "export_sha256": "0a68fc4e78a783816e30e93816dce8a44b9af64929c17989c6fa55c7f663d3a8",
+      "transformed": true
+    },
+    {
+      "path": "manifests/buscot_lora_v1/val.csv",
+      "source_path": "manifests/buscot_lora_v1/val.csv",
+      "source_sha256": "d4688f5c16a8fdd285fb8e5a505328a8205a2797836d76f00320390c1c0c5737",
+      "export_sha256": "d7efb1f61bb81b82367231f87dbb3fd17fe950437b5ee4fd9215f8191640563c",
+      "transformed": true
+    },
+    {
+      "path": "manifests/dino_token_gate_v1/breast_all.csv",
+      "source_path": "manifests/dino_token_gate_v1/breast_all.csv",
+      "source_sha256": "38a30cad4dd012736e890303cdf59bebcc2a59fa27bc51cd56990e947bf5d2fd",
+      "export_sha256": "fd5bd58e93db50e2fdb9ae0376fa3fe36d1a47a014dddee56a9cec910da917a1",
+      "transformed": true
+    },
+    {
+      "path": "manifests/dino_token_gate_v1/breast_token_eligible.csv",
+      "source_path": "manifests/dino_token_gate_v1/breast_token_eligible.csv",
+      "source_sha256": "c169d41feaeccf9b6510159d6ab73d5d6493d74609f6aba40ab3a26f4c6f5706",
+      "export_sha256": "4484d3b918b5e96470bf7185b5b4f98f831950e3683cc0f9baebe9535519be49",
+      "transformed": true
+    },
+    {
+      "path": "manifests/dino_token_gate_v1/overlap_candidates.csv",
+      "source_path": "manifests/dino_token_gate_v1/overlap_candidates.csv",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transformed": false
+    },
+    {
+      "path": "manifests/dino_token_gate_v1/summary.json",
+      "source_path": "manifests/dino_token_gate_v1/summary.json",
+      "source_sha256": "e588c61fdcf8dd35ab8d7de8266ee01997caeaafdb25cdea608eefe4643e71bf",
+      "export_sha256": "e588c61fdcf8dd35ab8d7de8266ee01997caeaafdb25cdea608eefe4643e71bf",
+      "transformed": false
+    },
+    {
+      "path": "manifests/qwen_token_gate_v1/breast_all.csv",
+      "source_path": "manifests/qwen_token_gate_v1/breast_all.csv",
+      "source_sha256": "38a30cad4dd012736e890303cdf59bebcc2a59fa27bc51cd56990e947bf5d2fd",
+      "export_sha256": "fd5bd58e93db50e2fdb9ae0376fa3fe36d1a47a014dddee56a9cec910da917a1",
+      "transformed": true
+    },
+    {
+      "path": "manifests/qwen_token_gate_v1/breast_token_eligible.csv",
+      "source_path": "manifests/qwen_token_gate_v1/breast_token_eligible.csv",
+      "source_sha256": "dfd416d9ae81545750f5492c13c9b8102b7fec1ad1f42946a3c702d73ec40472",
+      "export_sha256": "ebe9b576a9b960c83572059ac94add4b3d88cfd80dd3ea74cf7390dcfab2948f",
+      "transformed": true
+    },
+    {
+      "path": "manifests/qwen_token_gate_v1/summary.json",
+      "source_path": "manifests/qwen_token_gate_v1/summary.json",
+      "source_sha256": "2286895a135f81d160475561906b5f75384e4851245c4f64f6d6acbe590623d3",
+      "export_sha256": "2286895a135f81d160475561906b5f75384e4851245c4f64f6d6acbe590623d3",
+      "transformed": false
+    },
+    {
+      "path": "manifests/qwen_token_replication_v1/summary.json",
+      "source_path": "manifests/qwen_token_replication_v1/summary.json",
+      "source_sha256": "f576b98da8ab1c5d4dbce5001d21f823ee2e281f6e26f6df5f650c3e71901c45",
+      "export_sha256": "f5cd4b42d19940ebf9a1000911c59039516eb09c71775f0d657d144929e07417",
+      "transformed": true
+    },
+    {
+      "path": "manifests/qwen_token_replication_v1/train_seed42_fixed.csv",
+      "source_path": "manifests/qwen_token_replication_v1/train_seed42_fixed.csv",
+      "source_sha256": "9fe5a1b6a2212b4fd18c08601e67f1e98188c59144e633666483ce1e796a6577",
+      "export_sha256": "88fb08be5671fc1d7773003690be73ae1112352974993a9562b45c1ef027cf8d",
+      "transformed": true
+    },
+    {
+      "path": "manifests/qwen_token_replication_v1/validation_seed42_fixed.csv",
+      "source_path": "manifests/qwen_token_replication_v1/validation_seed42_fixed.csv",
+      "source_sha256": "2872a178e1ef9e7118c3f0cc0ea55257d71d403641707eb369e3cefefdd091c4",
+      "export_sha256": "4323c1c977205577ac6769ce434120ae6eecf7c3fca68f05c892dea3277cdcf4",
+      "transformed": true
+    },
+    {
+      "path": "manifests/token_distribution_diagnostic_v1/dino_breast.csv",
+      "source_path": "manifests/token_distribution_diagnostic_v1/dino_breast.csv",
+      "source_sha256": "55b6b5d7a85d53012ab0324894244586abb60f3561c04af53d0ea3ff15ad767d",
+      "export_sha256": "3677e43709eb40453b6bb2400e6ce7dbd1157532b0100283d0a7ca44b56dcadf",
+      "transformed": true
+    },
+    {
+      "path": "manifests/token_distribution_diagnostic_v1/dino_bus_uclm.csv",
+      "source_path": "manifests/token_distribution_diagnostic_v1/dino_bus_uclm.csv",
+      "source_sha256": "f535dbdb0733098b1883f167954ab2dcb32d69cff8c33f505f4fb4386f0b9779",
+      "export_sha256": "8786230d540bc3fcbc021ed3e33fd8857e75c8cfd2a7f93717dc9cd220d3f47b",
+      "transformed": true
+    },
+    {
+      "path": "manifests/token_distribution_diagnostic_v1/qwen_breast.csv",
+      "source_path": "manifests/token_distribution_diagnostic_v1/qwen_breast.csv",
+      "source_sha256": "1b4eb0bd168d19425f74977d08d8601cb24cf7b3a4b238ca21d8bb1b7eb5fd30",
+      "export_sha256": "05099daa8ba4ba3a711163fb1a5bcfc45accacd6492849883ab5485915a78b93",
+      "transformed": true
+    },
+    {
+      "path": "manifests/token_distribution_diagnostic_v1/qwen_bus_uclm.csv",
+      "source_path": "manifests/token_distribution_diagnostic_v1/qwen_bus_uclm.csv",
+      "source_sha256": "7ebaa5f220bbaf06eebd7480defa602558bede302d78556f497d5e28452192dd",
+      "export_sha256": "bf1569e2cd01a45e11ae586ff8136aecd3c011cc3fc4d6f36edb19354133be90",
+      "transformed": true
+    },
+    {
+      "path": "manifests/token_distribution_diagnostic_v1/summary.json",
+      "source_path": "manifests/token_distribution_diagnostic_v1/summary.json",
+      "source_sha256": "6c064c83d2af14704f15d31b417ade3aaae6cedd26bd3fc22b3b63af81e9b63b",
+      "export_sha256": "46e8015bfc22667b3989761398f4fd58067a5320034ce408b4844cc743405af0",
+      "transformed": true
+    },
+    {
+      "path": "manifests/token_external_candidate_v1/bus_uclm.csv",
+      "source_path": "manifests/token_external_candidate_v1/bus_uclm.csv",
+      "source_sha256": "19724aa3cd184662e9fcb2e481015ecaf7ec1cea069247966616f8b8cb0aa995",
+      "export_sha256": "127bfa224ee7893e4e13d3c534e4254ec53d9971bde672e699f8c7e33ae2ab54",
+      "transformed": true
+    },
+    {
+      "path": "manifests/token_external_candidate_v1/summary.json",
+      "source_path": "manifests/token_external_candidate_v1/summary.json",
+      "source_sha256": "16c00e56f40c67433b590945823df68d79962972574939d6186c476078121fce",
+      "export_sha256": "1f28d6e67e22d891ebb5737f8a2fd6519ce70f9ab585bffcc7194dec8a248c87",
+      "transformed": true
+    },
+    {
+      "path": "manifests/token_external_replication_v2/bus_uclm_all.csv",
+      "source_path": "manifests/token_external_replication_v2/bus_uclm_all.csv",
+      "source_sha256": "19724aa3cd184662e9fcb2e481015ecaf7ec1cea069247966616f8b8cb0aa995",
+      "export_sha256": "127bfa224ee7893e4e13d3c534e4254ec53d9971bde672e699f8c7e33ae2ab54",
+      "transformed": true
+    },
+    {
+      "path": "manifests/token_external_replication_v2/bus_uclm_dino_eligible.csv",
+      "source_path": "manifests/token_external_replication_v2/bus_uclm_dino_eligible.csv",
+      "source_sha256": "96a11fc65856018475e12f8448069573d0f8915172c8b136d6efd0e45ef72f59",
+      "export_sha256": "c75bfcb16263ff517399a0e37cefaaed279105def053d5075ff0867cd0a74054",
+      "transformed": true
+    },
+    {
+      "path": "manifests/token_external_replication_v2/bus_uclm_qwen_eligible.csv",
+      "source_path": "manifests/token_external_replication_v2/bus_uclm_qwen_eligible.csv",
+      "source_sha256": "c215e0a9c5b1e94746e48a005a135da6ec98abf12eb7a29e680755c9d9c9d06e",
+      "export_sha256": "152adc070dd631b3144960ca3acd6ed5db5a6ffb80381325eb8dee4e2ecf44d4",
+      "transformed": true
+    },
+    {
+      "path": "manifests/token_external_replication_v2/summary.json",
+      "source_path": "manifests/token_external_replication_v2/summary.json",
+      "source_sha256": "af6d2a88d9f752f747666aa99168252e1a2a0ac5b6c5887c31a404fc3bcdce84",
+      "export_sha256": "29014b4f09752f30fc251a135c6ae1ea95c7e741001c3156d126509fe8a129b6",
+      "transformed": true
+    },
+    {
+      "path": "manifests/token_reliability_v1/common_cases.jsonl",
+      "source_path": "manifests/token_reliability_v1/common_cases.jsonl",
+      "source_sha256": "38cb1ec920814352f77d678ffe84101577492a272e236ed1efbff2e7f323e468",
+      "export_sha256": "38cb1ec920814352f77d678ffe84101577492a272e236ed1efbff2e7f323e468",
+      "transformed": false
+    },
+    {
+      "path": "manifests/token_reliability_v1/summary.json",
+      "source_path": "manifests/token_reliability_v1/summary.json",
+      "source_sha256": "19495e6b6e6f4476fd019befa5560862585e02104780563bae0b14debcd32f71",
+      "export_sha256": "21997e8f235f467c71f23af6d6dcc36c38ecb73afbae43a8641976c6f897bd3d",
+      "transformed": true
+    },
+    {
+      "path": "manifests/token_spatial_controls_v3/dino_breast.csv",
+      "source_path": "manifests/token_spatial_controls_v3/dino_breast.csv",
+      "source_sha256": "55b6b5d7a85d53012ab0324894244586abb60f3561c04af53d0ea3ff15ad767d",
+      "export_sha256": "3677e43709eb40453b6bb2400e6ce7dbd1157532b0100283d0a7ca44b56dcadf",
+      "transformed": true
+    },
+    {
+      "path": "manifests/token_spatial_controls_v3/dino_bus_uclm.csv",
+      "source_path": "manifests/token_spatial_controls_v3/dino_bus_uclm.csv",
+      "source_sha256": "f535dbdb0733098b1883f167954ab2dcb32d69cff8c33f505f4fb4386f0b9779",
+      "export_sha256": "8786230d540bc3fcbc021ed3e33fd8857e75c8cfd2a7f93717dc9cd220d3f47b",
+      "transformed": true
+    },
+    {
+      "path": "manifests/token_spatial_controls_v3/qwen_breast.csv",
+      "source_path": "manifests/token_spatial_controls_v3/qwen_breast.csv",
+      "source_sha256": "1b4eb0bd168d19425f74977d08d8601cb24cf7b3a4b238ca21d8bb1b7eb5fd30",
+      "export_sha256": "05099daa8ba4ba3a711163fb1a5bcfc45accacd6492849883ab5485915a78b93",
+      "transformed": true
+    },
+    {
+      "path": "manifests/token_spatial_controls_v3/qwen_bus_uclm.csv",
+      "source_path": "manifests/token_spatial_controls_v3/qwen_bus_uclm.csv",
+      "source_sha256": "7ebaa5f220bbaf06eebd7480defa602558bede302d78556f497d5e28452192dd",
+      "export_sha256": "bf1569e2cd01a45e11ae586ff8136aecd3c011cc3fc4d6f36edb19354133be90",
+      "transformed": true
+    },
+    {
+      "path": "manifests/token_spatial_controls_v3/summary.json",
+      "source_path": "manifests/token_spatial_controls_v3/summary.json",
+      "source_sha256": "ae7e6ffcf2d8765f70c532fda14ed426c5ee5cc5a7156ce7eb93afcca517273b",
+      "export_sha256": "ee3d82cf126e2c3623f6a280468188acd5b736fb8485911465b0dd8b24e27af3",
+      "transformed": true
+    },
+    {
+      "path": "outputs/bus_faithbench_gate0/results.json",
+      "source_path": "outputs/bus_faithbench_gate0/results.json",
+      "source_sha256": "996780d96b2f100035ca3fa0d100ae00dbb876919760e4f11bb0efeb25742b23",
+      "export_sha256": "996780d96b2f100035ca3fa0d100ae00dbb876919760e4f11bb0efeb25742b23",
+      "transformed": false
+    },
+    {
+      "path": "outputs/bus_faithbench_gate1/results.json",
+      "source_path": "outputs/bus_faithbench_gate1/results.json",
+      "source_sha256": "c8b98aa149cc390e645d8b552498fabcbbb087e4a52fdfc94790e1b78daeec92",
+      "export_sha256": "c8b98aa149cc390e645d8b552498fabcbbb087e4a52fdfc94790e1b78daeec92",
+      "transformed": false
+    },
+    {
+      "path": "outputs/dino_token_gate/results.json",
+      "source_path": "outputs/dino_token_gate/results.json",
+      "source_sha256": "60d112e1d95d3ec982168b708a8f7c9fbfa94938c2b954c9806eb956e6c32404",
+      "export_sha256": "60d112e1d95d3ec982168b708a8f7c9fbfa94938c2b954c9806eb956e6c32404",
+      "transformed": false
+    },
+    {
+      "path": "outputs/dinov2_base_last2_fulltrain/results.json",
+      "source_path": "outputs/dinov2_base_last2_fulltrain/results.json",
+      "source_sha256": "7cdbce7e99a09673a5f3bd611f3d70a6059a51355102efbdf4826f67cf00301a",
+      "export_sha256": "7cdbce7e99a09673a5f3bd611f3d70a6059a51355102efbdf4826f67cf00301a",
+      "transformed": false
+    },
+    {
+      "path": "outputs/dinov2_base_last2_fulltrain_seed43/results.json",
+      "source_path": "outputs/dinov2_base_last2_fulltrain_seed43/results.json",
+      "source_sha256": "ca410561bda26030a441ae23eca2f7af453947b288e9f829507fe40572def904",
+      "export_sha256": "ca410561bda26030a441ae23eca2f7af453947b288e9f829507fe40572def904",
+      "transformed": false
+    },
+    {
+      "path": "outputs/dinov2_base_last2_fulltrain_seed44/results.json",
+      "source_path": "outputs/dinov2_base_last2_fulltrain_seed44/results.json",
+      "source_sha256": "37897a7b3510399a95d4d6687a307f2def7f2e385ddf486502f5ef5d6058c58c",
+      "export_sha256": "37897a7b3510399a95d4d6687a307f2def7f2e385ddf486502f5ef5d6058c58c",
+      "transformed": false
+    },
+    {
+      "path": "outputs/qwen_lora_merger_3epoch/results.json",
+      "source_path": "outputs/qwen_lora_merger_3epoch/results.json",
+      "source_sha256": "3fcf6acf69224b2d8e808d428d2dd3459404b05eba28e1ae1acf08b6dcceb1f9",
+      "export_sha256": "3fcf6acf69224b2d8e808d428d2dd3459404b05eba28e1ae1acf08b6dcceb1f9",
+      "transformed": false
+    },
+    {
+      "path": "outputs/qwen_token_gate/results.json",
+      "source_path": "outputs/qwen_token_gate/results.json",
+      "source_sha256": "ab84b064924c357d6d68346765a90b37bd9595f37af2de5d86674df7afe2c16a",
+      "export_sha256": "ab84b064924c357d6d68346765a90b37bd9595f37af2de5d86674df7afe2c16a",
+      "transformed": false
+    },
+    {
+      "path": "outputs/qwen_token_replication/results.json",
+      "source_path": "outputs/qwen_token_replication/results.json",
+      "source_sha256": "1f9ce20b5dfb30abd0a9efc614b58dc1154088d5b229833d36afeda196485e61",
+      "export_sha256": "eaccf91a29801a7a6cf0ce4f402fe66beb9763bef4a27e7f7ca9c9311fe416f3",
+      "transformed": true
+    },
+    {
+      "path": "outputs/qwen_token_replication_seed43/results.json",
+      "source_path": "outputs/qwen_token_replication_seed43/results.json",
+      "source_sha256": "942423d940650dbd2b17df7443103a366fbd1517f5b62c88eb29bca730de023d",
+      "export_sha256": "942423d940650dbd2b17df7443103a366fbd1517f5b62c88eb29bca730de023d",
+      "transformed": false
+    },
+    {
+      "path": "outputs/qwen_token_replication_seed44/results.json",
+      "source_path": "outputs/qwen_token_replication_seed44/results.json",
+      "source_sha256": "70f080ee61fb6a8b6685d60e58536aae8fb9d535894e9e282fd2a619efbba2c2",
+      "export_sha256": "70f080ee61fb6a8b6685d60e58536aae8fb9d535894e9e282fd2a619efbba2c2",
+      "transformed": false
+    },
+    {
+      "path": "outputs/token_distribution_diagnostic/dino_breast/seed42.json",
+      "source_path": "outputs/token_distribution_diagnostic/dino_breast/seed42.json",
+      "source_sha256": "9666d7612cfa63f8980c9b8daae1e5927511745ec1c22ce78e1bce778fe99fbf",
+      "export_sha256": "2a266b36945e1d5093fa49a5a2ef4c71d5f043bd3387305f41070d908dec734f",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_distribution_diagnostic/dino_breast/seed43.json",
+      "source_path": "outputs/token_distribution_diagnostic/dino_breast/seed43.json",
+      "source_sha256": "ec322beb42b91bf6abf286145854f6127d45d0eebb676421e1a1489b8e71a8e6",
+      "export_sha256": "03a26573728a44e57cb50d97a029d94bc97c556c2e39bcc1b543cc3f9b992c9c",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_distribution_diagnostic/dino_breast/seed44.json",
+      "source_path": "outputs/token_distribution_diagnostic/dino_breast/seed44.json",
+      "source_sha256": "73566e8626a4623dbd786742c35ade95469d17d44747526e15c89d5e05b24759",
+      "export_sha256": "f05c316c5f3dd723e294db0c34a972c55a2282200bf3924300162b50c814987c",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_distribution_diagnostic/dino_bus_uclm/seed42.json",
+      "source_path": "outputs/token_distribution_diagnostic/dino_bus_uclm/seed42.json",
+      "source_sha256": "f1feb08dca95e46b1bdb5a74b1d68d55ab603341cc99e30a7f6d59b97886c48a",
+      "export_sha256": "f4c9ff8849de49af4609d5e882080926c249f090f6f54b85a76a8d241d61f2e0",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_distribution_diagnostic/dino_bus_uclm/seed43.json",
+      "source_path": "outputs/token_distribution_diagnostic/dino_bus_uclm/seed43.json",
+      "source_sha256": "6c140b74dfadd07c5be8c27104e99d8d0dac244c2be36777cbcc172108165e13",
+      "export_sha256": "a82905f19f00f154b1429f450adf9597b125f0b68af79e49445a6e85fb929b51",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_distribution_diagnostic/dino_bus_uclm/seed44.json",
+      "source_path": "outputs/token_distribution_diagnostic/dino_bus_uclm/seed44.json",
+      "source_sha256": "565cd72508b425bdf77e9dd9b74e64d833adef0dfd4807b317a3568a9f354182",
+      "export_sha256": "ceae52b2a4809b4b47dcf9a4918292388b39c6290103db3ca8137499189fde29",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_distribution_diagnostic/qwen_breast_seed42/results.json",
+      "source_path": "outputs/token_distribution_diagnostic/qwen_breast_seed42/results.json",
+      "source_sha256": "7540063e3c813a94175e4601daed49aae971139dfb28e90837b13fe0b686af6b",
+      "export_sha256": "7cf5a238f36351cb9fb5c56ef95883ea5d107f2fc4f2e713de6966f935df9146",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_distribution_diagnostic/qwen_breast_seed43/results.json",
+      "source_path": "outputs/token_distribution_diagnostic/qwen_breast_seed43/results.json",
+      "source_sha256": "b933b7f6757c5cfd3d54723b97d75470e0a96f8b56ae3aa5ec97c6497d513666",
+      "export_sha256": "16f7c624c0820f2a1c6eee9c9163b1350974c9104eabeae9e1b5de8dda21cf0b",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_distribution_diagnostic/qwen_breast_seed44/results.json",
+      "source_path": "outputs/token_distribution_diagnostic/qwen_breast_seed44/results.json",
+      "source_sha256": "2bb611c45e181622d572753f687255a99fd7ef7b0f21f0e7041bb07cb9311c93",
+      "export_sha256": "6db22dbafa1782b6bbc05fa86e265b4369cc7433cd657a3cef1531cd4f06c901",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_distribution_diagnostic/qwen_bus_uclm_seed42/results.json",
+      "source_path": "outputs/token_distribution_diagnostic/qwen_bus_uclm_seed42/results.json",
+      "source_sha256": "e5ee19c86f71820af4097bf57ea58d150fde645e3f362db7b1c1680591d22419",
+      "export_sha256": "eef3cb1d2e734508469fdd5589e86c363a96cc3fd9059c724f116f0e895028cd",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_distribution_diagnostic/qwen_bus_uclm_seed43/results.json",
+      "source_path": "outputs/token_distribution_diagnostic/qwen_bus_uclm_seed43/results.json",
+      "source_sha256": "a20a9561b17d2c2e82c9594d3ff5c74d15d0662275c1d3209cd3a7cff827afc2",
+      "export_sha256": "cc4883973ec3fc4f9348c9284e0b3baa05666d69a8bc7ea3b3a5ce00b1669ff5",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_distribution_diagnostic/qwen_bus_uclm_seed44/results.json",
+      "source_path": "outputs/token_distribution_diagnostic/qwen_bus_uclm_seed44/results.json",
+      "source_sha256": "b321d46e826d90a8c0e8f13e7f7f52f7c8607303138468f73a645c4cfecbf07a",
+      "export_sha256": "9d04e0c138639e68c37db745881d36a49f4d6e46990ad632618b54f83bde160a",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_distribution_diagnostic/results.json",
+      "source_path": "outputs/token_distribution_diagnostic/results.json",
+      "source_sha256": "25e781367283f957173dc19bdb636fb312c1a388c854c0959a83fbb95b940e42",
+      "export_sha256": "25e781367283f957173dc19bdb636fb312c1a388c854c0959a83fbb95b940e42",
+      "transformed": false
+    },
+    {
+      "path": "outputs/token_external_candidate_audit/results.json",
+      "source_path": "outputs/token_external_candidate_audit/results.json",
+      "source_sha256": "f14a709e4991a83d22ed487e6e499376d3440b92fea56922c29eb6986b3eaa18",
+      "export_sha256": "7a5a35a2f8d7d91ac76c48bd4780ba8efcf7668cf56b2a2728c8f0f99c6a910a",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_external_replication/dino/results.json",
+      "source_path": "outputs/token_external_replication/dino/results.json",
+      "source_sha256": "3eee528ba7b7d4c31257fa6182773f4c25335b7a9fd7f95237fd6c56b5ec004e",
+      "export_sha256": "d53bfaddd960b11eee218b1f60ab4b06101620c037a34eb010e1cda452067e5a",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_external_replication/dino/seed42.json",
+      "source_path": "outputs/token_external_replication/dino/seed42.json",
+      "source_sha256": "4c40bd59e1c08e719d84b7814976426d16b0cf069785a3b35c5467041e9a0161",
+      "export_sha256": "4c40bd59e1c08e719d84b7814976426d16b0cf069785a3b35c5467041e9a0161",
+      "transformed": false
+    },
+    {
+      "path": "outputs/token_external_replication/dino/seed43.json",
+      "source_path": "outputs/token_external_replication/dino/seed43.json",
+      "source_sha256": "128b9dc3b474445041d7306cfe4af61a3384c08aebdd7ff0ed5b6d8d92500c6e",
+      "export_sha256": "128b9dc3b474445041d7306cfe4af61a3384c08aebdd7ff0ed5b6d8d92500c6e",
+      "transformed": false
+    },
+    {
+      "path": "outputs/token_external_replication/dino/seed44.json",
+      "source_path": "outputs/token_external_replication/dino/seed44.json",
+      "source_sha256": "6faeed075a2916bf38ab849e0c50c09e8f974622c6403e28d81d7dfe068c9044",
+      "export_sha256": "6faeed075a2916bf38ab849e0c50c09e8f974622c6403e28d81d7dfe068c9044",
+      "transformed": false
+    },
+    {
+      "path": "outputs/token_external_replication/qwen_seed42/results.json",
+      "source_path": "outputs/token_external_replication/qwen_seed42/results.json",
+      "source_sha256": "023f98b1bb90fe1f1120eb94dc683ddf5138af40c6afe1bd4498962d46da42cb",
+      "export_sha256": "7449e086705f1230ae49d99c41dbf2a0a30b113096f2225d446eaefcb7e6a1bb",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_external_replication/qwen_seed43/results.json",
+      "source_path": "outputs/token_external_replication/qwen_seed43/results.json",
+      "source_sha256": "4eb4d354a397c73fc2754fd60b2c79c99df44971027ac9800c82206f0ec10962",
+      "export_sha256": "3d666c32ad74015440e3798dfdb59cbd23bcb039c19bbf20acb78081fafaa796",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_external_replication/qwen_seed44/results.json",
+      "source_path": "outputs/token_external_replication/qwen_seed44/results.json",
+      "source_sha256": "b3b8e44eef3cd18046d08e5fda9247f5e18f26916fadb55b73bcddc6b2fa8997",
+      "export_sha256": "f41e859aefa7537894a24248fa783236d396af566e990e5c3d10d7f6b71383f4",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_external_replication/results.json",
+      "source_path": "outputs/token_external_replication/results.json",
+      "source_sha256": "60d60509678042c4e76efbaf871d889808546c898f44cdaaff746496f422368d",
+      "export_sha256": "0b4f431a41408d34158ef66a62333ee6fe767c8c980caed02efbc795abb08ccb",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_reliability_gate/results.json",
+      "source_path": "outputs/token_reliability_gate/results.json",
+      "source_sha256": "b339d985d0b883369f78ec5673bf185e2fbdbac67302419d2a789a4023560863",
+      "export_sha256": "9f0ad14a2feb60c6f8f58d3e8bf90013715fd41744e6fa3f3b0873dc1b2bb14d",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_spatial_controls_v4/dino_breast/seed42.json",
+      "source_path": "outputs/token_spatial_controls_v4/dino_breast/seed42.json",
+      "source_sha256": "709b082d08c1b4e78616988e4f4d6025a1d9ef88e8c08767fbc0153ca77c1538",
+      "export_sha256": "8e57def5f1bc681153414ae71234f714f7b630c969465ac92a2b22ce96d8f181",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_spatial_controls_v4/dino_breast/seed43.json",
+      "source_path": "outputs/token_spatial_controls_v4/dino_breast/seed43.json",
+      "source_sha256": "736b9dd5e9c2641c9e7ff5afe3fcd82675c5ce3ee5af40e531b267a24299bd40",
+      "export_sha256": "5c636f66f960dbc34e3f804a7ef7ca0a3d44ad8137dab29aed00acabd0b0b744",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_spatial_controls_v4/dino_breast/seed44.json",
+      "source_path": "outputs/token_spatial_controls_v4/dino_breast/seed44.json",
+      "source_sha256": "1d1f50d67cdbbd12d37b451d5564d1921e46b69798ba47b7e31d4f04477632c8",
+      "export_sha256": "956f12e24f6a1a56e4b102ad21a8d03776bf29d9676322d312a98ba8c526fcec",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_spatial_controls_v4/dino_bus_uclm/seed42.json",
+      "source_path": "outputs/token_spatial_controls_v4/dino_bus_uclm/seed42.json",
+      "source_sha256": "aac55cc69a6577cff12a8d0ed4d133432f9cc768d45af08d1ce1eb5acc5e7595",
+      "export_sha256": "57837283e41e39be629c57b7628714eb118e098273b159d11953cac596e6a798",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_spatial_controls_v4/dino_bus_uclm/seed43.json",
+      "source_path": "outputs/token_spatial_controls_v4/dino_bus_uclm/seed43.json",
+      "source_sha256": "396663c6686644754dd5440e8f919a1f084809d3d71411a5c090e0cb7cb20325",
+      "export_sha256": "3f8775f4b105ee11a9f0f99eb15d2d277ac46f6fc221d5e5ca5fd942d05740cc",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_spatial_controls_v4/dino_bus_uclm/seed44.json",
+      "source_path": "outputs/token_spatial_controls_v4/dino_bus_uclm/seed44.json",
+      "source_sha256": "24f7d02dea2e5a2b096a2b03a9043ef55046d052c4525f143d889ce5a96dc53f",
+      "export_sha256": "0f7094dc24b0340233e6e98422f7abe9254eec391c09c35ed419dd3fe719a2e9",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_spatial_controls_v4/qwen_breast_seed42/results.json",
+      "source_path": "outputs/token_spatial_controls_v4/qwen_breast_seed42/results.json",
+      "source_sha256": "61b35af63445527a65feb4d1f1ef2295178d653db9cecff3ca97fe931c829403",
+      "export_sha256": "aaaeceb30a5af2c0ebbf3c974a3a3d3ec41549116d05eb9116964b09710336fc",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_spatial_controls_v4/qwen_breast_seed43/results.json",
+      "source_path": "outputs/token_spatial_controls_v4/qwen_breast_seed43/results.json",
+      "source_sha256": "e000b9f985e9631cce6a71582e7d1e2fa20de1e0afd001e926e50f704e6a825b",
+      "export_sha256": "55effd053a03413aa33cf97289e57ebff6ebc6294531c3ef4fca420f8828454e",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_spatial_controls_v4/qwen_breast_seed44/results.json",
+      "source_path": "outputs/token_spatial_controls_v4/qwen_breast_seed44/results.json",
+      "source_sha256": "8e4d84a43348c6b427583121a5b83e775c68fd06fe78881f8d2d2a17ee3c321e",
+      "export_sha256": "07418d6f69bda8d58c89e23cf1dc4a2e80ffa13745d98b03809c1df8cf594f3b",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_spatial_controls_v4/qwen_bus_uclm_seed42/results.json",
+      "source_path": "outputs/token_spatial_controls_v4/qwen_bus_uclm_seed42/results.json",
+      "source_sha256": "18830908ebd72892b8ed1c5d9ea30efb986ea88bdde0eb88c958043d6808aa93",
+      "export_sha256": "813dfb13289a339d4333ffc49fb275ba3f3fbb21db6db466f37966fc9b2d2892",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_spatial_controls_v4/qwen_bus_uclm_seed43/results.json",
+      "source_path": "outputs/token_spatial_controls_v4/qwen_bus_uclm_seed43/results.json",
+      "source_sha256": "298d185e91f1bbe2898454d25c9d3909da5b6e298fd83558f02d06614c569d70",
+      "export_sha256": "225b069f8d988b47ef2b6d8f40a216486f37a4962f585db3442aa1cd91117f13",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_spatial_controls_v4/qwen_bus_uclm_seed44/results.json",
+      "source_path": "outputs/token_spatial_controls_v4/qwen_bus_uclm_seed44/results.json",
+      "source_sha256": "c48590c81372eded2f3f116cf04869dd157006adc0caf5d9b9bf873839aee30e",
+      "export_sha256": "05c0096522934ce73aeff83046e289b6c417e9d784b38f604ce82873170b519d",
+      "transformed": true
+    },
+    {
+      "path": "outputs/token_spatial_controls_v4/results.json",
+      "source_path": "outputs/token_spatial_controls_v4/results.json",
+      "source_sha256": "9557b0045820dcd31705297990ae1a086280d9694a0bf8dcc84de040ef32651d",
+      "export_sha256": "9557b0045820dcd31705297990ae1a086280d9694a0bf8dcc84de040ef32651d",
+      "transformed": false
+    },
+    {
+      "path": "pytest.ini",
+      "source_path": "release_assets/BUS-TokenAudit/github/pytest.ini",
+      "source_sha256": "6c6ccf864e8f2d2e0223ee8e39bfde660c12435aa37d81e2b14000a6bee15003",
+      "export_sha256": "6c6ccf864e8f2d2e0223ee8e39bfde660c12435aa37d81e2b14000a6bee15003",
+      "transformed": false
+    },
+    {
+      "path": "requirements-models.txt",
+      "source_path": "release_assets/BUS-TokenAudit/github/requirements-models.txt",
+      "source_sha256": "08481f2b4fcf93c56aeff8649da062ba7dccd8d3936473219d9195004b99c113",
+      "export_sha256": "08481f2b4fcf93c56aeff8649da062ba7dccd8d3936473219d9195004b99c113",
+      "transformed": false
+    },
+    {
+      "path": "requirements.txt",
+      "source_path": "release_assets/BUS-TokenAudit/github/requirements.txt",
+      "source_sha256": "4536b73acf7acbe83fc4d3af87ee475bb26904723501c2f9274203c73d2820f4",
+      "export_sha256": "4536b73acf7acbe83fc4d3af87ee475bb26904723501c2f9274203c73d2820f4",
+      "transformed": false
+    },
+    {
+      "path": "scripts/analyze_token_reliability_gate.py",
+      "source_path": "scripts/analyze_token_reliability_gate.py",
+      "source_sha256": "13f8b8f0b94f54a01c11f4941e990cc16ffa5a2c7a881c46efabb017710ec64d",
+      "export_sha256": "13f8b8f0b94f54a01c11f4941e990cc16ffa5a2c7a881c46efabb017710ec64d",
+      "transformed": false
+    },
+    {
+      "path": "scripts/audit_token_external_candidate.py",
+      "source_path": "scripts/audit_token_external_candidate.py",
+      "source_sha256": "7fabb81207422944a7230dfc29a1774ae315da0b5a12e686d8670afb0f7efb9f",
+      "export_sha256": "cdc4065c36e5e96f9afc68280e92c48545a50e89be7cea1d0cda7cb940716072",
+      "transformed": true
+    },
+    {
+      "path": "scripts/build_bus_faithbench_gate0_manifest.py",
+      "source_path": "scripts/build_bus_faithbench_gate0_manifest.py",
+      "source_sha256": "c4b6ede122b3d1ac1363ee32e60e7306d922f4aee1a727cb3b5a4024ec6d42db",
+      "export_sha256": "c4b6ede122b3d1ac1363ee32e60e7306d922f4aee1a727cb3b5a4024ec6d42db",
+      "transformed": false
+    },
+    {
+      "path": "scripts/build_dino_token_gate_manifest.py",
+      "source_path": "scripts/build_dino_token_gate_manifest.py",
+      "source_sha256": "6c2558da9b90d7469d76a0c39574d6e4ffa61efc95815768b1784598236d50a2",
+      "export_sha256": "6c2558da9b90d7469d76a0c39574d6e4ffa61efc95815768b1784598236d50a2",
+      "transformed": false
+    },
+    {
+      "path": "scripts/build_qwen_token_gate_manifest.py",
+      "source_path": "scripts/build_qwen_token_gate_manifest.py",
+      "source_sha256": "d8a90428f53ff68947d1585b512832544eda9886b00fc48cab758f0f197b5fc2",
+      "export_sha256": "d8a90428f53ff68947d1585b512832544eda9886b00fc48cab758f0f197b5fc2",
+      "transformed": false
+    },
+    {
+      "path": "scripts/build_qwen_token_replication_manifests.py",
+      "source_path": "scripts/build_qwen_token_replication_manifests.py",
+      "source_sha256": "34711df0ce3854a19b464e6fa79d6bc2f5c8749f38a33c0eb9ccd808d548aeb4",
+      "export_sha256": "34711df0ce3854a19b464e6fa79d6bc2f5c8749f38a33c0eb9ccd808d548aeb4",
+      "transformed": false
+    },
+    {
+      "path": "scripts/build_token_distribution_manifests.py",
+      "source_path": "scripts/build_token_distribution_manifests.py",
+      "source_sha256": "5a0ff154361ad1d9235f40d304d264ff534465406f51a093e3c731ce8aa87fb8",
+      "export_sha256": "5a0ff154361ad1d9235f40d304d264ff534465406f51a093e3c731ce8aa87fb8",
+      "transformed": false
+    },
+    {
+      "path": "scripts/build_token_external_replication_manifests.py",
+      "source_path": "scripts/build_token_external_replication_manifests.py",
+      "source_sha256": "a29d958b6c63884c6aeb2a5bdc35f185e706ac1f9ff9ef85abbddec1be882e2e",
+      "export_sha256": "a29d958b6c63884c6aeb2a5bdc35f185e706ac1f9ff9ef85abbddec1be882e2e",
+      "transformed": false
+    },
+    {
+      "path": "scripts/build_token_reliability_manifest.py",
+      "source_path": "scripts/build_token_reliability_manifest.py",
+      "source_sha256": "143a51d1b09408c22a783f70ed50f2ef1cf1563e458a28c42730b9941a2bc80c",
+      "export_sha256": "143a51d1b09408c22a783f70ed50f2ef1cf1563e458a28c42730b9941a2bc80c",
+      "transformed": false
+    },
+    {
+      "path": "scripts/build_token_spatial_controls_manifests.py",
+      "source_path": "scripts/build_token_spatial_controls_manifests.py",
+      "source_sha256": "06831f1c1e3d8d94a6256708c14ec6d9344b9ff03e34de5d1083b3e1fb439053",
+      "export_sha256": "06831f1c1e3d8d94a6256708c14ec6d9344b9ff03e34de5d1083b3e1fb439053",
+      "transformed": false
+    },
+    {
+      "path": "scripts/demo_token_audit.py",
+      "source_path": "scripts/demo_token_audit.py",
+      "source_sha256": "f9869eea485163ebc416a2963fc82ecaab97c032c114feb034bb057288b1830a",
+      "export_sha256": "f9869eea485163ebc416a2963fc82ecaab97c032c114feb034bb057288b1830a",
+      "transformed": false
+    },
+    {
+      "path": "scripts/evaluate_bus_faithbench_gate0.py",
+      "source_path": "scripts/evaluate_bus_faithbench_gate0.py",
+      "source_sha256": "5cef13d8dded0be10dc2772ed01b8cd7c73e46ad28b1da75da207532ee935307",
+      "export_sha256": "5cef13d8dded0be10dc2772ed01b8cd7c73e46ad28b1da75da207532ee935307",
+      "transformed": false
+    },
+    {
+      "path": "scripts/evaluate_bus_faithbench_gate1.py",
+      "source_path": "scripts/evaluate_bus_faithbench_gate1.py",
+      "source_sha256": "5bbc77831ec43eeb210a6d468c4d2fe09eb7a3244d47babf00a5eed29d6b792a",
+      "export_sha256": "5bbc77831ec43eeb210a6d468c4d2fe09eb7a3244d47babf00a5eed29d6b792a",
+      "transformed": false
+    },
+    {
+      "path": "scripts/evaluate_dino_token_distribution.py",
+      "source_path": "scripts/evaluate_dino_token_distribution.py",
+      "source_sha256": "2cdb9c6295505a7619dbcc6775c7572034665bf9d831c0377d15a57afa532610",
+      "export_sha256": "2cdb9c6295505a7619dbcc6775c7572034665bf9d831c0377d15a57afa532610",
+      "transformed": false
+    },
+    {
+      "path": "scripts/evaluate_dino_token_faithfulness_gate.py",
+      "source_path": "scripts/evaluate_dino_token_faithfulness_gate.py",
+      "source_sha256": "2a7bd1feaa1901e9bee7e216bd54871ffc04f8f2a4e624cf5cb7768353ec06f7",
+      "export_sha256": "2a7bd1feaa1901e9bee7e216bd54871ffc04f8f2a4e624cf5cb7768353ec06f7",
+      "transformed": false
+    },
+    {
+      "path": "scripts/evaluate_dino_token_spatial_controls.py",
+      "source_path": "scripts/evaluate_dino_token_spatial_controls.py",
+      "source_sha256": "00311c6b44791c5eb0d50dc220680382fd1b1c960c4e699f56250fed7897bfd2",
+      "export_sha256": "00311c6b44791c5eb0d50dc220680382fd1b1c960c4e699f56250fed7897bfd2",
+      "transformed": false
+    },
+    {
+      "path": "scripts/evaluate_qwen_token_distribution.py",
+      "source_path": "scripts/evaluate_qwen_token_distribution.py",
+      "source_sha256": "5db8b2bcee4c2b03b0520fc852fde2d88a3d381f8491b1b4deee53e758904807",
+      "export_sha256": "5db8b2bcee4c2b03b0520fc852fde2d88a3d381f8491b1b4deee53e758904807",
+      "transformed": false
+    },
+    {
+      "path": "scripts/evaluate_qwen_token_faithfulness_gate.py",
+      "source_path": "scripts/evaluate_qwen_token_faithfulness_gate.py",
+      "source_sha256": "862a301d0bfb3f24a3c37b4f236b07919572a0c935c7295265ded55de7f7b652",
+      "export_sha256": "862a301d0bfb3f24a3c37b4f236b07919572a0c935c7295265ded55de7f7b652",
+      "transformed": false
+    },
+    {
+      "path": "scripts/evaluate_qwen_token_spatial_controls.py",
+      "source_path": "scripts/evaluate_qwen_token_spatial_controls.py",
+      "source_sha256": "4b4fefa6cf55170fea45b79fa3c5121ea958e0e4191f298ab3b2df6a7b3844fe",
+      "export_sha256": "4b4fefa6cf55170fea45b79fa3c5121ea958e0e4191f298ab3b2df6a7b3844fe",
+      "transformed": false
+    },
+    {
+      "path": "scripts/make_bus_token_audit_figures.py",
+      "source_path": "scripts/make_bus_token_audit_figures.py",
+      "source_sha256": "e238fe3e74532194d459252865c2f692aeaf060ca957fbcf521f3e1a2f9ffe97",
+      "export_sha256": "e238fe3e74532194d459252865c2f692aeaf060ca957fbcf521f3e1a2f9ffe97",
+      "transformed": false
+    },
+    {
+      "path": "scripts/reproduce_saved_results.py",
+      "source_path": "scripts/reproduce_saved_results.py",
+      "source_sha256": "93825d08ddaa85eb1be8d0546918647e776a5ffca8d04ed8cbada8f9b119cd89",
+      "export_sha256": "93825d08ddaa85eb1be8d0546918647e776a5ffca8d04ed8cbada8f9b119cd89",
+      "transformed": false
+    },
+    {
+      "path": "scripts/run_recorded_training.py",
+      "source_path": "scripts/run_recorded_training.py",
+      "source_sha256": "ff184d5f76b53549d1985a6a633743aa5aa567404cf70c43d17f634ac0a1bb09",
+      "export_sha256": "ff184d5f76b53549d1985a6a633743aa5aa567404cf70c43d17f634ac0a1bb09",
+      "transformed": false
+    },
+    {
+      "path": "scripts/summarize_qwen_token_replication.py",
+      "source_path": "scripts/summarize_qwen_token_replication.py",
+      "source_sha256": "844f3423f0dc84045ccbb4e55a802415b7222af97cbe1f29041be1231495c699",
+      "export_sha256": "844f3423f0dc84045ccbb4e55a802415b7222af97cbe1f29041be1231495c699",
+      "transformed": false
+    },
+    {
+      "path": "scripts/summarize_token_distribution_diagnostic.py",
+      "source_path": "scripts/summarize_token_distribution_diagnostic.py",
+      "source_sha256": "58127e59af53ba7f21f508cc1c3c3b7c1923cce1a7e7fd8a98b3d67c5670be2a",
+      "export_sha256": "58127e59af53ba7f21f508cc1c3c3b7c1923cce1a7e7fd8a98b3d67c5670be2a",
+      "transformed": false
+    },
+    {
+      "path": "scripts/summarize_token_external_replication.py",
+      "source_path": "scripts/summarize_token_external_replication.py",
+      "source_sha256": "a0daecd6f37dd25f4dfef1d5514a4bb8b3049963ff1d7f7fdcce6f867ae6e473",
+      "export_sha256": "a0daecd6f37dd25f4dfef1d5514a4bb8b3049963ff1d7f7fdcce6f867ae6e473",
+      "transformed": false
+    },
+    {
+      "path": "scripts/summarize_token_spatial_controls.py",
+      "source_path": "scripts/summarize_token_spatial_controls.py",
+      "source_sha256": "30ed2ceb2c7aa60f97dc4583b968e527f84cc83ed5cd6ef056d0ebb3cc493664",
+      "export_sha256": "30ed2ceb2c7aa60f97dc4583b968e527f84cc83ed5cd6ef056d0ebb3cc493664",
+      "transformed": false
+    },
+    {
+      "path": "scripts/train_qwen_lora.py",
+      "source_path": "scripts/train_qwen_lora.py",
+      "source_sha256": "a03519450a9da754298ec5326bf15d3566a4c321bc9eeea648c51a873754b011",
+      "export_sha256": "a03519450a9da754298ec5326bf15d3566a4c321bc9eeea648c51a873754b011",
+      "transformed": false
+    },
+    {
+      "path": "scripts/train_visual_encoder.py",
+      "source_path": "scripts/train_visual_encoder.py",
+      "source_sha256": "fba0f37ef13f60737594752e793f2b9eba7aa86c874e6a2673be5870c3ffe5e6",
+      "export_sha256": "fba0f37ef13f60737594752e793f2b9eba7aa86c874e6a2673be5870c3ffe5e6",
+      "transformed": false
+    },
+    {
+      "path": "scripts/verify_public_package.py",
+      "source_path": "scripts/verify_public_package.py",
+      "source_sha256": "7a80aa668abb80edb0c0f821ff601cddf97cadfd294caa5674539f1d1f5c37dd",
+      "export_sha256": "7a80aa668abb80edb0c0f821ff601cddf97cadfd294caa5674539f1d1f5c37dd",
+      "transformed": false
+    },
+    {
+      "path": "src/__init__.py",
+      "source_path": "src/__init__.py",
+      "source_sha256": "b63ff2af0d0ff7e5c0042064b7ccbfcaa295d1d3f2caac4e8dc65209d859f9b4",
+      "export_sha256": "b63ff2af0d0ff7e5c0042064b7ccbfcaa295d1d3f2caac4e8dc65209d859f9b4",
+      "transformed": false
+    },
+    {
+      "path": "src/bus_faithbench.py",
+      "source_path": "src/bus_faithbench.py",
+      "source_sha256": "e184cf00346d3208d2efc0f2058023fbfdcb0168403ec791986214722b1f4b5d",
+      "export_sha256": "e184cf00346d3208d2efc0f2058023fbfdcb0168403ec791986214722b1f4b5d",
+      "transformed": false
+    },
+    {
+      "path": "src/buscot_data.py",
+      "source_path": "src/buscot_data.py",
+      "source_sha256": "76459aa6992a322fb0b0bcb43a6e2f4b923b17d93a10ee7307667b58955c6968",
+      "export_sha256": "76459aa6992a322fb0b0bcb43a6e2f4b923b17d93a10ee7307667b58955c6968",
+      "transformed": false
+    },
+    {
+      "path": "src/dino_token_faithfulness.py",
+      "source_path": "src/dino_token_faithfulness.py",
+      "source_sha256": "87a80dad581dd61eea0a3877902ffef3ce104f1648f9a5095d72f65f88e745eb",
+      "export_sha256": "87a80dad581dd61eea0a3877902ffef3ce104f1648f9a5095d72f65f88e745eb",
+      "transformed": false
+    },
+    {
+      "path": "src/lesion_grounding.py",
+      "source_path": "src/lesion_grounding.py",
+      "source_sha256": "b57882779d08f634f899f07197209ada02559857753de465c3233037afe86dbf",
+      "export_sha256": "9401a4671bab6964538d5aca684b49b274ddb0683850874745e2a51b584a9ef2",
+      "transformed": true
+    },
+    {
+      "path": "src/mask_guided_model.py",
+      "source_path": "src/mask_guided_model.py",
+      "source_sha256": "83a44094728f63f807d1613adb5942ccc96235208b348923ff446fae5c9ba7c6",
+      "export_sha256": "83a44094728f63f807d1613adb5942ccc96235208b348923ff446fae5c9ba7c6",
+      "transformed": false
+    },
+    {
+      "path": "src/pilot_comparison.py",
+      "source_path": "src/pilot_comparison.py",
+      "source_sha256": "b3b52d90e310e0ccd79f345733bbf892aa8d1424c8cb70b702012ef0569ec037",
+      "export_sha256": "b3b52d90e310e0ccd79f345733bbf892aa8d1424c8cb70b702012ef0569ec037",
+      "transformed": false
+    },
+    {
+      "path": "src/public_reproduction.py",
+      "source_path": "src/public_reproduction.py",
+      "source_sha256": "50a80b0e3e159daed654618ffe200da8a727841cd7a3fe09c14274bbfb0ee322",
+      "export_sha256": "50a80b0e3e159daed654618ffe200da8a727841cd7a3fe09c14274bbfb0ee322",
+      "transformed": false
+    },
+    {
+      "path": "src/qwen_token_faithfulness.py",
+      "source_path": "src/qwen_token_faithfulness.py",
+      "source_sha256": "d0f9e74db25d5601564184a7d4728b66f57a4fda2118b417365c605ddd386374",
+      "export_sha256": "d0f9e74db25d5601564184a7d4728b66f57a4fda2118b417365c605ddd386374",
+      "transformed": false
+    },
+    {
+      "path": "src/token_distribution_analysis.py",
+      "source_path": "src/token_distribution_analysis.py",
+      "source_sha256": "d121be29664f9ec0474e6c208ea5776d3a580a90292283575b76eb6c02d252d3",
+      "export_sha256": "d121be29664f9ec0474e6c208ea5776d3a580a90292283575b76eb6c02d252d3",
+      "transformed": false
+    },
+    {
+      "path": "src/token_distribution_diagnostic.py",
+      "source_path": "src/token_distribution_diagnostic.py",
+      "source_sha256": "65da1bf7eaa13304849b4b90733f38eb015f29bb7c40d7c1c0c83e41daa40370",
+      "export_sha256": "65da1bf7eaa13304849b4b90733f38eb015f29bb7c40d7c1c0c83e41daa40370",
+      "transformed": false
+    },
+    {
+      "path": "src/token_external_replication.py",
+      "source_path": "src/token_external_replication.py",
+      "source_sha256": "406da9062ca7d7eed486d51eea9c6012c6aeb62c0f9e90558d123ca0eea4e31e",
+      "export_sha256": "406da9062ca7d7eed486d51eea9c6012c6aeb62c0f9e90558d123ca0eea4e31e",
+      "transformed": false
+    },
+    {
+      "path": "src/token_reliability.py",
+      "source_path": "src/token_reliability.py",
+      "source_sha256": "22c8c7e9799d8394f8b705b3d920fe3e0c0e4bbce3a2298607cb16517f5e974e",
+      "export_sha256": "22c8c7e9799d8394f8b705b3d920fe3e0c0e4bbce3a2298607cb16517f5e974e",
+      "transformed": false
+    },
+    {
+      "path": "src/token_spatial_analysis.py",
+      "source_path": "src/token_spatial_analysis.py",
+      "source_sha256": "a0529b63322fe67ec5f18c253bb370a95f1ee71768dc88d575c06f5ffa5b9a08",
+      "export_sha256": "a0529b63322fe67ec5f18c253bb370a95f1ee71768dc88d575c06f5ffa5b9a08",
+      "transformed": false
+    },
+    {
+      "path": "src/token_spatial_controls.py",
+      "source_path": "src/token_spatial_controls.py",
+      "source_sha256": "142bb9558efab929830a7784e92de7f9ea7bf9a220da0a49f4726e4c3cb4f372",
+      "export_sha256": "142bb9558efab929830a7784e92de7f9ea7bf9a220da0a49f4726e4c3cb4f372",
+      "transformed": false
+    },
+    {
+      "path": "src/visual_training.py",
+      "source_path": "src/visual_training.py",
+      "source_sha256": "c1b935cc1f94c4b631ee4becfb0597af83acefcaf00dfb77923eb42ecd81e883",
+      "export_sha256": "c1b935cc1f94c4b631ee4becfb0597af83acefcaf00dfb77923eb42ecd81e883",
+      "transformed": false
+    },
+    {
+      "path": "tests/test_bus_faithbench.py",
+      "source_path": "tests/test_bus_faithbench.py",
+      "source_sha256": "5ba8084675972406f7050645e69f9670e2489634ecf3722831e6ebb7ae6b85aa",
+      "export_sha256": "5ba8084675972406f7050645e69f9670e2489634ecf3722831e6ebb7ae6b85aa",
+      "transformed": false
+    },
+    {
+      "path": "tests/test_buscot_data.py",
+      "source_path": "tests/test_buscot_data.py",
+      "source_sha256": "475aafd5570c6e2141059fc4b0ac6d2b0eab9fbccdadf3936c2a37d544113105",
+      "export_sha256": "475aafd5570c6e2141059fc4b0ac6d2b0eab9fbccdadf3936c2a37d544113105",
+      "transformed": false
+    },
+    {
+      "path": "tests/test_dino_token_faithfulness.py",
+      "source_path": "tests/test_dino_token_faithfulness.py",
+      "source_sha256": "1cb342378bd8933c5de993761d59ec9c614de9cb394a5c1452c6eebe664e220d",
+      "export_sha256": "1cb342378bd8933c5de993761d59ec9c614de9cb394a5c1452c6eebe664e220d",
+      "transformed": false
+    },
+    {
+      "path": "tests/test_public_reproduction.py",
+      "source_path": "tests/test_public_reproduction.py",
+      "source_sha256": "15a7e82b9e8af989e77e5d63aa3c4527b5aad1d37314b28977447501da40617c",
+      "export_sha256": "15a7e82b9e8af989e77e5d63aa3c4527b5aad1d37314b28977447501da40617c",
+      "transformed": false
+    },
+    {
+      "path": "tests/test_qwen_token_faithfulness.py",
+      "source_path": "tests/test_qwen_token_faithfulness.py",
+      "source_sha256": "6f27723c2a29d42737c6ae24efbe4642f7ab7d1b66680a5e5967fee4a530a886",
+      "export_sha256": "6f27723c2a29d42737c6ae24efbe4642f7ab7d1b66680a5e5967fee4a530a886",
+      "transformed": false
+    },
+    {
+      "path": "tests/test_token_distribution_analysis.py",
+      "source_path": "tests/test_token_distribution_analysis.py",
+      "source_sha256": "b005d45038674dda84dee20a0c229c2bfae2eee8e367b96946f4659ea1549a58",
+      "export_sha256": "b005d45038674dda84dee20a0c229c2bfae2eee8e367b96946f4659ea1549a58",
+      "transformed": false
+    },
+    {
+      "path": "tests/test_token_distribution_diagnostic.py",
+      "source_path": "tests/test_token_distribution_diagnostic.py",
+      "source_sha256": "d8de9864f5965eb2df521e35cd4acac5250fb879c81b1f620e77887b748d958a",
+      "export_sha256": "d8de9864f5965eb2df521e35cd4acac5250fb879c81b1f620e77887b748d958a",
+      "transformed": false
+    },
+    {
+      "path": "tests/test_token_external_replication.py",
+      "source_path": "tests/test_token_external_replication.py",
+      "source_sha256": "d1efe506647ba25998c0abf53e8d05c8c0e6350df3dec1b8f25862e947dd01c0",
+      "export_sha256": "d1efe506647ba25998c0abf53e8d05c8c0e6350df3dec1b8f25862e947dd01c0",
+      "transformed": false
+    },
+    {
+      "path": "tests/test_token_reliability.py",
+      "source_path": "tests/test_token_reliability.py",
+      "source_sha256": "1d51194caa556d8d82e04c0b900f347c547339200c7efed8fbad257374059285",
+      "export_sha256": "1d51194caa556d8d82e04c0b900f347c547339200c7efed8fbad257374059285",
+      "transformed": false
+    },
+    {
+      "path": "tests/test_token_spatial_analysis.py",
+      "source_path": "tests/test_token_spatial_analysis.py",
+      "source_sha256": "45435737c419da9f32721b24ed4812b41b571985303312487376fac4a990f6aa",
+      "export_sha256": "45435737c419da9f32721b24ed4812b41b571985303312487376fac4a990f6aa",
+      "transformed": false
+    },
+    {
+      "path": "tests/test_token_spatial_controls.py",
+      "source_path": "tests/test_token_spatial_controls.py",
+      "source_sha256": "96a95d4770b83ad3f67c09b431daccfb2ff3ab57ed68b8798c1425d477197ed5",
+      "export_sha256": "96a95d4770b83ad3f67c09b431daccfb2ff3ab57ed68b8798c1425d477197ed5",
+      "transformed": false
+    },
+    {
+      "path": "tests/test_visual_training.py",
+      "source_path": "tests/test_visual_training.py",
+      "source_sha256": "fcde164e9a6a614c8f65eeac3512b609c152b7e84cc0248317a7bfffdaffabdf",
+      "export_sha256": "fcde164e9a6a614c8f65eeac3512b609c152b7e84cc0248317a7bfffdaffabdf",
+      "transformed": false
+    }
+  ]
+}

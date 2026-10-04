@@ -1,0 +1,594 @@
+{
+  "gate": "same-image token-replacement distribution diagnostic",
+  "protocol": "docs/token_intervention_distribution_protocol.md",
+  "manifest_summary": "manifests/token_distribution_diagnostic_v1/summary.json",
+  "manifest_version": "token_distribution_diagnostic_v1",
+  "combinations": {
+    "dino_breast": {
+      "model_family": "dino",
+      "cohort": "breast",
+      "original_metrics": {
+        "accuracy": 0.6271186440677966,
+        "balanced_accuracy": 0.6520867083236905,
+        "auroc": 0.7256807837691892,
+        "predicted_malignant_rate": 0.5550847457627118,
+        "brier": 0.23770469235435304
+      },
+      "donor_effects": {
+        "lesion_effect": {
+          "mean": 0.13716920693868662,
+          "ci95": [
+            0.1204981926043395,
+            0.1536098304685349
+          ],
+          "images": 236,
+          "patients": 236,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "background_effect": {
+          "mean": 0.041193095224409296,
+          "ci95": [
+            0.03746214828755046,
+            0.045207732818749395
+          ],
+          "images": 236,
+          "patients": 236,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "median_paired_gap": {
+          "mean": 0.09549654555599249,
+          "ci95": [
+            0.07922770775221477,
+            0.11176374721279214
+          ],
+          "images": 236,
+          "patients": 236,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "pairwise_superiority": {
+          "mean": 0.7828389830508474,
+          "ci95": [
+            0.7436440677966102,
+            0.8188559322033898
+          ],
+          "images": 236,
+          "patients": 236,
+          "resamples": 2000,
+          "seed": 20260929
+        }
+      },
+      "embedding_diagnostics": {
+        "donor_cosine_distance": {
+          "mean": 0.447595148694591,
+          "ci95": [
+            0.4349989712913126,
+            0.4596109156670459
+          ],
+          "images": 236,
+          "patients": 236,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "donor_relative_norm_change": {
+          "mean": 0.23549079863843903,
+          "ci95": [
+            0.22655729830415006,
+            0.24404814500436658
+          ],
+          "images": 236,
+          "patients": 236,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "mean_cosine_distance": {
+          "mean": 0.2645662806738736,
+          "ci95": [
+            0.25310330119110264,
+            0.27622007882869726
+          ],
+          "images": 236,
+          "patients": 236,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "mean_relative_norm_change": {
+          "mean": 0.2579929175455186,
+          "ci95": [
+            0.24653625482598604,
+            0.2694927325740583
+          ],
+          "images": 236,
+          "patients": 236,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "mean_minus_donor_relative_norm_change": {
+          "mean": 0.022502118907079607,
+          "ci95": [
+            0.01103773276041404,
+            0.03401855042981678
+          ],
+          "images": 236,
+          "patients": 236,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "mean_minus_donor_cosine_distance": {
+          "mean": -0.18302886802071738,
+          "ci95": [
+            -0.18825933822288604,
+            -0.17790341123709677
+          ],
+          "images": 236,
+          "patients": 236,
+          "resamples": 2000,
+          "seed": 20260929
+        }
+      },
+      "seed_median_paired_gaps": [
+        0.06929783568859606,
+        0.12386145787937586,
+        0.10199639530481487
+      ],
+      "forward_equivalence": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source_files": [
+        "outputs/token_distribution_diagnostic/dino_breast/seed42.json",
+        "outputs/token_distribution_diagnostic/dino_breast/seed43.json",
+        "outputs/token_distribution_diagnostic/dino_breast/seed44.json"
+      ]
+    },
+    "qwen_breast": {
+      "model_family": "qwen",
+      "cohort": "breast",
+      "original_metrics": {
+        "accuracy": 0.5531914893617021,
+        "balanced_accuracy": 0.6168452935694315,
+        "auroc": 0.7263125194159676,
+        "predicted_malignant_rate": 0.7148936170212766,
+        "brier": 0.2494183346952259
+      },
+      "donor_effects": {
+        "lesion_effect": {
+          "mean": 0.05133701513210933,
+          "ci95": [
+            0.04452108272767447,
+            0.058275499487863786
+          ],
+          "images": 235,
+          "patients": 235,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "background_effect": {
+          "mean": 0.011979287334367737,
+          "ci95": [
+            0.011162891903403376,
+            0.012816776911470481
+          ],
+          "images": 235,
+          "patients": 235,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "median_paired_gap": {
+          "mean": 0.039463188367109776,
+          "ci95": [
+            0.03278926132127959,
+            0.04633061396526106
+          ],
+          "images": 235,
+          "patients": 235,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "pairwise_superiority": {
+          "mean": 0.7803191489361702,
+          "ci95": [
+            0.7446808510638298,
+            0.8138430851063829
+          ],
+          "images": 235,
+          "patients": 235,
+          "resamples": 2000,
+          "seed": 20260929
+        }
+      },
+      "embedding_diagnostics": {
+        "donor_cosine_distance": {
+          "mean": 0.5678813115819126,
+          "ci95": [
+            0.561437839689988,
+            0.5744965509840465
+          ],
+          "images": 235,
+          "patients": 235,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "donor_relative_norm_change": {
+          "mean": 0.527382800876698,
+          "ci95": [
+            0.5145753218386494,
+            0.5405253890460746
+          ],
+          "images": 235,
+          "patients": 235,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "mean_cosine_distance": {
+          "mean": 0.3511523163910453,
+          "ci95": [
+            0.34497006373730954,
+            0.3574430805127672
+          ],
+          "images": 235,
+          "patients": 235,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "mean_relative_norm_change": {
+          "mean": 0.48642463878536896,
+          "ci95": [
+            0.47482811904968103,
+            0.4978639038911103
+          ],
+          "images": 235,
+          "patients": 235,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "mean_minus_donor_relative_norm_change": {
+          "mean": -0.04095816209132896,
+          "ci95": [
+            -0.05732717572876536,
+            -0.025708872924380503
+          ],
+          "images": 235,
+          "patients": 235,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "mean_minus_donor_cosine_distance": {
+          "mean": -0.2167289951908673,
+          "ci95": [
+            -0.22087978190247048,
+            -0.21301511914753327
+          ],
+          "images": 235,
+          "patients": 235,
+          "resamples": 2000,
+          "seed": 20260929
+        }
+      },
+      "seed_median_paired_gaps": [
+        0.02042035422426589,
+        0.04601706031789171,
+        0.046234146458037355
+      ],
+      "forward_equivalence": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source_files": [
+        "outputs/token_distribution_diagnostic/qwen_breast_seed42/results.json",
+        "outputs/token_distribution_diagnostic/qwen_breast_seed43/results.json",
+        "outputs/token_distribution_diagnostic/qwen_breast_seed44/results.json"
+      ]
+    },
+    "dino_bus_uclm": {
+      "model_family": "dino",
+      "cohort": "bus_uclm",
+      "original_metrics": {
+        "accuracy": 0.6410256410256411,
+        "balanced_accuracy": 0.6702380952380953,
+        "auroc": 0.7453968253968254,
+        "predicted_malignant_rate": 0.5555555555555556,
+        "brier": 0.22363753957283444
+      },
+      "donor_effects": {
+        "lesion_effect": {
+          "mean": 0.13565244978762092,
+          "ci95": [
+            0.1129698700829946,
+            0.15905374591220683
+          ],
+          "images": 234,
+          "patients": 35,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "background_effect": {
+          "mean": 0.04733850927487814,
+          "ci95": [
+            0.04330571228964935,
+            0.052085403373743414
+          ],
+          "images": 234,
+          "patients": 35,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "median_paired_gap": {
+          "mean": 0.08737372713213414,
+          "ci95": [
+            0.06524053444780466,
+            0.11042181776032615
+          ],
+          "images": 234,
+          "patients": 35,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "pairwise_superiority": {
+          "mean": 0.7371794871794872,
+          "ci95": [
+            0.6869312350325009,
+            0.7820832104228121
+          ],
+          "images": 234,
+          "patients": 35,
+          "resamples": 2000,
+          "seed": 20260929
+        }
+      },
+      "embedding_diagnostics": {
+        "donor_cosine_distance": {
+          "mean": 0.42133502496613395,
+          "ci95": [
+            0.39516089760708367,
+            0.4481385889816994
+          ],
+          "images": 234,
+          "patients": 35,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "donor_relative_norm_change": {
+          "mean": 0.2962186345571859,
+          "ci95": [
+            0.27378128272019686,
+            0.31962354731696496
+          ],
+          "images": 234,
+          "patients": 35,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "mean_cosine_distance": {
+          "mean": 0.23136673221348697,
+          "ci95": [
+            0.20541361141146325,
+            0.25833295364145187
+          ],
+          "images": 234,
+          "patients": 35,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "mean_relative_norm_change": {
+          "mean": 0.2322943032774915,
+          "ci95": [
+            0.2070668357730877,
+            0.2585443065172851
+          ],
+          "images": 234,
+          "patients": 35,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "mean_minus_donor_relative_norm_change": {
+          "mean": -0.0639243312796944,
+          "ci95": [
+            -0.09782189179592708,
+            -0.031200079949898863
+          ],
+          "images": 234,
+          "patients": 35,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "mean_minus_donor_cosine_distance": {
+          "mean": -0.18996829275264698,
+          "ci95": [
+            -0.201892198697587,
+            -0.1790142581617566
+          ],
+          "images": 234,
+          "patients": 35,
+          "resamples": 2000,
+          "seed": 20260929
+        }
+      },
+      "seed_median_paired_gaps": [
+        0.0684940750654946,
+        0.09552429599747654,
+        0.09976352989558195
+      ],
+      "forward_equivalence": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source_files": [
+        "outputs/token_distribution_diagnostic/dino_bus_uclm/seed42.json",
+        "outputs/token_distribution_diagnostic/dino_bus_uclm/seed43.json",
+        "outputs/token_distribution_diagnostic/dino_bus_uclm/seed44.json"
+      ]
+    },
+    "qwen_bus_uclm": {
+      "model_family": "qwen",
+      "cohort": "bus_uclm",
+      "original_metrics": {
+        "accuracy": 0.630901287553648,
+        "balanced_accuracy": 0.6648995983935743,
+        "auroc": 0.7257429718875502,
+        "predicted_malignant_rate": 0.5708154506437768,
+        "brier": 0.2265333656001801
+      },
+      "donor_effects": {
+        "lesion_effect": {
+          "mean": 0.04461045096360563,
+          "ci95": [
+            0.0351672347781975,
+            0.05806543875825854
+          ],
+          "images": 233,
+          "patients": 34,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "background_effect": {
+          "mean": 0.011891919964969754,
+          "ci95": [
+            0.010561699879608475,
+            0.013316928398825686
+          ],
+          "images": 233,
+          "patients": 34,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "median_paired_gap": {
+          "mean": 0.032419187252613606,
+          "ci95": [
+            0.02296556960824227,
+            0.04563690133395523
+          ],
+          "images": 233,
+          "patients": 34,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "pairwise_superiority": {
+          "mean": 0.7473175965665236,
+          "ci95": [
+            0.7088321866976893,
+            0.7899216932082606
+          ],
+          "images": 233,
+          "patients": 34,
+          "resamples": 2000,
+          "seed": 20260929
+        }
+      },
+      "embedding_diagnostics": {
+        "donor_cosine_distance": {
+          "mean": 0.6280032886946322,
+          "ci95": [
+            0.6201010622362213,
+            0.6352767437269597
+          ],
+          "images": 233,
+          "patients": 34,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "donor_relative_norm_change": {
+          "mean": 0.5657125996850105,
+          "ci95": [
+            0.5470639654279371,
+            0.5825650995132489
+          ],
+          "images": 233,
+          "patients": 34,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "mean_cosine_distance": {
+          "mean": 0.3973483913105105,
+          "ci95": [
+            0.38700835466648653,
+            0.4078709703108022
+          ],
+          "images": 233,
+          "patients": 34,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "mean_relative_norm_change": {
+          "mean": 0.5144261765761436,
+          "ci95": [
+            0.4958710237097138,
+            0.5335750856657396
+          ],
+          "images": 233,
+          "patients": 34,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "mean_minus_donor_relative_norm_change": {
+          "mean": -0.05128642310886691,
+          "ci95": [
+            -0.08000169341746176,
+            -0.02301641507648589
+          ],
+          "images": 233,
+          "patients": 34,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "mean_minus_donor_cosine_distance": {
+          "mean": -0.2306548973841217,
+          "ci95": [
+            -0.2370731833101153,
+            -0.2233508908041494
+          ],
+          "images": 233,
+          "patients": 34,
+          "resamples": 2000,
+          "seed": 20260929
+        }
+      },
+      "seed_median_paired_gaps": [
+        0.015546475932833462,
+        0.03840106537029978,
+        0.03759841211619807
+      ],
+      "forward_equivalence": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source_files": [
+        "outputs/token_distribution_diagnostic/qwen_bus_uclm_seed42/results.json",
+        "outputs/token_distribution_diagnostic/qwen_bus_uclm_seed43/results.json",
+        "outputs/token_distribution_diagnostic/qwen_bus_uclm_seed44/results.json"
+      ]
+    }
+  },
+  "decision_details": {
+    "effects": {
+      "dino_breast": true,
+      "qwen_breast": true,
+      "dino_bus_uclm": true,
+      "qwen_bus_uclm": true
+    },
+    "adequacy": {
+      "dino_breast": true,
+      "qwen_breast": true,
+      "dino_bus_uclm": true,
+      "qwen_bus_uclm": true
+    },
+    "forward_equivalence": {
+      "dino_breast": true,
+      "qwen_breast": true,
+      "dino_bus_uclm": true,
+      "qwen_bus_uclm": true
+    }
+  },
+  "conditions": {
+    "same_image_donor_replication": true,
+    "sample_adequacy": true,
+    "forward_equivalence": true
+  },
+  "verdict": "GO"
+}

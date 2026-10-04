@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "source_images": 252,
+  "source_patients": 252,
+  "reference_images": 1711,
+  "exact_or_near_overlap_candidates": 0,
+  "near_threshold": 4,
+  "minimum_phash_distance": 10,
+  "phash_distance_quantiles": {
+    "0.01": 12.0,
+    "0.05": 14.0,
+    "0.5": 16.0
+  },
+  "primary_deletion_images": 89,
+  "primary_deletion_label_counts": {
+    "benign": 68,
+    "malignant": 21
+  },
+  "primary_subset_size_pass": true,
+  "geometry_quantiles": {
+    "lesion_fraction": {
+      "0.25": 0.02296358156232602,
+      "0.5": 0.04904575704462358,
+      "0.75": 0.09069794085383547
+    },
+    "dilated_fraction": {
+      "0.25": 0.039635825308488776,
+      "0.5": 0.07017777874576162,
+      "0.75": 0.1198999185488171
+    },
+    "maximum_extent": {
+      "0.25": 0.21813151283220084,
+      "0.5": 0.30818621203134666,
+      "0.75": 0.4573418461744941
+    }
+  },
+  "source_manifest": "manifests/sign_gate0_v1/breast_signs_external.csv",
+  "reference_manifests": [
+    "manifests/lesion_grounding_v1/train.csv",
+    "manifests/lesion_grounding_v1/validation.csv"
+  ]
+}

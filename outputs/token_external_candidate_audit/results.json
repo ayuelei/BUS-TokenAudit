@@ -1,0 +1,1115 @@
+{
+  "gate": "Token-faithfulness external-candidate audit",
+  "protocol": "docs/token_external_candidate_audit_protocol.md",
+  "declared_source_exclusions": {
+    "BUSI": "present in BUS-CoT development patient prefixes",
+    "BUSBRA": "present in BUS-CoT development patient prefixes; Toshiba also locked"
+  },
+  "candidate": {
+    "dataset": "BUS-UCLM",
+    "rows": 264,
+    "patients": 36,
+    "label_counts": {
+      "0": 174,
+      "1": 90
+    },
+    "mixed_label_patients": 5
+  },
+  "buscot_reference": {
+    "manifests": [
+      "manifests/buscot_lora_v1/train.csv",
+      "manifests/buscot_lora_v1/val.csv"
+    ],
+    "manifest_sha256": {
+      "manifests/buscot_lora_v1/train.csv": "0a68fc4e78a783816e30e93816dce8a44b9af64929c17989c6fa55c7f663d3a8",
+      "manifests/buscot_lora_v1/val.csv": "d7efb1f61bb81b82367231f87dbb3fd17fe950437b5ee4fd9215f8191640563c"
+    },
+    "images": 4030
+  },
+  "overlap_audit": {
+    "reference_images": 4030,
+    "candidate_images": 264,
+    "exact_matches": [],
+    "perceptual_matches_at_most_4": [],
+    "minimum_phash_hamming_distance": 12,
+    "candidate_fingerprints": {
+      "BUS-UCLM@ALWI_000": {
+        "sha256": "9e24f0205e444a05c10703e3b679a09c4584885937e3b6ecd7c5db7338d83b06",
+        "phash64": "aef4629148d9b86e"
+      },
+      "BUS-UCLM@ALWI_002": {
+        "sha256": "7b28b004ff8c8e43f4dcaa8a515441c1c324df150732831d91483294025d8634",
+        "phash64": "98d563954e9d8a47"
+      },
+      "BUS-UCLM@ALWI_003": {
+        "sha256": "cf4ffcbbf6ff6762e6ff1329f1771dcd95f9afb6235271e52701c90ed9bf2f9b",
+        "phash64": "82f52ed07a999b89"
+      },
+      "BUS-UCLM@ALWI_004": {
+        "sha256": "559a3b1bd0613f5ff84348c37261445a220ab72f0fded62ae98056df4d49899d",
+        "phash64": "83f52ed07a999989"
+      },
+      "BUS-UCLM@ALWI_005": {
+        "sha256": "9c94373ee2dc4b615beef392bf04374bf3cdbca40bf3ed09a6ad59cec994e2f8",
+        "phash64": "eb952ad53a5781d0"
+      },
+      "BUS-UCLM@ALWI_007": {
+        "sha256": "78de02c058cec16a255ab92c00f7f78fdb3266ac4016ccf53f09932293a88f0f",
+        "phash64": "cab52dc390b4eb0d"
+      },
+      "BUS-UCLM@ALWI_008": {
+        "sha256": "af0ebfe7089211aa32d54fc316f62b7ce4dafea990db91a6280b0804894d3aee",
+        "phash64": "a6f47acc1873648d"
+      },
+      "BUS-UCLM@ALWI_009": {
+        "sha256": "c86ecb7f9899e399e481f9ba472c8f44a9fe820856800bbfc1dce68c3dd4d608",
+        "phash64": "bed442515a9d9a4d"
+      },
+      "BUS-UCLM@ALWI_010": {
+        "sha256": "589f31d86084aa1bcd45b817d0b263eea1195246bcfaa1c2ff1269ab0e71f180",
+        "phash64": "a0b54fcf3b626494"
+      },
+      "BUS-UCLM@ALWI_011": {
+        "sha256": "91a0413d40fb1c7431f17836d6d1967d2207a836c385f76843a75f6fd0e964f8",
+        "phash64": "a4db6a9435674cd8"
+      },
+      "BUS-UCLM@ALWI_015": {
+        "sha256": "1e9b9d2bb67e283beb5e356f2135b9048afe03ca22e62323c3f755db88580cee",
+        "phash64": "edd10aa5ac5a5b91"
+      },
+      "BUS-UCLM@ALWI_016": {
+        "sha256": "12323d2923964e06f9307c40ddfb5497e295b02f688040e0feb16ca06e1e26b4",
+        "phash64": "a4c85bf5a5b74a42"
+      },
+      "BUS-UCLM@ALWI_017": {
+        "sha256": "2e999aa2e40d09a6758db5cb716c60a3e39badb831045253b85e63cf1183ef78",
+        "phash64": "e8c95ab4a7c26a99"
+      },
+      "BUS-UCLM@ALWI_018": {
+        "sha256": "93b273e8434f0fdcbf2f2a455cc29b3c311c561b875f390b0ac85453ed3a5e32",
+        "phash64": "d0e42bd1b293972d"
+      },
+      "BUS-UCLM@ALWI_019": {
+        "sha256": "0f55f0dda0d525f27ce22393ac58a381afd39c5180feab50cbd587f51ca63832",
+        "phash64": "c095aed43adb9319"
+      },
+      "BUS-UCLM@ALWI_020": {
+        "sha256": "f151ccf5233f43e2b659e2455810cf5e9d5215c3f380874cb98d2e82551a6776",
+        "phash64": "c0e53ab1939d6d62"
+      },
+      "BUS-UCLM@ALWI_021": {
+        "sha256": "be89110c042a979fa351957ea0e3b7420640af6ab71ceaaa741d56a08d7f961c",
+        "phash64": "c0b52ecf9b306167"
+      },
+      "BUS-UCLM@ALWI_022": {
+        "sha256": "e8b62bcf0c02999d34046b7fe12c31edbe45b770f0cfed4d62897b5dcf181a0f",
+        "phash64": "80f52a54938787f7"
+      },
+      "BUS-UCLM@ALWI_023": {
+        "sha256": "45566ba344484d58c529f035e8a369362bf5a7b5ae53657913479184de0eb496",
+        "phash64": "e0946ed53bd99891"
+      },
+      "BUS-UCLM@ALWI_026": {
+        "sha256": "326a47417cd09602c11c8597b57c070a04a021c9385d169bf556ee00c85ec9d2",
+        "phash64": "80952761e2d13ebf"
+      },
+      "BUS-UCLM@ALWI_027": {
+        "sha256": "98c845c94c5882ebf642a301c15bb53ab4f03cb96f698696c9d7fa6e2eed1280",
+        "phash64": "c2bd2ad53ad941a5"
+      },
+      "BUS-UCLM@ANFO_002": {
+        "sha256": "cfe42bf45adae46da111b42eba6c0c8fc2d73cf289c8f44fe5852542e035b5cc",
+        "phash64": "8a3dcbc1bac5c493"
+      },
+      "BUS-UCLM@ANFO_003": {
+        "sha256": "5342f84a076a826e187268fc59464ef34e707482da3116ae1ffa536a1d50e4f3",
+        "phash64": "9c638295f0989efc"
+      },
+      "BUS-UCLM@ANFO_004": {
+        "sha256": "63d13190472a3e287142f06903fc5d1f3f84a4fc0e3dd588211eaa91d8afe3ad",
+        "phash64": "da758a9faa99a821"
+      },
+      "BUS-UCLM@ANFO_005": {
+        "sha256": "947d8bb807c5e557da6424d38b49c12c4409b1d5e28c29739541bca2448f7954",
+        "phash64": "ca758a87acdcaa25"
+      },
+      "BUS-UCLM@ANFO_006": {
+        "sha256": "1684e6c5bec7e2c6e4b16de45d64fd790238df613cb38233c7c8f8e68c6c3739",
+        "phash64": "cb7dc2d00ecb228f"
+      },
+      "BUS-UCLM@ANFO_007": {
+        "sha256": "a0d7779e8d99e851768d1ab011d3a3c3de4d5d3a09e0f0fb1909ea4b2343cb69",
+        "phash64": "ca7dc2d0ab83368d"
+      },
+      "BUS-UCLM@ANFO_009": {
+        "sha256": "d6e335db1420a61890223c85ed00c74c0d1431dee0f344fa7e2d20252851183c",
+        "phash64": "a2c0af7d7812a3a7"
+      },
+      "BUS-UCLM@ASSC_000": {
+        "sha256": "81b9ca7e71a996bb9a01d46ecfc93a7da8528ceeec60c723e59c0c83f0f41732",
+        "phash64": "90d62addecd4d8c8"
+      },
+      "BUS-UCLM@ASSC_001": {
+        "sha256": "7037dff38b6dbcbb755a18759d5683b7492ff942e243f6e2eac8a700d8b99cfb",
+        "phash64": "e61d1ad0a4e6dab1"
+      },
+      "BUS-UCLM@ASSC_002": {
+        "sha256": "0164d02efbeacd03379b9f8abbc6e6e683a9b9b15d93d3e4913e6cb1ddc2d888",
+        "phash64": "e3b70e4ca8c093f3"
+      },
+      "BUS-UCLM@ASSC_003": {
+        "sha256": "03e3f2c9311459fe221872eeb8b289cafc5bd39f43ecb51091ae37bf87da9ba1",
+        "phash64": "d8752a6390ddb89a"
+      },
+      "BUS-UCLM@ASSC_005": {
+        "sha256": "8e7a898e120c99dafa62c34fa7903f5eac7df2b7edfa3995950c215381358e95",
+        "phash64": "f2c53a85b0c0e6fa"
+      },
+      "BUS-UCLM@ASSC_006": {
+        "sha256": "acc0bf7bec60b51a4aa114f828e2c5aea59602520d6dea06305dd20d751c1455",
+        "phash64": "dec52a84ba9ceaa8"
+      },
+      "BUS-UCLM@ASSC_014": {
+        "sha256": "844a53fd685d51275e1936b30add078ca76dd9272025eac20c5a0c1f52a62217",
+        "phash64": "aac73a3cadd0d258"
+      },
+      "BUS-UCLM@ASSC_015": {
+        "sha256": "f547aa7d9555922d5eb8241e3a23b0584f9b65d3d89bf96814a35eb88c49f3cb",
+        "phash64": "e2f52a3da0d1e2d8"
+      },
+      "BUS-UCLM@ASSC_016": {
+        "sha256": "c0fa3b91c813c5bdc7a305d9150aaf9a110ee707ac95bbf5e4c00b52f17771aa",
+        "phash64": "8c302a498de7b3f3"
+      },
+      "BUS-UCLM@ASSC_027": {
+        "sha256": "fb0f556e02d259c84d497c2520ef7655899b0e542b1fd111a8ed110a02ed21b6",
+        "phash64": "89f53656e285a1e9"
+      },
+      "BUS-UCLM@ASSC_028": {
+        "sha256": "856f0446cd698437c8a93eec9591fd4528ce2acf2f12012be37bb78318e66c20",
+        "phash64": "c89512c7a9cdd8f2"
+      },
+      "BUS-UCLM@CAWI_003": {
+        "sha256": "db3bf48f778e0602b3a5a072bf5d66432bedd9e150e3187a06a52c02bda40e33",
+        "phash64": "e815a8d5a4f5ce94"
+      },
+      "BUS-UCLM@CAWI_004": {
+        "sha256": "264bed2668f2263d53ff7718ea5ec39f12c4d1b6f67f7252492ed4b1b616bcbc",
+        "phash64": "a97eb091fac589a8"
+      },
+      "BUS-UCLM@CAWI_005": {
+        "sha256": "0d5f3136ec9c46a7e9a698c242c291e039e19ca034d4a4ab3a56704b96f50d1b",
+        "phash64": "806c6ad3b2cb664f"
+      },
+      "BUS-UCLM@CAWI_009": {
+        "sha256": "4e2281737346a7ec2a301d18149e7ef1d2c6b03facbcf3c7f5a666551b57713c",
+        "phash64": "a24dcbd49ad494e9"
+      },
+      "BUS-UCLM@CAWI_010": {
+        "sha256": "f7b00177a07d3954f7bb5973fa024e9c2e1dbde41e57546bca5521f64f5588b8",
+        "phash64": "b24d8a8ccad5ccb5"
+      },
+      "BUS-UCLM@CAWI_011": {
+        "sha256": "55905cb6b48bd786dcca223438ea30b4e8790e7e9c2481760ea6127e07652daf",
+        "phash64": "b201da96ced6e8a3"
+      },
+      "BUS-UCLM@CAWI_012": {
+        "sha256": "b5593d7dc7e1d84ab947fb8e1d2804529a2edd212eb08959e25b78075eaa77e8",
+        "phash64": "b041cbf5c8dc94b9"
+      },
+      "BUS-UCLM@CAWI_013": {
+        "sha256": "8706b746fbb170fb2edf3e138c7b75b01496db8609f198fbc4199873f93ad2fd",
+        "phash64": "b045cbb5cad6a4d8"
+      },
+      "BUS-UCLM@CAWI_016": {
+        "sha256": "5b71a995acfeef6173ae6b4c65a26acfb857693402a91007f92bbacf8592804c",
+        "phash64": "bb42e0fc8783e1b8"
+      },
+      "BUS-UCLM@CAWI_023": {
+        "sha256": "3febd0e40adc54c4a60d59feb7a382def29f7f745e28ad0b72822fd98d6685d8",
+        "phash64": "b9f12c948ed28ae6"
+      },
+      "BUS-UCLM@CHCO_000": {
+        "sha256": "b84ccec126f71ea5eda9c79376b4ed61c59e72ac6a172a08a96ab670d43c50ac",
+        "phash64": "81d53a74a8c5ed8d"
+      },
+      "BUS-UCLM@CHSP_006": {
+        "sha256": "5df3a4e833663e802f2dea52be7e50978bc1aaf15fef07ec252b0abd53b8a9d1",
+        "phash64": "e2160f7d10d2e07f"
+      },
+      "BUS-UCLM@CHSP_007": {
+        "sha256": "1f4f4753654949ad9041554ab24fa4ebd7df392d630045761c4b95c0f269bdce",
+        "phash64": "e2168f7d11d2a07d"
+      },
+      "BUS-UCLM@CHSP_008": {
+        "sha256": "01dc53326d8aa48cf73c9b8d0df7467d3d66056f961fba66cccdfee13112d940",
+        "phash64": "f3438f1618956ab6"
+      },
+      "BUS-UCLM@CHSP_010": {
+        "sha256": "a258dcf535597e972b70d01550750ecacebd8fe64a21d532ebc16de47723f952",
+        "phash64": "a2d74820f3d2ea9d"
+      },
+      "BUS-UCLM@CHVI_000": {
+        "sha256": "4bdaae41e07a88f04225ec2535eda6ac741a3d82b65d1209e542ecbffd6e537d",
+        "phash64": "a695da1522b599e9"
+      },
+      "BUS-UCLM@CHVI_001": {
+        "sha256": "beb8f2f25a378ce23186a8a4cb77f6d9e196fb226840b74494474869d9bdbbdb",
+        "phash64": "84d52a55e3d6b6c1"
+      },
+      "BUS-UCLM@CHVI_002": {
+        "sha256": "1aa509e3900979f383eec397ae4582622d1bedafdc8272153d3b6d377b2806de",
+        "phash64": "84d52a55e3d6b6c1"
+      },
+      "BUS-UCLM@CHVI_004": {
+        "sha256": "8997a2523c2413757e7eb85e5cdd9c62a59ad8d896d73fd6bae30be11334433c",
+        "phash64": "e695da56289599c5"
+      },
+      "BUS-UCLM@CHVI_005": {
+        "sha256": "0b066a97ffd9fd1fc4ee29dfc9c6d77ac72727cd81117c2fef4d1cb4ee9ca68a",
+        "phash64": "81d53a74a8c5ed8d"
+      },
+      "BUS-UCLM@CHVI_006": {
+        "sha256": "99909675478aa417a99408938129c9e02d51f0d6c70f29fc350ffef04497d4ac",
+        "phash64": "e5f10a57f9c14a1a"
+      },
+      "BUS-UCLM@CHVI_007": {
+        "sha256": "223c73c445fa7bbdfef488178597edc112edf428cdfe3cfb172da705a4caaddd",
+        "phash64": "ec963a5da6d416c2"
+      },
+      "BUS-UCLM@CHVI_014": {
+        "sha256": "7a006faeda882c0fdbc1e8919f76f289d5eabdbe4f023a9ff2b754c8205eed0a",
+        "phash64": "fac42855af88f0b6"
+      },
+      "BUS-UCLM@CHVI_015": {
+        "sha256": "5bd43f88db972881842e64b91a302112a3952b04a8d6b172e02cc0f1d914925f",
+        "phash64": "9ae02897afd4dc83"
+      },
+      "BUS-UCLM@CHVI_017": {
+        "sha256": "7fa13bc1f31855795bb555de801c6f606fc0f4516a79edace9382734ade1972c",
+        "phash64": "eea13a45c3306db6"
+      },
+      "BUS-UCLM@CHVI_018": {
+        "sha256": "5ab238c897588629054692eeaaa765dfce42caa892aff356c1ed28088104e971",
+        "phash64": "ea033add26356ea4"
+      },
+      "BUS-UCLM@CHVI_019": {
+        "sha256": "2268c7d68b6ffda75ceb7a8541d207150344aa294e9b2c6deb2e4b0bae8a1ae6",
+        "phash64": "e0358e54e3e30ece"
+      },
+      "BUS-UCLM@CHVI_020": {
+        "sha256": "37f62a92dcfd04c657f18144fb187e95017063880e5572481fcfc253435a00d8",
+        "phash64": "85d53a55ea94b4d1"
+      },
+      "BUS-UCLM@CHVI_021": {
+        "sha256": "37b876340673370402e79a4cf845d3722a48f6ffba106b6273ac977e664d3187",
+        "phash64": "85d53a55e2dc98d1"
+      },
+      "BUS-UCLM@CODE_000": {
+        "sha256": "c311c7cc35c80c41ddb63bcaba2599a87b11c99853434ff33dcbe4f988e118a3",
+        "phash64": "b6807d57d2b88791"
+      },
+      "BUS-UCLM@CODE_001": {
+        "sha256": "dfe661733dfa9ecdb1d8ff039ba52774e014b660db6e32c642e3c8cc5f02c326",
+        "phash64": "a6d46857e2bd8293"
+      },
+      "BUS-UCLM@CODE_005": {
+        "sha256": "1707cb15b8e94bab739747c58323906f852544c37c00aa809d5da41f3dda24d9",
+        "phash64": "fe850878a7a0c2df"
+      },
+      "BUS-UCLM@CODE_006": {
+        "sha256": "a41ffa980e1f8173b31bf385241daaccf9e4e8bf736ffb8d82893c3fce05f4e3",
+        "phash64": "f01d2a67b2f88f84"
+      },
+      "BUS-UCLM@COPE_012": {
+        "sha256": "f4cd64bea48d9cede49b1ab48b852170f47af52f7c35d07b8511810589b735b5",
+        "phash64": "a0c55a94be17aba3"
+      },
+      "BUS-UCLM@COPE_013": {
+        "sha256": "b86c14ad3117bce4994d6311885f49bd4c705be08cf34a4128220607724ea9ad",
+        "phash64": "a1c55a94be17ab83"
+      },
+      "BUS-UCLM@COPE_014": {
+        "sha256": "c7c0c7c24c84ccefd8b97f8a4dfd70091fac53eb37b1beaf2381cc858faa6b5e",
+        "phash64": "80c43a97cbb3aa9e"
+      },
+      "BUS-UCLM@COPE_015": {
+        "sha256": "56f34f9d851ac5b53ca85c5625c7c721bca7e40af0ff3c80567754238e245401",
+        "phash64": "87c57895f8f0aa98"
+      },
+      "BUS-UCLM@COPE_016": {
+        "sha256": "8b1d1e9b4e4adce1d88cd33029bb537db76085ad8f3e6a92b6a49d9fb7135b36",
+        "phash64": "82c77c95e8e8e2b4"
+      },
+      "BUS-UCLM@COPE_017": {
+        "sha256": "9ebd3de3da73cabba7699f5ba460aa985a550c9e7c47722288328ea1a1eebdcf",
+        "phash64": "a2e45ad5a883afd8"
+      },
+      "BUS-UCLM@COPE_018": {
+        "sha256": "b795d4eb8595a1127c733ddac9994990edbf675faa819f7dab7035610545070e",
+        "phash64": "a2e45ad5a383af58"
+      },
+      "BUS-UCLM@COST_010": {
+        "sha256": "981507e253b61f480c2572584916c6052325fdb2d4697e63307fce954bca21fb",
+        "phash64": "8077baa1724f9e4c"
+      },
+      "BUS-UCLM@COST_011": {
+        "sha256": "b9cc0593658f2c6865f691f4d95d082625a3419fb8845a08de8a3d23af47bbdf",
+        "phash64": "8835c8f56a91f88f"
+      },
+      "BUS-UCLM@COVA_005": {
+        "sha256": "deca31aab39f4f75265c533d551852d5b4794ae68f967e9b05b9419122c083c8",
+        "phash64": "f0d50e5ca8a1b3b9"
+      },
+      "BUS-UCLM@COVA_011": {
+        "sha256": "79610b0b61510260976404d0c337e9f7c3fa8deca8dc1fec71d2951486cb46e1",
+        "phash64": "b0944e5572ddbe82"
+      },
+      "BUS-UCLM@COVA_012": {
+        "sha256": "6ee3478b24c4207916bc0793b32aa1c7ff7455cbb7827a9360d31bf85461e944",
+        "phash64": "f09d8e5549dcf8a0"
+      },
+      "BUS-UCLM@CRCI_000": {
+        "sha256": "3796e8cf1cb59579b8a7d861e90bdbcc62708b9015e95d511defef83ec375731",
+        "phash64": "e095ba11a875c3ee"
+      },
+      "BUS-UCLM@CRCI_001": {
+        "sha256": "9305a9babb92cde63631038959564902acbc150a70a7f7c68897b8dedb877f7c",
+        "phash64": "e494bb99c97482ea"
+      },
+      "BUS-UCLM@CRCI_002": {
+        "sha256": "c204314d6f0029abd1ffe888ff9d8daf11cdcc7e63da72407fc86756890e9085",
+        "phash64": "a3d20c5da052bfb3"
+      },
+      "BUS-UCLM@DAPA_001": {
+        "sha256": "40dbbcb948bbbe1d2dfce437fcd98efd255d0967985fb6f47534c13fe908ab5c",
+        "phash64": "a29c2ef8a2d4a9b5"
+      },
+      "BUS-UCLM@DAPA_002": {
+        "sha256": "826d4c3d3bd6071aeeee09c63e65551f4dcdc91c280d3ba1d4595f142fc87a93",
+        "phash64": "a2952efca2d089bd"
+      },
+      "BUS-UCLM@DAPA_005": {
+        "sha256": "d9c9258f675f978a8946db5fdc78033e44bd63dc92fdd245b477f4f181b90a02",
+        "phash64": "a7b57a988a8da9d0"
+      },
+      "BUS-UCLM@DAPA_006": {
+        "sha256": "0dc078a9c1db87372d6754d14929bef668f439a669149d82d613b2fe92e5fb58",
+        "phash64": "aad54f45a8f131b1"
+      },
+      "BUS-UCLM@DAPA_007": {
+        "sha256": "4f4bda50ad6291ac41e64dabce14e4c2d7a5e5734bfe8801ec79de37af3cec21",
+        "phash64": "a1855a57ae84dcda"
+      },
+      "BUS-UCLM@DAPA_012": {
+        "sha256": "0270bb101b3711e40e1c01b8cd95ce949d4718083d2843fc7f72573cf15eb708",
+        "phash64": "80d13e372ec993e5"
+      },
+      "BUS-UCLM@DAPA_013": {
+        "sha256": "6c73d8d6032002a2d3f01bf14bf4d37054a5b02446ec43c268cf221a1e8b1c87",
+        "phash64": "c0c53ef0c85d2ee5"
+      },
+      "BUS-UCLM@DAPA_014": {
+        "sha256": "a3aba5cdf0ad8bbce42aba2a53a5db921094ef96b4bb26b2ebe64621dc79473b",
+        "phash64": "c1d53ef0c81d26e5"
+      },
+      "BUS-UCLM@DAPA_015": {
+        "sha256": "b6e81ace12546bf2c1ea4ee7a5f02193e38172f92fb5325a763ecd64dcacd2b5",
+        "phash64": "80c12b9dac97e3e3"
+      },
+      "BUS-UCLM@DAPA_016": {
+        "sha256": "41aadadd08755999589bef3cae542c6707be64f60edce929c201d1d4df2c2176",
+        "phash64": "e4c51b59acb52363"
+      },
+      "BUS-UCLM@DAPA_017": {
+        "sha256": "ece684c5029e2a67cb5af0e57e39fe144d041110aff41b5a31c3482f80f03f0c",
+        "phash64": "80d57b9da995e2c2"
+      },
+      "BUS-UCLM@DAPA_019": {
+        "sha256": "960af18d8a6f6e5dc5f9b44ac2236c555313ef0a8a98262ed040b909db14f08e",
+        "phash64": "c0951bd9a995e2e6"
+      },
+      "BUS-UCLM@DAPA_020": {
+        "sha256": "5854f92b8025a6414d0849be4fb453c478a2c149c43d3fb8b8d2c9272c28a2f2",
+        "phash64": "c0913bdda995a2e3"
+      },
+      "BUS-UCLM@DAPA_021": {
+        "sha256": "5c9d599ccd9dc8369a358d0cdd81c2c6824cba49b763bb6ff1428c2667e1cbec",
+        "phash64": "80d17b349edde291"
+      },
+      "BUS-UCLM@DAPA_022": {
+        "sha256": "3cd8fd6af4e1854fb778beadc82374b3e1d6939f7b24b6e5bffadb896e112001",
+        "phash64": "80d53a65da9de293"
+      },
+      "BUS-UCLM@DAPA_023": {
+        "sha256": "faa3ccb028c1a73cbb0c53b3dbe5caae59652e51b55e8ca719ee81a3e5a2edf4",
+        "phash64": "80953e65da95e2d3"
+      },
+      "BUS-UCLM@DAPA_024": {
+        "sha256": "4e3872559eb3a6ff715e32c9815e2992d7f455fc051cc0760ef1b4a1d4c6351c",
+        "phash64": "80c52e35accdf3cc"
+      },
+      "BUS-UCLM@DAPA_025": {
+        "sha256": "926a17484ccf2af577a7943fad2a0fee205efa3e2c5f05f0c3cd7a09ac0abf07",
+        "phash64": "80f02fbde6d190c7"
+      },
+      "BUS-UCLM@DAPA_029": {
+        "sha256": "0cb6393cf3818afdb7db4732847e862e1da862aa261ee5eec225bb0a02457ce9",
+        "phash64": "bbd5245ceab191a1"
+      },
+      "BUS-UCLM@DAPA_031": {
+        "sha256": "5f057073aad74f5ab48b59e941132a1744876c433b7bdd7320d3433457a56190",
+        "phash64": "ea9512d4ea8fb8b0"
+      },
+      "BUS-UCLM@DAPA_032": {
+        "sha256": "eb51de33dff3c9ccf30e5f92e864471c399e43e2a63a161e1e52d8389ea4cb42",
+        "phash64": "c89536d1ea8ff0b0"
+      },
+      "BUS-UCLM@DAPA_033": {
+        "sha256": "c90308e34e6aac08f3a577a978eb602f5db155e65f300e95500bbc56cab27ee0",
+        "phash64": "ea951a05c8b4e39f"
+      },
+      "BUS-UCLM@DAPA_034": {
+        "sha256": "352c248e9012732a28aff251bbf464e3cb1b11ecbb6dee2f21267856a36a0091",
+        "phash64": "bbd5245ceab191a1"
+      },
+      "BUS-UCLM@DAPA_035": {
+        "sha256": "c1fde5ee4643fb38f1101c14f91cb026bed3792b7a030d959b3b8d78b5de509f",
+        "phash64": "9bd46644eab999b0"
+      },
+      "BUS-UCLM@DAPA_038": {
+        "sha256": "95051b7e7f62ea2d01b931fd929ed56252953ae0398d3eef8d3d4470dff50333",
+        "phash64": "b2962cfca2d0a9b5"
+      },
+      "BUS-UCLM@ELCO_004": {
+        "sha256": "6a1c27ef433039c0bec34e666a6cc4299a971e7ecd9e5c2ecb72e500fe47c1a2",
+        "phash64": "c3d42a4d8bb5f2e0"
+      },
+      "BUS-UCLM@ELCO_005": {
+        "sha256": "6d0c4daa3454dd7483f96d27c71e2c423e496b2381050863fefe4502a33b6328",
+        "phash64": "aa14dce4a2fd5b82"
+      },
+      "BUS-UCLM@ELCO_006": {
+        "sha256": "cbe972bc8bd710b082603357042325d6d528fc35e70a461b740fbba16f018647",
+        "phash64": "e31ccec5e2b5a9c0"
+      },
+      "BUS-UCLM@ELCO_007": {
+        "sha256": "d5bf5820adef00f03932271066c718201e37a9f08a7fc40ee55a3bb0887ed72f",
+        "phash64": "e825c2d1b9d4a6e9"
+      },
+      "BUS-UCLM@ELCO_008": {
+        "sha256": "e3e89f168413aa824236fa42bd12a0288c346e9f10a1957e571f2573115eb03a",
+        "phash64": "fe91c9d48ed1a2c8"
+      },
+      "BUS-UCLM@FLBA_004": {
+        "sha256": "abb601eb9a57c99679999414d5756e6428fdcdd7a2c1d5d856fc78e28a912b8d",
+        "phash64": "f24509953a71a3d7"
+      },
+      "BUS-UCLM@FLBA_005": {
+        "sha256": "c6a894ff8a959b81ca6f98322725d8c93c216a5e1f1a6157a3a6d8f2ecfec835",
+        "phash64": "d9c52edc2a13a6e4"
+      },
+      "BUS-UCLM@FLBA_017": {
+        "sha256": "d9d1cdd18658fbe2d57a9382581463b7937f79f18fc1a88439719158015cc56e",
+        "phash64": "edb52ad30bc09ab1"
+      },
+      "BUS-UCLM@FLBA_019": {
+        "sha256": "8812f24e99c9017891270c442604c85d1ccfb2bc92bb3e2025d2a017383ad98e",
+        "phash64": "ed369a54cab13564"
+      },
+      "BUS-UCLM@FLKA_002": {
+        "sha256": "facf4bf024ad42e73a176f20fbfd089670d08d9abd3298941feb57562a77ac7c",
+        "phash64": "e9958097fea098f1"
+      },
+      "BUS-UCLM@FLKA_003": {
+        "sha256": "278258892cfa314a631352d8af2b0d8e3b714f45c0c8f2e11a084ed31be10250",
+        "phash64": "e8958b93a6f898b8"
+      },
+      "BUS-UCLM@FLKA_004": {
+        "sha256": "66009bdf6a6ea8b0fb273f392cd4e8a49fcde4873ee0900c359e122e55eae47f",
+        "phash64": "e995c89786fc98b0"
+      },
+      "BUS-UCLM@FLKA_005": {
+        "sha256": "bee3df910fc72ab93c632246fe89cbd71dcde9b94bb9b4d1290bac3315cb6160",
+        "phash64": "e915c89686fe98b8"
+      },
+      "BUS-UCLM@FUHI_000": {
+        "sha256": "3ec4c19ba4b5ed53bb403a8ecbc6feccdc8c8a11f357437f50c3728619abc2e6",
+        "phash64": "e7939ae0a8a446f6"
+      },
+      "BUS-UCLM@FUHI_003": {
+        "sha256": "098965ff1e77c88563c8aed4a7917f45bda102ffd75e265a4422bff77265f414",
+        "phash64": "e5d09ac52da682f6"
+      },
+      "BUS-UCLM@FUHI_004": {
+        "sha256": "f5850f80b2b0e5809d3d40eece57906ff7270d5810ef6b8650c0d46f0b09be9c",
+        "phash64": "e5d91ecf19a082f4"
+      },
+      "BUS-UCLM@FUHI_006": {
+        "sha256": "163c01c3d0553d53ad72a9efa3b32c9aa1fa90629c7cba745c054d778546bb9a",
+        "phash64": "ec910bc5e1b4bc99"
+      },
+      "BUS-UCLM@FUHI_007": {
+        "sha256": "eb4e18c61a744dd14aa9caca742eb28a928ad477d0fa76f9be2dc4e60401f5fd",
+        "phash64": "a8dd5f380495cbca"
+      },
+      "BUS-UCLM@FUHI_009": {
+        "sha256": "37be679a4a6a16ec0cd3d701cc36356d3b5558ca9b67a7bbc8a494ba203bbe00",
+        "phash64": "a2443c6af58c99eb"
+      },
+      "BUS-UCLM@HESN_002": {
+        "sha256": "47d863104d8e2cfd408172602a2d9f477c0bd44733a151ea6c0373d91e7ca1bb",
+        "phash64": "fc5113f3072f4b22"
+      },
+      "BUS-UCLM@HESN_003": {
+        "sha256": "48644be3a3663e3d8e547482ecb0ebe5d66a546346eec63bf92985e1217d4bbe",
+        "phash64": "cd3126431b796cdc"
+      },
+      "BUS-UCLM@HESN_004": {
+        "sha256": "30b5a6b08f70419adbd62d8b112e1305c96b42d17f128c7f6b9ecb5c03ddd644",
+        "phash64": "d53d23c658486a3f"
+      },
+      "BUS-UCLM@HESN_005": {
+        "sha256": "0f7a0b85ca23fccf13a0ff85f4d1b8294f9e7859f13392cac4e7161208a08dda",
+        "phash64": "d84913f743276bc2"
+      },
+      "BUS-UCLM@HUBL_003": {
+        "sha256": "b197f953da092b4d9dde28879eb9af7564cc6c1c97f48b15a2ff24fc163c55e7",
+        "phash64": "91c14e56fabcb8d0"
+      },
+      "BUS-UCLM@HUBL_004": {
+        "sha256": "31becddcbe0140a70474a29058f83632245132660270af8c1881bc0ed99dbd7f",
+        "phash64": "b1c14e55eab4aad2"
+      },
+      "BUS-UCLM@HUBL_005": {
+        "sha256": "390531b7b3f2755452d1ed263ecaaf74452466d5e0763dc0e21238ea9fa1f0cd",
+        "phash64": "b1c14e57aab0aed2"
+      },
+      "BUS-UCLM@HUBL_006": {
+        "sha256": "653bceaf98c6ca1e6cd6105329430e107374f8f6cfd2f4a21311933d7cfceefc",
+        "phash64": "99e14e57aab4a8d2"
+      },
+      "BUS-UCLM@HUBL_007": {
+        "sha256": "dd948dc0c419603dcba855ce72983a102443e6f863341845e8f677311b884e12",
+        "phash64": "b9c14e57aab4a2d2"
+      },
+      "BUS-UCLM@HUBL_008": {
+        "sha256": "89dbed26e9cef67fc84c7c914bb5a71df35c496612e68ba19329c19d67b3ac3b",
+        "phash64": "b8f4ca05aad2b49d"
+      },
+      "BUS-UCLM@HUBL_015": {
+        "sha256": "8467cd110920dc460f530dab0c940105d37d48e97d0d814f9923294ec186e089",
+        "phash64": "f3ddae0940b5a386"
+      },
+      "BUS-UCLM@HUBL_019": {
+        "sha256": "b535f428099adaddeb68da6fe4e4f89b567e69150c4c946773adb25582b0b3c4",
+        "phash64": "e2952b552a17f8cc"
+      },
+      "BUS-UCLM@HUBL_020": {
+        "sha256": "890589e705a79b3ac9393f23caeeca012fb6ddd1e6095849928ca1939a3f17ee",
+        "phash64": "c39522d52ab3f9c8"
+      },
+      "BUS-UCLM@KIFO_003": {
+        "sha256": "3547058372cf6b9dbb75eed520abd2266863b8bec7402df9aa420bd48abfbcb3",
+        "phash64": "a8955ad4a9e9a6e4"
+      },
+      "BUS-UCLM@KIFO_004": {
+        "sha256": "a1d69422e9fdfdb4d67d0e642f98700dcd59e3192df3ee96b82c17362bc761ea",
+        "phash64": "e615aae4bb9980ea"
+      },
+      "BUS-UCLM@KIFO_005": {
+        "sha256": "7a24a18aa1700db57eab6c358fe2283f00399755e22f227ad7e03e8279f3dead",
+        "phash64": "a895565169d5a2ee"
+      },
+      "BUS-UCLM@KIFO_006": {
+        "sha256": "ee2aab49a2c3bfdd9f3d455ae477035dd84624e4ddca7f1c0baf1f1f7018a4e3",
+        "phash64": "e897c25e29e9ed80"
+      },
+      "BUS-UCLM@KIFO_007": {
+        "sha256": "da3dcc61b4d18d848df15ff3e3f8725a3a28c1cbafca78bf60dac672743addf5",
+        "phash64": "a0974ad876a1a78f"
+      },
+      "BUS-UCLM@KIFO_008": {
+        "sha256": "93dae86b379b4f369d7fb97c8a732d20b196605ee2cacffa13f4a2825ecd54b3",
+        "phash64": "e9955e5300eda9e1"
+      },
+      "BUS-UCLM@KIFO_009": {
+        "sha256": "210fd29bd63610b779f98c87b310abd0f9ff61f867b22140f10e98fc3393dad5",
+        "phash64": "e99eda5102ed21e3"
+      },
+      "BUS-UCLM@LOTI_001": {
+        "sha256": "17b44ad54338bd744d3c85969cf63b6ebd7b9375a15485b1f73dd3e6d051633b",
+        "phash64": "e2d10ad46a95f3c6"
+      },
+      "BUS-UCLM@LOTI_002": {
+        "sha256": "0f59f9453b69522b2f84d80fb9644bbc204efdc93e832f7669c9f1ae0de25a25",
+        "phash64": "e9940a1d66b5eb83"
+      },
+      "BUS-UCLM@LOTI_003": {
+        "sha256": "6bbe23c03b415042af2d478ed81822cf5ac0b3e6a17059e68daa2666ea677e59",
+        "phash64": "e1d50a156ff4a9a8"
+      },
+      "BUS-UCLM@LOTI_006": {
+        "sha256": "2a2892524cb4cc8299d2daed7d9ed1a9b6b4aae2652b4a47fa82a3fea522a1e9",
+        "phash64": "f5958a5521f6d2e0"
+      },
+      "BUS-UCLM@LOTI_007": {
+        "sha256": "45f9f6d786679e23e9412d19c1b869188a18a7f758c0e9eb2d191592eeac5b08",
+        "phash64": "f5958a4e88dd25e1"
+      },
+      "BUS-UCLM@LOTI_008": {
+        "sha256": "42c85f19e12f97d3be9a86f3d5ed78449332a4b765fa704bbdb260fdcab10085",
+        "phash64": "e5958a4e88dd27c3"
+      },
+      "BUS-UCLM@MENE_000": {
+        "sha256": "28bc40855601a245cbcfb50c0abbc153dcfec5e3063db18d237f5f8eaddd45fe",
+        "phash64": "c0b462d8bbcd9da4"
+      },
+      "BUS-UCLM@MENE_001": {
+        "sha256": "5db89b5febc202af1e7539463abb03c5892bafb6144206a28c457722692dd288",
+        "phash64": "c0d6b9c56b899ab4"
+      },
+      "BUS-UCLM@MENE_002": {
+        "sha256": "40ae2eb86474f1d07e47ad54391a693203848ae13e2e2eea6526ba7875d8fe41",
+        "phash64": "c0b7eadd2cc5b484"
+      },
+      "BUS-UCLM@MENE_003": {
+        "sha256": "0b43bb02bd052277912a5a455c8026d42e13dbc220ee52e28d3062c50c6d64f9",
+        "phash64": "a1d52ac52e46def0"
+      },
+      "BUS-UCLM@MENE_004": {
+        "sha256": "86d61f3725d1071964e58c1094b90bae533c94cb3607c682dc75c3c6fcabf71c",
+        "phash64": "c0b73ac199d5969c"
+      },
+      "BUS-UCLM@MENE_005": {
+        "sha256": "916ca923e199a01ccfc125a37bc20f25e5df41d957990ba15f3f3f6064f40a72",
+        "phash64": "c0b73ac199d5969c"
+      },
+      "BUS-UCLM@MENE_017": {
+        "sha256": "9f1acadcc960c38875e761aa6cc377b7196fbacbdb77bce5ef2c39d15e151a45",
+        "phash64": "80c53e5c6a3767e1"
+      },
+      "BUS-UCLM@MENE_018": {
+        "sha256": "d0504574da0108155818c8b7fdf558a8381e9b93d9cb0b0d77b3e4f79855b648",
+        "phash64": "c0b562d83bcd9da4"
+      },
+      "BUS-UCLM@NIRO_000": {
+        "sha256": "d84a851a14a2287780b6001442640febaac84fd17fa035921a9eb1b8512ad68b",
+        "phash64": "bdd468d1b6e4a898"
+      },
+      "BUS-UCLM@ORPE_001": {
+        "sha256": "abaa17f46f82a669d7b313c42115284aea885fcda79ad9f6e6aeed02b63c2836",
+        "phash64": "c8752ad02a85df9b"
+      },
+      "BUS-UCLM@ORPE_011": {
+        "sha256": "71c905888445649d3a40a3e697e9423900889ce5ad8ed59b57ba3faa2b552c6d",
+        "phash64": "a5d52a73c6a6889d"
+      },
+      "BUS-UCLM@ORPE_014": {
+        "sha256": "d918dd888341744fdcb12c5d227c484d5474def767ecfdbbb69709fff0852972",
+        "phash64": "e6952a57065458fb"
+      },
+      "BUS-UCLM@ORPE_015": {
+        "sha256": "a5ecd4d796d415bcf37a835baf81d0510e212d12559ef903f45e68fc1f8403a6",
+        "phash64": "c2d52965265478df"
+      },
+      "BUS-UCLM@ORPE_017": {
+        "sha256": "82c77b70fe8d40207f0d6dc207bd4a020051623b5be2658007723c33d5230b10",
+        "phash64": "92d46a732b3432bd"
+      },
+      "BUS-UCLM@ORPE_019": {
+        "sha256": "17550be4f06c16044548b37998434fb36b8b9ae95c0ce9cc20503e3dbc56e371",
+        "phash64": "e4cc1a75b6d68299"
+      },
+      "BUS-UCLM@ORPE_020": {
+        "sha256": "7072303f483a82ee28736c740567425ceeb2b6d494151d16f02e5d170da3f046",
+        "phash64": "e6cd1a75ea928299"
+      },
+      "BUS-UCLM@ORPE_021": {
+        "sha256": "737d9ba886d3f8b55d9c85c802806c880f3b6efdd0b1102f3b03a17640702b07",
+        "phash64": "e6d50875ea56029f"
+      },
+      "BUS-UCLM@ORPE_022": {
+        "sha256": "b41609e62091491a246b16314f4f3f923ec49e8068c2dfd258a2a19c9bb30b8e",
+        "phash64": "fe812a55d297e88c"
+      },
+      "BUS-UCLM@ORPE_023": {
+        "sha256": "85a87969335e4bd3327863b47ae38e88dc66ec6de8acd98ae6a02e525dd2357c",
+        "phash64": "f2852e55d293ab8c"
+      },
+      "BUS-UCLM@OSCU_012": {
+        "sha256": "62be680bdb8cb4e4c642f6f018b0968e9662450585440a46681d2243c1cc0da1",
+        "phash64": "a3e53c961ad9c991"
+      },
+      "BUS-UCLM@OSCU_013": {
+        "sha256": "d286445c1a0a33f3855796c0c23fb2cbb7c024f729007d01f0d5c9adec72ea52",
+        "phash64": "abd5269419d9cab2"
+      },
+      "BUS-UCLM@OSCU_014": {
+        "sha256": "b9ca068d4dfc6d222adb363aae27608d20e25feafed19ca882da96e9d2ba65b8",
+        "phash64": "a1d632959cd9c85e"
+      },
+      "BUS-UCLM@OSCU_015": {
+        "sha256": "e178c6ec692502b0020843fae1ce79411a4d8a1313623339f86b6a31ec1783a8",
+        "phash64": "a8f576949899c8d5"
+      },
+      "BUS-UCLM@OSCU_016": {
+        "sha256": "879d6aadf28885ecb5e93214467b3e0636f55824f672251d2c6b0deaef8b066c",
+        "phash64": "86cd29b53296d2b6"
+      },
+      "BUS-UCLM@OSCU_017": {
+        "sha256": "d0a56bcdc93c9c8bd9a51047b81e182586e52c56b68d0b972e0986f4a01e2483",
+        "phash64": "a9f5269598d9c913"
+      },
+      "BUS-UCLM@OSCU_019": {
+        "sha256": "5e3e13f4b9578b353fcced650d604205709f5758c93f8a38ee98faddbdaadc93",
+        "phash64": "aa65e6961a99c89b"
+      },
+      "BUS-UCLM@OSCU_020": {
+        "sha256": "9781df507837d11db8efc9170b3649f193ad3da7505960be1d66ae23b371cbcc",
+        "phash64": "83e5a8d53a98cad3"
+      },
+      "BUS-UCLM@OSCU_021": {
+        "sha256": "9869eb93fab286a4bc457c5ecbea6e3ff82fc648c155493b3d267486fa78fbdb",
+        "phash64": "dbe5a6960a99d981"
+      },
+      "BUS-UCLM@OSCU_022": {
+        "sha256": "975493b4ca156ad89a06ca13e5522e38c5a31438233afd72ed6421fa1f713d37",
+        "phash64": "c2e528b41a9b9bd5"
+      },
+      "BUS-UCLM@OSCU_023": {
+        "sha256": "0837bad0df183d31ca2bd01a0b4901162601ab2b812c8e0d84db9aa211347042",
+        "phash64": "a2cf6ca59a9392b4"
+      },
+      "BUS-UCLM@PAGY_001": {
+        "sha256": "7160ccbd561967a0ad1557c9ec1ed0e9f6f78dbe9361cdce9223cc000b022e4e",
+        "phash64": "e04f8cf583c78caa"
+      },
+      "BUS-UCLM@PAGY_003": {
+        "sha256": "f4b0e2d45fc5d911a56ad7eb37644e4de771c70d60dce4daa20256e1aa7c826f",
+        "phash64": "e0c38cedc8a5ea9a"
+      },
+      "BUS-UCLM@PAGY_004": {
+        "sha256": "9e4f87d0944ec4e927df97931d5ef41c3bc1e5f0718221c45f5e790e6cbc99e7",
+        "phash64": "e2679a91aafde480"
+      },
+      "BUS-UCLM@PAGY_011": {
+        "sha256": "6525afb72205b05bea071b022da1247f55eedd27ea40c09cb0c475dbcd104e48",
+        "phash64": "e1999ed48ca487da"
+      },
+      "BUS-UCLM@PLBA_001": {
+        "sha256": "8fb489df04cdb7fb1b1aa841dc30ac2c46198cc9f6cde6c0f4cdd834ab326af4",
+        "phash64": "8ee58e1061d5de8b"
+      },
+      "BUS-UCLM@PLBA_002": {
+        "sha256": "3b21ec50f623bd7cb5bbe1262638dd270d92855f2703640c7cd387710484fb63",
+        "phash64": "82b5efc1c0943caf"
+      },
+      "BUS-UCLM@PLBA_003": {
+        "sha256": "8b6ee3945b823b3c9243aaa8c976842c671d12175044b1be51448141c9ec98f6",
+        "phash64": "c895e2443a711fdb"
+      },
+      "BUS-UCLM@PLBA_008": {
+        "sha256": "780774638fc8079495a8f9404d539cd69ab45d0317ec30a257b7687d5deb5462",
+        "phash64": "a0d52a3c5ad5caab"
+      },
+      "BUS-UCLM@PLBA_009": {
+        "sha256": "8ad6241d94efe3a7972f98b7124a3ed98527a78ab88a59a323188fab8966a16d",
+        "phash64": "8037e8cd3bb29cd1"
+      },
+      "BUS-UCLM@PLBA_010": {
+        "sha256": "9554891223e63950d12aee55d5efb1b8a421a94ab738834cdfa4c68a108bfe80",
+        "phash64": "e8dd3a5540c5ccce"
+      },
+      "BUS-UCLM@PLBA_013": {
+        "sha256": "cec69d86bacbdffed6f690d21667f4a760752fc311eea2a76426d5bd9da1f42e",
+        "phash64": "a8953a719a3cacad"
+      },
+      "BUS-UCLM@PLBA_014": {
+        "sha256": "f0e6cdc502850f2ecec37ca98c7c42eb32711154a8aff028c6398d720d3ef6ed",
+        "phash64": "a9b526754a996ec8"
+      },
+      "BUS-UCLM@PLBA_018": {
+        "sha256": "76d2641fee6f9c6cb2590348fcb370ef680ad19e46c3d76b772a3bb7735e3ec0",
+        "phash64": "e110e0f51adca4ef"
+      },
+      "BUS-UCLM@PLBA_019": {
+        "sha256": "8b98c452aeeb1c448ac5a3d664891447519ef93049e6600d3f6d8be4ab8180e1",
+        "phash64": "d2e51a650994e3db"
+      },
+      "BUS-UCLM@PLBA_024": {
+        "sha256": "1f0718b94fff4e1f189eebcce5ad37d0665ebac49691c613a5f4efc33f02286c",
+        "phash64": "8165ca592ea5e7d2"
+      },
+      "BUS-UCLM@POFR_011": {
+        "sha256": "d71986f517b6d7892cbffc4f3c43dd7d8dc04d1815f0e80ead6400721bedcece",
+        "phash64": "e3d50ab50c36fa91"
+      },
+      "BUS-UCLM@POFR_012": {
+        "sha256": "471c636352e4052913ce2d2224a21233172d8e45376d49079bd0858e7c7a7ce1",
+        "phash64": "e2d548fd36c6b091"
+      },
+      "BUS-UCLM@POFR_013": {
+        "sha256": "0b1ec96160927e66f4bf641e5807ad695ed058f80319488748d0bf06d98044ac",
+        "phash64": "e7d108bd2ae4f289"
+      },
+      "BUS-UCLM@POFR_017": {
+        "sha256": "b56cfb5a7a149bac7be325a9ddcf782beb18cd9a6cb7a462bc0ca365eda51bc0",
+        "phash64": "fad50ba612b0b9d8"
+      },
+      "BUS-UCLM@POFR_022": {
+        "sha256": "bbfdfb5b58140242478cdf3728fe03ab59cd921292f38f2e2d53b2e6eb53a648",
+        "phash64": "eb950ac53a9d9ca4"
+      },
+      "BUS-UCLM@RARE_000": {
+        "sha256": "ea75cbea6892dc4f97ca1da514984d4888b0a96b568f45dfeb441f2112dacb30",
+        "phash64": "bc36c049cffca48c"
+      },
+      "BUS-UCLM@RARE_001": {
+        "sha256": "41941d68ac83b8056f178d956c8cded3ef2ab44ff9edf18eed55722e08f2a2b2",
+        "phash64": "a07462db1bddd4e0"
+      },
+      "BUS-UCLM@RARE_002": {
+        "sha256": "271494d7a38ac1e95de8d62f4bee2a11df9620571e658b46cbaea7420ab4ce21",
+        "phash64": "a07462db1bddd4e0"
+      },
+      "BUS-UCLM@RARE_003": {
+        "sha256": "d33c7b58e4bb81db94759a08f0ea717d8ea52ddb878e1697ae2c2a94c2ee56d4",
+        "phash64": "b16462db5bdcc4e0"
+      },
+      "BUS-UCLM@RARE_004": {
+        "sha256": "33cf69a7f60d13e6a371417fd40f3c1f52858ec5669febfb88f722c87db43047",
+        "phash64": "b16462db1bdce4e0"
+      },
+      "BUS-UCLM@SECH_008": {
+        "sha256": "e9d69fd8e9222675ef49c2d4b3132d6d6fd7dda029764fd31a59d9ba13ce247c",
+        "phash64": "e1054add89dcc65e"
+      },
+      "BUS-UCLM@SECH_009": {
+        "sha256": "82d4d4b472ea11eb2656a975abafbd07c4305876fc85d1e465ea3cc40d6a1bd9",
+        "phash64": "e105cad98bdcc64e"
+      },
+      "BUS-UCLM@SECH_010": {
+        "sha256": "778fcbe3557ca4be471eb26f66b5642c2a52156f1c702755c35ef999687c0c22",
+        "phash64": "e2258cdc90d1ebc7"
+      },
+      "BUS-UCLM@SECH_011": {
+        "sha256": "7eb63a4f48701dc826204592eb043577375f89c3379fcc03078f81b87344efc9",
+        "phash64": "ea25a6d4929acdb4"
+      },
+      "BUS-UCLM@SECH_012": {
+        "sha256": "d7debabd93eb00992640c81f099161ca05a81869d2169f744ca2237c19376744",
+        "phash64": "b145aeb473f0e06a"
+      },
+      "BUS-UCLM@SHST_005": {
+        "sha256": "26faea81db314b58a7449ae95fca4a5b32da978869c199608ffabf28b6fa3187",
+        "phash64": "b052cf4c69dc6c8b"
+      },
+      "BUS-UCLM@SHST_006": {
+        "sha256": "2fd46de4fcebb155265cc182fea857f3c5c04d83ea817f6837c894c097b81b47",
+        "phash64": "9050cecf3347a4f6"
+      },
+      "BUS-UCLM@SHST_008": {
+        "sha256": "5497cc094bdf04901208fcc8f5e0d76ad35bca25cfdfe09bfc3df1a84760328b",
+        "phash64": "a5458c9e61f1fac8"
+      },
+      "BUS-UCLM@SHST_009": {
+        "sha256": "ed2d65cde0cdcef5fe3df9442cae228b16aa2ed82ef394ccd2606d45077edfa2",
+        "phash64": "a454ce8b5afd5898"
+      },
+      "BUS-UCLM@SHST_011": {
+        "sha256": "87bf3ebfcda96d409e4c28246eeef09dcda063aaf8e3de603bae3a3d481b051c",
+        "phash64": "f8950a9123e6dcf8"
+      },
+      "BUS-UCLM@SIBA_000": {
+        "sha256": "240dfa737cc81c4077ebd741f6a9558efddd399762a0324cf0dd2aecad7b691f",
+        "phash64": "f3882cf18e9de1a2"
+      },
+      "BUS-UCLM@SIBA_001": {
+        "sha256": "90498ad87d8a9fb5cf4bc291dd3457c464c1177983c4f047f0bf2248f522c84d",
+        "phash64": "f2d521e088b9e7c6"
+      },
+      "BUS-UCLM@SIBA_002": {
+        "sha256": "b53a77dc9a30bbdac70e785e4b73bfb250282338dced708a3fa5caf5daee72cd",
+        "phash64": "e39828c38e9deba2"
+      },
+      "BUS-UCLM@SIBA_003": {
+        "sha256": "f3d813e43b7ae94a7ef6cdb8220ec959b6014c983f3785dc0b7f2d52dd0169c0",
+        "phash64": "f5942a65e69c831b"
+      },
+      "BUS-UCLM@SIBA_004": {
+        "sha256": "a8e40b58fcb8629c0270ac0eb76aee2ce03524377ec7fcd170447a1da92f0661",
+        "phash64": "e28d28c38e9de3e2"
+      },
+      "BUS-UCLM@SIBA_005": {
+        "sha256": "37ff9230b49d2f8421666583f6b93d8766f45d07fc73d3a980639db32f4714eb",
+        "phash64": "f4d52a20e29ce91f"
+      },
+      "BUS-UCLM@SIBA_006": {
+        "sha256": "94d906ef446297c01ae4949c828a543f14a96830e65f4755200b662e8f4dbf73",
+        "phash64": "f695aa00e69ce19e"
+      },
+      "BUS-UCLM@SIBA_007": {
+        "sha256": "6d8562ea189b479184015cd02a6c7a3519108928dd5c6ca1d28501aca6a99c78",
+        "phash64": "f596aa05e294e98b"
+      },
+      "BUS-UCLM@SIBA_008": {
+        "sha256": "a4049be5a9ce6b16df37a0c7e38788cf34e21bdc29ec7b08609fccaaa5b80ea6",
+        "phash64": "f596aa05e294e98b"
+      },
+      "BUS-UCLM@STSP_001": {
+        "sha256": "456926f0956f6ce4d0c3f9e873af4747ba22b8eac6a16898265e07855b781842",
+        "phash64": "eaf606859bd37070"
+      },
+      "BUS-UCLM@STSP_002": {
+        "sha256": "6aae3fca1e5219be0e89a5b134a186169f5b0a51facda5027c2120edc43dda8e",
+        "phash64": "eae60cc5999b7870"
+      },
+      "BUS-UCLM@STSP_003": {
+        "sha256": "423838a5d6abbac130306c8d54a5b20557ef8c932250e30cb8e55c7a78c0c07f",
+        "phash64": "b8f8f695091599b8"
+      },
+      "BUS-UCLM@STSP_004": {
+        "sha256": "b3089daebe0e1d4b1762b60f94b5ed38a058f879e19f4383568c530c598b1764",
+        "phash64": "b8f8e795091599b8"
+      },
+      "BUS-UCLM@STSP_018": {
+        "sha256": "492afa80cd3eed26b8c29cdb5fbf95fe671e347707258c78575e5b48eab1511d",
+        "phash64": "a9f5a2d24ab59970"
+      },
+      "BUS-UCLM@STSP_019": {
+        "sha256": "c37f420d2d47579d23285687be2c1d6f64d398da12a03c6b4b630b5d6a5a4075",
+        "phash64": "adf5b2924ab1b921"
+      },
+      "BUS-UCLM@STSP_020": {
+        "sha256": "ace1b941869519606712d1736dc1de4d138f7a0f08a929d3b6513a6c5b57a678",
+        "phash64": "adf5b2924ab1b921"
+      },
+      "BUS-UCLM@STSP_026": {
+        "sha256": "def51736b9b000446eb4f83867bbce9ead3094e18de19fec5c5949fc61b1f1fd",
+        "phash64": "edb522c53114e8fc"
+      },
+      "BUS-UCLM@TOCI_003": {
+        "sha256": "2c5f14a034053cb76faaccc55540010afd3a136d4672853f930df491f72f5585",
+        "phash64": "fad12e158cc8d2da"
+      },
+      "BUS-UCLM@TOCI_005": {
+        "sha256": "bc0b3f4b6a0b15b4fb6877dd271790aa4940ef7706ff255e6a526022f6a09fba",
+        "phash64": "ead52e144a91bd8d"
+      },
+      "BUS-UCLM@TOCI_008": {
+        "sha256": "45b25e062cadf2ba22be5eb57170d1e00cd418d9175b5109f76b6e8af7828ec8",
+        "phash64": "ea952e45a2dec9e0"
+      },
+      "BUS-UCLM@TOCI_012": {
+        "sha256": "898c5c37cba357a172ecf138e82d9884029c3b572b1780cc0014ecbdbdadff09",
+        "phash64": "e4b23a15abc0f1b5"
+      },
+      "BUS-UCLM@TOCI_013": {
+        "sha256": "da81a8185e341c872b243cb01070d41ad8a60391a83f56544c508ffd123eb466",
+        "phash64": "e5b23215abc0f1b5"
+      },
+      "BUS-UCLM@TOCI_020": {
+        "sha256": "a8fd483b01c27aac00282693f7c87d9ea1644f783836ef71321ddc8e70d7192a",
+        "phash64": "a0d54b1526fda8ea"
+      },
+      "BUS-UCLM@TOCI_021": {
+        "sha256": "daf8678821bcf90b76acc83a84ce813df7cc86f549424be6c53fba948265677c",
+        "phash64": "f0954b1522fca8eb"
+      },
+      "BUS-UCLM@TOCI_022": {
+        "sha256": "5276922fcf3ef25358174022a81b1aa45baa08abeee643f7e3287f66f31fe939",
+        "phash64": "e8951a7f4ac1b8e1"
+      },
+      "BUS-UCLM@TOCI_023": {
+        "sha256": "dc9b3d1b2809ab7bef477786a7dc686448d6ff3afb6061ab0e2dbb834b6d1c85",
+        "phash64": "e2950257eae12be9"
+      },
+      "BUS-UCLM@TOCI_024": {
+        "sha256": "3527323c63c81e8c07606a0a40b974fc3548020cfb41ff910d49a4bf626a22e8",
+        "phash64": "e2b10874aec1fb69"
+      },
+      "BUS-UCLM@TOCI_031": {
+        "sha256": "8cd9ec778f7e254d2284e604aeccf97394c86c0f7db2b0bdab1956dc4be13a77",
+        "phash64": "e2f72e1501c1e2fc"
+      },
+      "BUS-UCLM@UNCU_002": {
+        "sha256": "f676b45f42ef9da95ac4444d99273664f93808782b4ca8d0a71c112e9088fdbc",
+        "phash64": "a0956c4cb3f3a6cc"
+      },
+      "BUS-UCLM@UNCU_003": {
+        "sha256": "b47b5301986e4ac00b1c57a48343b9bc7fa1e21a555b5ae0a95a406b6a1acef5",
+        "phash64": "a8916c4db3c3aec9"
+      },
+      "BUS-UCLM@UNCU_004": {
+        "sha256": "38cc4c0d75be8fac5a2ec7450c623d87c2f8a435e58b227316c5493b0534b1c6",
+        "phash64": "a013f84fa3f1b68c"
+      },
+      "BUS-UCLM@UNCU_005": {
+        "sha256": "ad0d4d3aee9a6785d007c3588ea8a48847e498ff13a100a144d04ff9194f29a8",
+        "phash64": "a4f11ac3ac869f99"
+      },
+      "BUS-UCLM@UNCU_006": {
+        "sha256": "3febd311d2d1bb209a580c30a022fde7f791a4cdd873478181564240a85d531b",
+        "phash64": "a1dc2ee4a087fbc8"
+      },
+      "BUS-UCLM@VITR_001": {
+        "sha256": "ba1fa0171145c4066daf0644f082ca7a5caa6a1113a112c5e327909f5d558d91",
+        "phash64": "c0d12be5a494f39b"
+      },
+      "BUS-UCLM@VITR_003": {
+        "sha256": "8f38d04765b34577d0a341c79f286ad22daf3fea5f81cdd02cc55047f72e8ab4",
+        "phash64": "d2d52b97aad0b984"
+      },
+      "BUS-UCLM@VITR_004": {
+        "sha256": "73ab356b35ee03edcb4a511144ecb09c22bb6aed955a2f1d181efe87661c7a8c",
+        "phash64": "d2d52b95aad2b984"
+      },
+      "BUS-UCLM@VITR_005": {
+        "sha256": "5ace86c75b86c07fb74153e5edb816ba44e0435d3e9dda3791e85211997d7643",
+        "phash64": "80d57ad1ab87e694"
+      },
+      "BUS-UCLM@VITR_009": {
+        "sha256": "6ec5d4eccf1b2776a16b3afedcfccf671f3f05938b7f814a6cc73e32fa8beb23",
+        "phash64": "c3f52a15a8cce8e3"
+      },
+      "BUS-UCLM@VITR_010": {
+        "sha256": "c5dadf1a7703c5dc2594594e34058894686aff6153c7fc80f27f5117d8756f9e",
+        "phash64": "84f56a1daac4f0e6"
+      },
+      "BUS-UCLM@VITR_011": {
+        "sha256": "c03920ba28a4cd54a2c7de6de524eb3ec54c0518ba31bbd3c5c7c4d5477f8bf0",
+        "phash64": "ea459335caa0ec9b"
+      },
+      "BUS-UCLM@VITR_012": {
+        "sha256": "eee9ef7826f21559957b0a1d425287f032bd332bc0da462549fa233a0903ae54",
+        "phash64": "a8451617eaa3ed9a"
+      },
+      "BUS-UCLM@VITR_028": {
+        "sha256": "9cbd4dc0c10b71f67776b0ec8f3afec64dc2e18d3e5c300859dfa036ab5b46d3",
+        "phash64": "90d52a5628f7f3e0"
+      }
+    }
+  },
+  "conditions": {
+    "sample_geometry": true,
+    "files_and_masks": true,
+    "no_exact_overlap": true,
+    "no_perceptual_overlap": true,
+    "patient_cluster_manifestable": true
+  },
+  "verdict": "GO",
+  "manifest": {
+    "version": "token_external_candidate_v1",
+    "frozen": "2026-09-29",
+    "path": "manifests/token_external_candidate_v1/bus_uclm.csv",
+    "sha256": "127bfa224ee7893e4e13d3c534e4254ec53d9971bde672e699f8c7e33ae2ab54",
+    "rows": 264,
+    "patients": 36,
+    "label_counts": {
+      "0": 174,
+      "1": 90
+    },
+    "mixed_label_patients": 5
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "version": "token_reliability_v1",
+  "frozen": "2026-09-29",
+  "selection": "sorted intersection of completed DINOv2 and Qwen mean-token eligible cases",
+  "cases": 237,
+  "label_counts": {
+    "0": 149,
+    "1": 88
+  },
+  "manifest": "manifests/token_reliability_v1/common_cases.jsonl",
+  "manifest_sha256": "38cb1ec920814352f77d678ffe84101577492a272e236ed1efbff2e7f323e468",
+  "sources": {
+    "dino": {
+      "path": "outputs/dino_token_gate/results.json",
+      "sha256": "60d112e1d95d3ec982168b708a8f7c9fbfa94938c2b954c9806eb956e6c32404",
+      "eligible_cases": 239
+    },
+    "qwen": {
+      "path": "outputs/qwen_token_replication/results.json",
+      "sha256": "eaccf91a29801a7a6cf0ce4f402fe66beb9763bef4a27e7f7ca9c9311fe416f3",
+      "eligible_cases": 237
+    }
+  }
+}

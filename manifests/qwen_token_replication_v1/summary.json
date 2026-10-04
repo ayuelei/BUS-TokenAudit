@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "selection": {
+    "train": "balanced_limit(source, 512, seed=42)",
+    "validation": "balanced_limit(source, 128, seed=43)"
+  },
+  "train": {
+    "images": 512,
+    "patients": 440,
+    "class_counts": {
+      "benign": 256,
+      "malignant": 256
+    },
+    "sha256": "88fb08be5671fc1d7773003690be73ae1112352974993a9562b45c1ef027cf8d",
+    "path": "manifests/qwen_token_replication_v1/train_seed42_fixed.csv"
+  },
+  "validation": {
+    "images": 128,
+    "patients": 97,
+    "class_counts": {
+      "benign": 64,
+      "malignant": 64
+    },
+    "sha256": "4323c1c977205577ac6769ce434120ae6eecf7c3fca68f05c892dea3277cdcf4",
+    "path": "manifests/qwen_token_replication_v1/validation_seed42_fixed.csv"
+  },
+  "patient_overlap": 0,
+  "train_source": "manifests/buscot_lora_v1/train.csv",
+  "validation_source": "manifests/buscot_lora_v1/val.csv"
+}

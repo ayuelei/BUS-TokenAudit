@@ -1,0 +1,9 @@
+# CPU/offline geometry, statistics, tests and figure generation.
+numpy==2.2.6
+pandas==2.2.3
+scikit-learn==1.5.2
+scipy==1.14.1
+Pillow==10.4.0
+opencv-python-headless==4.13.0.90
+matplotlib==3.9.2
+pytest>=8,<10

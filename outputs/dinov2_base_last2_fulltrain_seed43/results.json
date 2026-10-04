@@ -1,0 +1,3042 @@
+{
+  "model": "facebook/dinov2-base",
+  "design": "pretrained visual encoder fine-tuned on the same balanced 512-image BUS-CoT pilot; epoch selected on the same 128-image validation subset; final paired evaluation on all 394 patient-disjoint validation images",
+  "train_images": 3636,
+  "selection_val_images": 128,
+  "full_val_images": 394,
+  "train_patients": 1837,
+  "full_val_patients": 206,
+  "patient_overlap": 0,
+  "parameters": 86583554,
+  "trainable_parameters": 14183426,
+  "elapsed_seconds": 93.29,
+  "peak_cuda_gb": 0.9728784561157227,
+  "best_selection_epoch": {
+    "epoch": 9,
+    "train_loss": 0.2263944855715969,
+    "backbone_learning_rate": 2.2386788418308674e-06,
+    "head_learning_rate": 0.00013432073050985205,
+    "selection_val": {
+      "accuracy": 0.7265625,
+      "balanced_accuracy": 0.7265625,
+      "auroc": 0.7955322265625,
+      "predicted_malignant_rate": 0.4609375,
+      "brier": 0.20179238556331103,
+      "loss": 0.6581347230821848,
+      "n": 128
+    }
+  },
+  "full_val": {
+    "accuracy": 0.7258883248730964,
+    "balanced_accuracy": 0.7246802805280528,
+    "auroc": 0.7988345709570958,
+    "predicted_malignant_rate": 0.4467005076142132,
+    "brier": 0.20462891352655516,
+    "loss": 0.6767397740770718,
+    "n": 394
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6056005914415857,
+      "backbone_learning_rate": 5e-06,
+      "head_learning_rate": 0.0003,
+      "selection_val": {
+        "accuracy": 0.640625,
+        "balanced_accuracy": 0.640625,
+        "auroc": 0.7215576171875,
+        "predicted_malignant_rate": 0.5625,
+        "brier": 0.21744929208555697,
+        "loss": 0.6249337121844292,
+        "n": 128
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5415411490221621,
+      "backbone_learning_rate": 4.9453690018345144e-06,
+      "head_learning_rate": 0.0002967221401100708,
+      "selection_val": {
+        "accuracy": 0.6953125,
+        "balanced_accuracy": 0.6953125,
+        "auroc": 0.75732421875,
+        "predicted_malignant_rate": 0.4453125,
+        "brier": 0.20418915714869007,
+        "loss": 0.60173349827528,
+        "n": 128
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.4658909794127587,
+      "backbone_learning_rate": 4.783863644106502e-06,
+      "head_learning_rate": 0.0002870318186463901,
+      "selection_val": {
+        "accuracy": 0.6640625,
+        "balanced_accuracy": 0.6640625,
+        "auroc": 0.75634765625,
+        "predicted_malignant_rate": 0.4296875,
+        "brier": 0.21556514855536882,
+        "loss": 0.6331199966371059,
+        "n": 128
+      }
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.4281911968988161,
+      "backbone_learning_rate": 4.522542485937369e-06,
+      "head_learning_rate": 0.0002713525491562421,
+      "selection_val": {
+        "accuracy": 0.6875,
+        "balanced_accuracy": 0.6875,
+        "auroc": 0.7626953125,
+        "predicted_malignant_rate": 0.296875,
+        "brier": 0.22984656393998865,
+        "loss": 0.6955452896654606,
+        "n": 128
+      }
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.3780157014284984,
+      "backbone_learning_rate": 4.172826515897146e-06,
+      "head_learning_rate": 0.00025036959095382875,
+      "selection_val": {
+        "accuracy": 0.6875,
+        "balanced_accuracy": 0.6875,
+        "auroc": 0.7696533203125,
+        "predicted_malignant_rate": 0.296875,
+        "brier": 0.2283482209075791,
+        "loss": 0.7083796784281731,
+        "n": 128
+      }
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.33863045078496334,
+      "backbone_learning_rate": 3.75e-06,
+      "head_learning_rate": 0.00022500000000000002,
+      "selection_val": {
+        "accuracy": 0.6953125,
+        "balanced_accuracy": 0.6953125,
+        "auroc": 0.779296875,
+        "predicted_malignant_rate": 0.4765625,
+        "brier": 0.20379706951775894,
+        "loss": 0.6130521930754185,
+        "n": 128
+      }
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.29519431575788524,
+      "backbone_learning_rate": 3.272542485937369e-06,
+      "head_learning_rate": 0.00019635254915624213,
+      "selection_val": {
+        "accuracy": 0.703125,
+        "balanced_accuracy": 0.703125,
+        "auroc": 0.7889404296875,
+        "predicted_malignant_rate": 0.4375,
+        "brier": 0.20961952568751896,
+        "loss": 0.650419557467103,
+        "n": 128
+      }
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.26981280350645775,
+      "backbone_learning_rate": 2.7613211581691343e-06,
+      "head_learning_rate": 0.00016567926949014806,
+      "selection_val": {
+        "accuracy": 0.7265625,
+        "balanced_accuracy": 0.7265625,
+        "auroc": 0.780029296875,
+        "predicted_malignant_rate": 0.3984375,
+        "brier": 0.2149269679126111,
+        "loss": 0.702486140653491,
+        "n": 128
+      }
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.2263944855715969,
+      "backbone_learning_rate": 2.2386788418308674e-06,
+      "head_learning_rate": 0.00013432073050985205,
+      "selection_val": {
+        "accuracy": 0.7265625,
+        "balanced_accuracy": 0.7265625,
+        "auroc": 0.7955322265625,
+        "predicted_malignant_rate": 0.4609375,
+        "brier": 0.20179238556331103,
+        "loss": 0.6581347230821848,
+        "n": 128
+      }
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.21351474100607062,
+      "backbone_learning_rate": 1.7274575140626322e-06,
+      "head_learning_rate": 0.00010364745084375793,
+      "selection_val": {
+        "accuracy": 0.703125,
+        "balanced_accuracy": 0.703125,
+        "auroc": 0.7933349609375,
+        "predicted_malignant_rate": 0.421875,
+        "brier": 0.2162224600862794,
+        "loss": 0.7168051283806562,
+        "n": 128
+      }
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.1792593600947668,
+      "backbone_learning_rate": 1.250000000000001e-06,
+      "head_learning_rate": 7.500000000000006e-05,
+      "selection_val": {
+        "accuracy": 0.7265625,
+        "balanced_accuracy": 0.7265625,
+        "auroc": 0.794677734375,
+        "predicted_malignant_rate": 0.3984375,
+        "brier": 0.21754028650780527,
+        "loss": 0.7439561206847429,
+        "n": 128
+      }
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.16545666137052448,
+      "backbone_learning_rate": 8.271734841028555e-07,
+      "head_learning_rate": 4.963040904617133e-05,
+      "selection_val": {
+        "accuracy": 0.6796875,
+        "balanced_accuracy": 0.6796875,
+        "auroc": 0.7841796875,
+        "predicted_malignant_rate": 0.4765625,
+        "brier": 0.22045253248902508,
+        "loss": 0.7207879070192575,
+        "n": 128
+      }
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.1563868802962917,
+      "backbone_learning_rate": 4.774575140626318e-07,
+      "head_learning_rate": 2.8647450843757904e-05,
+      "selection_val": {
+        "accuracy": 0.71875,
+        "balanced_accuracy": 0.71875,
+        "auroc": 0.78466796875,
+        "predicted_malignant_rate": 0.4375,
+        "brier": 0.22163823865310162,
+        "loss": 0.7551939729601145,
+        "n": 128
+      }
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.1498151616540679,
+      "backbone_learning_rate": 2.1613635589349762e-07,
+      "head_learning_rate": 1.2968181353609857e-05,
+      "selection_val": {
+        "accuracy": 0.6875,
+        "balanced_accuracy": 0.6875,
+        "auroc": 0.785888671875,
+        "predicted_malignant_rate": 0.5,
+        "brier": 0.22076716054366585,
+        "loss": 0.7379213403910398,
+        "n": 128
+      }
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.14785978802950075,
+      "backbone_learning_rate": 5.46309981654858e-08,
+      "head_learning_rate": 3.2778598899291478e-06,
+      "selection_val": {
+        "accuracy": 0.6953125,
+        "balanced_accuracy": 0.6953125,
+        "auroc": 0.78759765625,
+        "predicted_malignant_rate": 0.4765625,
+        "brier": 0.22015876883050237,
+        "loss": 0.7390822563320398,
+        "n": 128
+      }
+    }
+  ],
+  "predictions": [
+    {
+      "key": "trainval_000009@0.png",
+      "patient_id": "BUDIAT@000010",
+      "source_dataset": "BUDIAT",
+      "label": 0,
+      "probability_malignant": 0.01897803694009781
+    },
+    {
+      "key": "trainval_000023@0.png",
+      "patient_id": "BUDIAT@000024",
+      "source_dataset": "BUDIAT",
+      "label": 1,
+      "probability_malignant": 0.0030994152184575796
+    },
+    {
+      "key": "trainval_000032@0.png",
+      "patient_id": "BUDIAT@000033",
+      "source_dataset": "BUDIAT",
+      "label": 0,
+      "probability_malignant": 0.0028009270317852497
+    },
+    {
+      "key": "trainval_000062@0.png",
+      "patient_id": "BUDIAT@000063",
+      "source_dataset": "BUDIAT",
+      "label": 0,
+      "probability_malignant": 0.2970619201660156
+    },
+    {
+      "key": "trainval_000069@0.png",
+      "patient_id": "BUDIAT@000070",
+      "source_dataset": "BUDIAT",
+      "label": 0,
+      "probability_malignant": 0.004905405919998884
+    },
+    {
+      "key": "trainval_000072@0.png",
+      "patient_id": "BUDIAT@000073",
+      "source_dataset": "BUDIAT",
+      "label": 0,
+      "probability_malignant": 0.010902373120188713
+    },
+    {
+      "key": "trainval_000087@0.png",
+      "patient_id": "BUDIAT@000088",
+      "source_dataset": "BUDIAT",
+      "label": 0,
+      "probability_malignant": 0.034358687698841095
+    },
+    {
+      "key": "trainval_000088@0.png",
+      "patient_id": "BUDIAT@000089",
+      "source_dataset": "BUDIAT",
+      "label": 0,
+      "probability_malignant": 0.030444350093603134
+    },
+    {
+      "key": "trainval_000090@0.png",
+      "patient_id": "BUDIAT@000091",
+      "source_dataset": "BUDIAT",
+      "label": 0,
+      "probability_malignant": 0.018833130598068237
+    },
+    {
+      "key": "trainval_000137@0.png",
+      "patient_id": "BUDIAT@000138",
+      "source_dataset": "BUDIAT",
+      "label": 1,
+      "probability_malignant": 0.271348237991333
+    },
+    {
+      "key": "trainval_000138@0.png",
+      "patient_id": "BUDIAT@000139",
+      "source_dataset": "BUDIAT",
+      "label": 1,
+      "probability_malignant": 0.2798285186290741
+    },
+    {
+      "key": "trainval_000161@0.png",
+      "patient_id": "BUDIAT@000162",
+      "source_dataset": "BUDIAT",
+      "label": 1,
+      "probability_malignant": 0.9950562715530396
+    },
+    {
+      "key": "trainval_000198@0.png",
+      "patient_id": "BUSBRA@000189",
+      "source_dataset": "BUSBRA",
+      "label": 1,
+      "probability_malignant": 0.766992449760437
+    },
+    {
+      "key": "trainval_000199@0.png",
+      "patient_id": "BUSBRA@000189",
+      "source_dataset": "BUSBRA",
+      "label": 1,
+      "probability_malignant": 0.17441026866436005
+    },
+    {
+      "key": "trainval_000213@0.png",
+      "patient_id": "BUSBRA@000277",
+      "source_dataset": "BUSBRA",
+      "label": 1,
+      "probability_malignant": 0.10087861120700836
+    },
+    {
+      "key": "trainval_000220@0.png",
+      "patient_id": "BUSBRA@000333",
+      "source_dataset": "BUSBRA",
+      "label": 1,
+      "probability_malignant": 0.1766716092824936
+    },
+    {
+      "key": "trainval_000221@0.png",
+      "patient_id": "BUSBRA@000333",
+      "source_dataset": "BUSBRA",
+      "label": 1,
+      "probability_malignant": 0.8615382313728333
+    },
+    {
+      "key": "trainval_000227@0.png",
+      "patient_id": "BUSBRA@000377",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.0050211502239108086
+    },
+    {
+      "key": "trainval_000250@0.png",
+      "patient_id": "BUSBRA@000522",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.09947021305561066
+    },
+    {
+      "key": "trainval_000251@0.png",
+      "patient_id": "BUSBRA@000522",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.29746994376182556
+    },
+    {
+      "key": "trainval_000281@0.png",
+      "patient_id": "BUSBRA@000710",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.2925953269004822
+    },
+    {
+      "key": "trainval_000282@0.png",
+      "patient_id": "BUSBRA@000710",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.21337716281414032
+    },
+    {
+      "key": "trainval_000306@0.png",
+      "patient_id": "BUSBRA@000877",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.24077460169792175
+    },
+    {
+      "key": "trainval_000307@0.png",
+      "patient_id": "BUSBRA@000877",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.5640984773635864
+    },
+    {
+      "key": "trainval_000317@0.png",
+      "patient_id": "BUSBRA@000943",
+      "source_dataset": "BUSBRA",
+      "label": 1,
+      "probability_malignant": 0.6067315340042114
+    },
+    {
+      "key": "trainval_000333@0.png",
+      "patient_id": "BUSBRA@001054",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.5224458575248718
+    },
+    {
+      "key": "trainval_000334@0.png",
+      "patient_id": "BUSBRA@001054",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.13028542697429657
+    },
+    {
+      "key": "trainval_000380@0.png",
+      "patient_id": "BUSBRA@000096",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.5614252090454102
+    },
+    {
+      "key": "trainval_000391@0.png",
+      "patient_id": "BUSBRA@000104",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.13614831864833832
+    },
+    {
+      "key": "trainval_000392@0.png",
+      "patient_id": "BUSBRA@000104",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.1261378973722458
+    },
+    {
+      "key": "trainval_000395@0.png",
+      "patient_id": "BUSBRA@000106",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.01243165135383606
+    },
+    {
+      "key": "trainval_000396@0.png",
+      "patient_id": "BUSBRA@000106",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.0004655269149225205
+    },
+    {
+      "key": "trainval_000402@0.png",
+      "patient_id": "BUSBRA@000110",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.04115288704633713
+    },
+    {
+      "key": "trainval_000403@0.png",
+      "patient_id": "BUSBRA@000110",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.0001881420612335205
+    },
+    {
+      "key": "trainval_000456@0.png",
+      "patient_id": "BUSBRA@000140",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.6531268954277039
+    },
+    {
+      "key": "trainval_000457@0.png",
+      "patient_id": "BUSBRA@000140",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.4843800961971283
+    },
+    {
+      "key": "trainval_000480@0.png",
+      "patient_id": "BUSBRA@000153",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.2062537968158722
+    },
+    {
+      "key": "trainval_000481@0.png",
+      "patient_id": "BUSBRA@000153",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.061593152582645416
+    },
+    {
+      "key": "trainval_000525@0.png",
+      "patient_id": "BUSBRA@000181",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.0003199982747901231
+    },
+    {
+      "key": "trainval_000526@0.png",
+      "patient_id": "BUSBRA@000181",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.0030278353951871395
+    },
+    {
+      "key": "trainval_000563@0.png",
+      "patient_id": "BUSBRA@000202",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.005179713014513254
+    },
+    {
+      "key": "trainval_000564@0.png",
+      "patient_id": "BUSBRA@000202",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.09751924872398376
+    },
+    {
+      "key": "trainval_000564@1.png",
+      "patient_id": "BUSBRA@000202",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.07133200019598007
+    },
+    {
+      "key": "trainval_000592@0.png",
+      "patient_id": "BUSBRA@000218",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.011972644366323948
+    },
+    {
+      "key": "trainval_000593@0.png",
+      "patient_id": "BUSBRA@000218",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.004982269834727049
+    },
+    {
+      "key": "trainval_000598@0.png",
+      "patient_id": "BUSBRA@000221",
+      "source_dataset": "BUSBRA",
+      "label": 1,
+      "probability_malignant": 0.07396337389945984
+    },
+    {
+      "key": "trainval_000599@0.png",
+      "patient_id": "BUSBRA@000221",
+      "source_dataset": "BUSBRA",
+      "label": 1,
+      "probability_malignant": 0.048136770725250244
+    },
+    {
+      "key": "trainval_000624@0.png",
+      "patient_id": "BUSBRA@000236",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.0019192374311387539
+    },
+    {
+      "key": "trainval_000625@0.png",
+      "patient_id": "BUSBRA@000236",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.12410680949687958
+    },
+    {
+      "key": "trainval_000628@0.png",
+      "patient_id": "BUSBRA@000238",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.0017891592578962445
+    },
+    {
+      "key": "trainval_000629@0.png",
+      "patient_id": "BUSBRA@000238",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.14463144540786743
+    },
+    {
+      "key": "trainval_000655@0.png",
+      "patient_id": "BUSBRA@000253",
+      "source_dataset": "BUSBRA",
+      "label": 1,
+      "probability_malignant": 0.665410578250885
+    },
+    {
+      "key": "trainval_000656@0.png",
+      "patient_id": "BUSBRA@000253",
+      "source_dataset": "BUSBRA",
+      "label": 1,
+      "probability_malignant": 0.13660839200019836
+    },
+    {
+      "key": "trainval_000669@0.png",
+      "patient_id": "BUSBRA@000261",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.016657039523124695
+    },
+    {
+      "key": "trainval_000670@0.png",
+      "patient_id": "BUSBRA@000261",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.11596070975065231
+    },
+    {
+      "key": "trainval_000677@0.png",
+      "patient_id": "BUSBRA@000265",
+      "source_dataset": "BUSBRA",
+      "label": 1,
+      "probability_malignant": 0.0011160143185406923
+    },
+    {
+      "key": "trainval_000692@0.png",
+      "patient_id": "BUSBRA@000274",
+      "source_dataset": "BUSBRA",
+      "label": 1,
+      "probability_malignant": 0.0838903859257698
+    },
+    {
+      "key": "trainval_000693@0.png",
+      "patient_id": "BUSBRA@000274",
+      "source_dataset": "BUSBRA",
+      "label": 1,
+      "probability_malignant": 0.9455001950263977
+    },
+    {
+      "key": "trainval_000758@0.png",
+      "patient_id": "BUSBRA@000314",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.4359015226364136
+    },
+    {
+      "key": "trainval_000769@0.png",
+      "patient_id": "BUSBRA@000321",
+      "source_dataset": "BUSBRA",
+      "label": 1,
+      "probability_malignant": 0.2011847198009491
+    },
+    {
+      "key": "trainval_000770@0.png",
+      "patient_id": "BUSBRA@000321",
+      "source_dataset": "BUSBRA",
+      "label": 1,
+      "probability_malignant": 0.9804313778877258
+    },
+    {
+      "key": "trainval_001638@0.png",
+      "patient_id": "BUSBRA@000903",
+      "source_dataset": "BUSBRA",
+      "label": 1,
+      "probability_malignant": 0.2037075310945511
+    },
+    {
+      "key": "trainval_001639@0.png",
+      "patient_id": "BUSBRA@000903",
+      "source_dataset": "BUSBRA",
+      "label": 1,
+      "probability_malignant": 0.29421496391296387
+    },
+    {
+      "key": "trainval_001640@0.png",
+      "patient_id": "BUSBRA@000904",
+      "source_dataset": "BUSBRA",
+      "label": 1,
+      "probability_malignant": 0.06187598407268524
+    },
+    {
+      "key": "trainval_001686@0.png",
+      "patient_id": "BUSBRA@000930",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.08035746961832047
+    },
+    {
+      "key": "trainval_001695@0.png",
+      "patient_id": "BUSBRA@000936",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.1250653862953186
+    },
+    {
+      "key": "trainval_001731@0.png",
+      "patient_id": "BUSBRA@000959",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.011331754736602306
+    },
+    {
+      "key": "trainval_001732@0.png",
+      "patient_id": "BUSBRA@000959",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.0006361911655403674
+    },
+    {
+      "key": "trainval_001767@0.png",
+      "patient_id": "BUSBRA@000980",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 1.1125607670692261e-05
+    },
+    {
+      "key": "trainval_001768@0.png",
+      "patient_id": "BUSBRA@000980",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.0010162439430132508
+    },
+    {
+      "key": "trainval_001781@0.png",
+      "patient_id": "BUSBRA@000987",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.004681822843849659
+    },
+    {
+      "key": "trainval_001782@0.png",
+      "patient_id": "BUSBRA@000987",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.002491967985406518
+    },
+    {
+      "key": "trainval_001807@0.png",
+      "patient_id": "BUSBRA@001003",
+      "source_dataset": "BUSBRA",
+      "label": 1,
+      "probability_malignant": 0.3372035324573517
+    },
+    {
+      "key": "trainval_001823@0.png",
+      "patient_id": "BUSBRA@001013",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.011331754736602306
+    },
+    {
+      "key": "trainval_001824@0.png",
+      "patient_id": "BUSBRA@001013",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.0918697863817215
+    },
+    {
+      "key": "trainval_001831@0.png",
+      "patient_id": "BUSBRA@001017",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.013480104506015778
+    },
+    {
+      "key": "trainval_001832@0.png",
+      "patient_id": "BUSBRA@001017",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.0947614461183548
+    },
+    {
+      "key": "trainval_001887@0.png",
+      "patient_id": "BUSBRA@001050",
+      "source_dataset": "BUSBRA",
+      "label": 1,
+      "probability_malignant": 0.9934101700782776
+    },
+    {
+      "key": "trainval_001888@0.png",
+      "patient_id": "BUSBRA@001050",
+      "source_dataset": "BUSBRA",
+      "label": 1,
+      "probability_malignant": 0.9793540239334106
+    },
+    {
+      "key": "trainval_001896@0.png",
+      "patient_id": "BUSBRA@001056",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.11162799596786499
+    },
+    {
+      "key": "trainval_001920@0.png",
+      "patient_id": "BUSBRA@000008",
+      "source_dataset": "BUSBRA",
+      "label": 1,
+      "probability_malignant": 0.9911527037620544
+    },
+    {
+      "key": "trainval_001921@0.png",
+      "patient_id": "BUSBRA@000008",
+      "source_dataset": "BUSBRA",
+      "label": 1,
+      "probability_malignant": 0.879561185836792
+    },
+    {
+      "key": "trainval_001923@0.png",
+      "patient_id": "BUSBRA@000010",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.19759926199913025
+    },
+    {
+      "key": "trainval_001924@0.png",
+      "patient_id": "BUSBRA@000010",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.986151397228241
+    },
+    {
+      "key": "trainval_001925@0.png",
+      "patient_id": "BUSBRA@000011",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.00018522574100643396
+    },
+    {
+      "key": "trainval_001926@0.png",
+      "patient_id": "BUSBRA@000011",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.034358687698841095
+    },
+    {
+      "key": "trainval_001950@0.png",
+      "patient_id": "BUSBRA@000026",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.5161076784133911
+    },
+    {
+      "key": "trainval_001951@0.png",
+      "patient_id": "BUSBRA@000026",
+      "source_dataset": "BUSBRA",
+      "label": 0,
+      "probability_malignant": 0.8116759657859802
+    },
+    {
+      "key": "trainval_001980@0.png",
+      "patient_id": "BUSBRA@000042",
+      "source_dataset": "BUSBRA",
+      "label": 1,
+      "probability_malignant": 0.985042929649353
+    },
+    {
+      "key": "trainval_001981@0.png",
+      "patient_id": "BUSBRA@000042",
+      "source_dataset": "BUSBRA",
+      "label": 1,
+      "probability_malignant": 0.9994115829467773
+    },
+    {
+      "key": "trainval_002052@0.png",
+      "patient_id": "ROCO@000060",
+      "source_dataset": "ROCO",
+      "label": 0,
+      "probability_malignant": 0.0597771592438221
+    },
+    {
+      "key": "trainval_002067@0.png",
+      "patient_id": "ROCO@000020",
+      "source_dataset": "ROCO",
+      "label": 1,
+      "probability_malignant": 0.9515040516853333
+    },
+    {
+      "key": "trainval_002167@0.png",
+      "patient_id": "TUHD@000222",
+      "source_dataset": "TUHD",
+      "label": 1,
+      "probability_malignant": 0.9948603510856628
+    },
+    {
+      "key": "trainval_002168@0.png",
+      "patient_id": "TUHD@000222",
+      "source_dataset": "TUHD",
+      "label": 1,
+      "probability_malignant": 0.9971327781677246
+    },
+    {
+      "key": "trainval_002176@0.png",
+      "patient_id": "TUHD@000255",
+      "source_dataset": "TUHD",
+      "label": 1,
+      "probability_malignant": 0.9939496517181396
+    },
+    {
+      "key": "trainval_002203@0.png",
+      "patient_id": "TUHD@000090",
+      "source_dataset": "TUHD",
+      "label": 1,
+      "probability_malignant": 0.851952850818634
+    },
+    {
+      "key": "trainval_002204@0.png",
+      "patient_id": "TUHD@000090",
+      "source_dataset": "TUHD",
+      "label": 1,
+      "probability_malignant": 0.10284407436847687
+    },
+    {
+      "key": "trainval_002308@0.png",
+      "patient_id": "TUHD@000228",
+      "source_dataset": "TUHD",
+      "label": 0,
+      "probability_malignant": 0.4234580099582672
+    },
+    {
+      "key": "trainval_002309@0.png",
+      "patient_id": "TUHD@000228",
+      "source_dataset": "TUHD",
+      "label": 0,
+      "probability_malignant": 0.5698526501655579
+    },
+    {
+      "key": "trainval_002331@0.png",
+      "patient_id": "TUHD@000239",
+      "source_dataset": "TUHD",
+      "label": 0,
+      "probability_malignant": 0.0029349515680223703
+    },
+    {
+      "key": "trainval_002333@0.png",
+      "patient_id": "TUHD@000239",
+      "source_dataset": "TUHD",
+      "label": 0,
+      "probability_malignant": 0.2523840367794037
+    },
+    {
+      "key": "trainval_002336@0.png",
+      "patient_id": "TUHD@000241",
+      "source_dataset": "TUHD",
+      "label": 0,
+      "probability_malignant": 0.4474602937698364
+    },
+    {
+      "key": "trainval_002357@0.png",
+      "patient_id": "TUHD@000252",
+      "source_dataset": "TUHD",
+      "label": 0,
+      "probability_malignant": 0.05749327689409256
+    },
+    {
+      "key": "trainval_002397@0.png",
+      "patient_id": "TUHD@000269",
+      "source_dataset": "TUHD",
+      "label": 0,
+      "probability_malignant": 0.11940813809633255
+    },
+    {
+      "key": "trainval_002398@0.png",
+      "patient_id": "TUHD@000269",
+      "source_dataset": "TUHD",
+      "label": 0,
+      "probability_malignant": 0.4101654887199402
+    },
+    {
+      "key": "trainval_002409@0.png",
+      "patient_id": "TUHD@000272",
+      "source_dataset": "TUHD",
+      "label": 0,
+      "probability_malignant": 0.7676898241043091
+    },
+    {
+      "key": "trainval_002440@0.png",
+      "patient_id": "TUHD@000006",
+      "source_dataset": "TUHD",
+      "label": 1,
+      "probability_malignant": 0.9118099808692932
+    },
+    {
+      "key": "trainval_002468@0.png",
+      "patient_id": "TUHD@000014",
+      "source_dataset": "TUHD",
+      "label": 1,
+      "probability_malignant": 0.8850862979888916
+    },
+    {
+      "key": "trainval_002484@0.png",
+      "patient_id": "TUHD@000018",
+      "source_dataset": "TUHD",
+      "label": 1,
+      "probability_malignant": 0.7446563243865967
+    },
+    {
+      "key": "trainval_002485@0.png",
+      "patient_id": "TUHD@000018",
+      "source_dataset": "TUHD",
+      "label": 1,
+      "probability_malignant": 0.10613343864679337
+    },
+    {
+      "key": "trainval_002537@0.png",
+      "patient_id": "TUHD@000032",
+      "source_dataset": "TUHD",
+      "label": 1,
+      "probability_malignant": 0.9994966983795166
+    },
+    {
+      "key": "trainval_002556@0.png",
+      "patient_id": "TUHD@000038",
+      "source_dataset": "TUHD",
+      "label": 1,
+      "probability_malignant": 0.9912885427474976
+    },
+    {
+      "key": "trainval_002592@0.png",
+      "patient_id": "TUHD@000048",
+      "source_dataset": "TUHD",
+      "label": 1,
+      "probability_malignant": 0.793105959892273
+    },
+    {
+      "key": "trainval_002632@0.png",
+      "patient_id": "TUHD@000059",
+      "source_dataset": "TUHD",
+      "label": 1,
+      "probability_malignant": 0.4931644797325134
+    },
+    {
+      "key": "trainval_002918@0.png",
+      "patient_id": "TUHD@000159",
+      "source_dataset": "TUHD",
+      "label": 0,
+      "probability_malignant": 0.0443485826253891
+    },
+    {
+      "key": "trainval_002933@0.png",
+      "patient_id": "TUHD@000163",
+      "source_dataset": "TUHD",
+      "label": 0,
+      "probability_malignant": 0.009340024553239346
+    },
+    {
+      "key": "trainval_002948@0.png",
+      "patient_id": "TUHD@000169",
+      "source_dataset": "TUHD",
+      "label": 0,
+      "probability_malignant": 0.0009850083151832223
+    },
+    {
+      "key": "trainval_002990@0.png",
+      "patient_id": "TUHD@000184",
+      "source_dataset": "TUHD",
+      "label": 0,
+      "probability_malignant": 0.001597845577634871
+    },
+    {
+      "key": "trainval_002990@1.png",
+      "patient_id": "TUHD@000184",
+      "source_dataset": "TUHD",
+      "label": 0,
+      "probability_malignant": 0.01098694372922182
+    },
+    {
+      "key": "trainval_003039@0.png",
+      "patient_id": "BUSI@000416",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.010408313944935799
+    },
+    {
+      "key": "trainval_003040@0.png",
+      "patient_id": "BUSI@000054",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.07585817575454712
+    },
+    {
+      "key": "trainval_003055@0.png",
+      "patient_id": "BUSI@000230",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.0005274784634821117
+    },
+    {
+      "key": "trainval_003060@0.png",
+      "patient_id": "BUSI@000014",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.017176710069179535
+    },
+    {
+      "key": "trainval_003064@0.png",
+      "patient_id": "BUSI@000044",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.00017400544311385602
+    },
+    {
+      "key": "trainval_003094@0.png",
+      "patient_id": "BUSI@000058",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.0010817153379321098
+    },
+    {
+      "key": "trainval_003099@0.png",
+      "patient_id": "BUSI@000385",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.007011795416474342
+    },
+    {
+      "key": "trainval_003103@0.png",
+      "patient_id": "BUSI@000380",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.00011412239837227389
+    },
+    {
+      "key": "trainval_003149@0.png",
+      "patient_id": "BUSI@000109",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.018264278769493103
+    },
+    {
+      "key": "trainval_003178@0.png",
+      "patient_id": "BUSI@000399",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.7879312038421631
+    },
+    {
+      "key": "trainval_003202@0.png",
+      "patient_id": "BUSI@000020",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.7310585379600525
+    },
+    {
+      "key": "trainval_003204@0.png",
+      "patient_id": "BUSI@000270",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.01971912570297718
+    },
+    {
+      "key": "trainval_003234@0.png",
+      "patient_id": "BUSI@000324",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.0012545945355668664
+    },
+    {
+      "key": "trainval_003243@0.png",
+      "patient_id": "BUSI@000031",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 9.610241977497935e-05
+    },
+    {
+      "key": "trainval_003245@0.png",
+      "patient_id": "BUSI@000392",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.03810662403702736
+    },
+    {
+      "key": "trainval_003253@0.png",
+      "patient_id": "BUSI@000118",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.2024431824684143
+    },
+    {
+      "key": "trainval_003273@0.png",
+      "patient_id": "BUSI@000183",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.018264278769493103
+    },
+    {
+      "key": "trainval_003320@0.png",
+      "patient_id": "BUSI@000307",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.007876706309616566
+    },
+    {
+      "key": "trainval_003321@0.png",
+      "patient_id": "BUSI@000147",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.0018386653391644359
+    },
+    {
+      "key": "trainval_003321@1.png",
+      "patient_id": "BUSI@000147",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.05033063143491745
+    },
+    {
+      "key": "trainval_003336@0.png",
+      "patient_id": "BUSI@000349",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.046899259090423584
+    },
+    {
+      "key": "trainval_003368@0.png",
+      "patient_id": "BUSI@000028",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.6848966479301453
+    },
+    {
+      "key": "trainval_003394@0.png",
+      "patient_id": "BUSI@000355",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.05223085358738899
+    },
+    {
+      "key": "trainval_003406@0.png",
+      "patient_id": "BUSI@000346",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.007011795416474342
+    },
+    {
+      "key": "trainval_003430@0.png",
+      "patient_id": "BUSI@000089",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.02489280141890049
+    },
+    {
+      "key": "trainval_003441@0.png",
+      "patient_id": "BUSI@000184",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.0005033356137573719
+    },
+    {
+      "key": "trainval_003445@0.png",
+      "patient_id": "BUSI@000143",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.2743513584136963
+    },
+    {
+      "key": "trainval_003457@0.png",
+      "patient_id": "BUSI@000211",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.01374232117086649
+    },
+    {
+      "key": "trainval_003458@0.png",
+      "patient_id": "BUSI@000186",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.11596070975065231
+    },
+    {
+      "key": "trainval_003461@0.png",
+      "patient_id": "BUSI@000167",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.5117166042327881
+    },
+    {
+      "key": "trainval_003465@0.png",
+      "patient_id": "BUSI@000180",
+      "source_dataset": "BUSI",
+      "label": 0,
+      "probability_malignant": 0.4258440136909485
+    },
+    {
+      "key": "trainval_003477@0.png",
+      "patient_id": "BUSI@000636",
+      "source_dataset": "BUSI",
+      "label": 1,
+      "probability_malignant": 0.9405717849731445
+    },
+    {
+      "key": "trainval_003503@0.png",
+      "patient_id": "BUSI@000461",
+      "source_dataset": "BUSI",
+      "label": 1,
+      "probability_malignant": 0.6905590891838074
+    },
+    {
+      "key": "trainval_003525@0.png",
+      "patient_id": "BUSI@000459",
+      "source_dataset": "BUSI",
+      "label": 1,
+      "probability_malignant": 0.9459012746810913
+    },
+    {
+      "key": "trainval_003537@0.png",
+      "patient_id": "BUSI@000526",
+      "source_dataset": "BUSI",
+      "label": 1,
+      "probability_malignant": 0.9974491000175476
+    },
+    {
+      "key": "trainval_003539@0.png",
+      "patient_id": "BUSI@000474",
+      "source_dataset": "BUSI",
+      "label": 1,
+      "probability_malignant": 0.034358687698841095
+    },
+    {
+      "key": "trainval_003539@1.png",
+      "patient_id": "BUSI@000474",
+      "source_dataset": "BUSI",
+      "label": 1,
+      "probability_malignant": 0.9653158187866211
+    },
+    {
+      "key": "trainval_003558@0.png",
+      "patient_id": "BUSI@000572",
+      "source_dataset": "BUSI",
+      "label": 1,
+      "probability_malignant": 0.9849274158477783
+    },
+    {
+      "key": "trainval_003584@0.png",
+      "patient_id": "BUSI@000510",
+      "source_dataset": "BUSI",
+      "label": 1,
+      "probability_malignant": 0.9626730680465698
+    },
+    {
+      "key": "trainval_003586@0.png",
+      "patient_id": "BUSI@000550",
+      "source_dataset": "BUSI",
+      "label": 1,
+      "probability_malignant": 0.9991573095321655
+    },
+    {
+      "key": "trainval_003593@0.png",
+      "patient_id": "BUSI@000495",
+      "source_dataset": "BUSI",
+      "label": 1,
+      "probability_malignant": 0.9881309270858765
+    },
+    {
+      "key": "trainval_003623@0.png",
+      "patient_id": "BUSI@000598",
+      "source_dataset": "BUSI",
+      "label": 1,
+      "probability_malignant": 0.9015746116638184
+    },
+    {
+      "key": "trainval_003647@0.png",
+      "patient_id": "BUSI@000476",
+      "source_dataset": "BUSI",
+      "label": 1,
+      "probability_malignant": 0.9012274742126465
+    },
+    {
+      "key": "trainval_003651@0.png",
+      "patient_id": "BUSI@000641",
+      "source_dataset": "BUSI",
+      "label": 1,
+      "probability_malignant": 0.04115288704633713
+    },
+    {
+      "key": "trainval_003695@0.png",
+      "patient_id": "TFUSL@000525",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.002034817123785615
+    },
+    {
+      "key": "trainval_003695@1.png",
+      "patient_id": "TFUSL@000525",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.47950369119644165
+    },
+    {
+      "key": "trainval_003696@0.png",
+      "patient_id": "TFUSL@000525",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.038321975618600845
+    },
+    {
+      "key": "trainval_003697@0.png",
+      "patient_id": "TFUSL@000525",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.002034817123785615
+    },
+    {
+      "key": "trainval_003715@0.png",
+      "patient_id": "TFUSL@000003",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.6533480882644653
+    },
+    {
+      "key": "trainval_003716@0.png",
+      "patient_id": "TFUSL@000003",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.4941408932209015
+    },
+    {
+      "key": "trainval_003721@0.png",
+      "patient_id": "TFUSL@000399",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.31742629408836365
+    },
+    {
+      "key": "trainval_003722@0.png",
+      "patient_id": "TFUSL@000399",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.04092230275273323
+    },
+    {
+      "key": "trainval_003723@0.png",
+      "patient_id": "TFUSL@000399",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.6627964973449707
+    },
+    {
+      "key": "trainval_003724@0.png",
+      "patient_id": "TFUSL@000399",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.2267836183309555
+    },
+    {
+      "key": "trainval_003798@0.png",
+      "patient_id": "TFUSL@000196",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.025565212592482567
+    },
+    {
+      "key": "trainval_003809@0.png",
+      "patient_id": "TFUSL@000010",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.0384661927819252
+    },
+    {
+      "key": "trainval_003809@1.png",
+      "patient_id": "TFUSL@000010",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.7457688450813293
+    },
+    {
+      "key": "trainval_003810@0.png",
+      "patient_id": "TFUSL@000010",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.05707140266895294
+    },
+    {
+      "key": "trainval_003811@0.png",
+      "patient_id": "TFUSL@000294",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.04742587357759476
+    },
+    {
+      "key": "trainval_003812@0.png",
+      "patient_id": "TFUSL@000294",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.3376401960849762
+    },
+    {
+      "key": "trainval_003813@0.png",
+      "patient_id": "TFUSL@000294",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.34953272342681885
+    },
+    {
+      "key": "trainval_003814@0.png",
+      "patient_id": "TFUSL@000294",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.3172147274017334
+    },
+    {
+      "key": "trainval_003815@0.png",
+      "patient_id": "TFUSL@000294",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.003824483836069703
+    },
+    {
+      "key": "trainval_003816@0.png",
+      "patient_id": "TFUSL@000294",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.5626571178436279
+    },
+    {
+      "key": "trainval_003817@0.png",
+      "patient_id": "TFUSL@000294",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.1458437740802765
+    },
+    {
+      "key": "trainval_003970@0.png",
+      "patient_id": "TFUSL@000021",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.009340024553239346
+    },
+    {
+      "key": "trainval_003973@0.png",
+      "patient_id": "TFUSL@000021",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.05235184356570244
+    },
+    {
+      "key": "trainval_003974@0.png",
+      "patient_id": "TFUSL@000021",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.03993731737136841
+    },
+    {
+      "key": "trainval_003991@0.png",
+      "patient_id": "TFUSL@000504",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.32167303562164307
+    },
+    {
+      "key": "trainval_003992@0.png",
+      "patient_id": "TFUSL@000504",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.3493107259273529
+    },
+    {
+      "key": "trainval_003993@0.png",
+      "patient_id": "TFUSL@000504",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.6244080662727356
+    },
+    {
+      "key": "trainval_004004@0.png",
+      "patient_id": "TFUSL@000410",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.007695647422224283
+    },
+    {
+      "key": "trainval_004005@0.png",
+      "patient_id": "TFUSL@000410",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.07107366621494293
+    },
+    {
+      "key": "trainval_004006@0.png",
+      "patient_id": "TFUSL@000410",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.09401018917560577
+    },
+    {
+      "key": "trainval_004007@0.png",
+      "patient_id": "TFUSL@000410",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.8356177806854248
+    },
+    {
+      "key": "trainval_004030@0.png",
+      "patient_id": "TFUSL@000027",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.35779187083244324
+    },
+    {
+      "key": "trainval_004222@0.png",
+      "patient_id": "TFUSL@000229",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.15102781355381012
+    },
+    {
+      "key": "trainval_004223@0.png",
+      "patient_id": "TFUSL@000229",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.04414209723472595
+    },
+    {
+      "key": "trainval_004302@0.png",
+      "patient_id": "TFUSL@000067",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.006797531619668007
+    },
+    {
+      "key": "trainval_004303@1.png",
+      "patient_id": "TFUSL@000067",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.06779313832521439
+    },
+    {
+      "key": "trainval_004334@0.png",
+      "patient_id": "TFUSL@000223",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.8679338097572327
+    },
+    {
+      "key": "trainval_004376@0.png",
+      "patient_id": "TFUSL@000072",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.002269468503072858
+    },
+    {
+      "key": "trainval_004377@0.png",
+      "patient_id": "TFUSL@000072",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.39981165528297424
+    },
+    {
+      "key": "trainval_004378@0.png",
+      "patient_id": "TFUSL@000072",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.5195213556289673
+    },
+    {
+      "key": "trainval_004379@0.png",
+      "patient_id": "TFUSL@000072",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.008950711227953434
+    },
+    {
+      "key": "trainval_004424@0.png",
+      "patient_id": "TFUSL@000077",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.013020489364862442
+    },
+    {
+      "key": "trainval_004495@0.png",
+      "patient_id": "TFUSL@000084",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.01089974120259285
+    },
+    {
+      "key": "trainval_004496@0.png",
+      "patient_id": "TFUSL@000084",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.3259495198726654
+    },
+    {
+      "key": "trainval_004652@0.png",
+      "patient_id": "TFUSL@000355",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.9755768775939941
+    },
+    {
+      "key": "trainval_004653@0.png",
+      "patient_id": "TFUSL@000355",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.9840323328971863
+    },
+    {
+      "key": "trainval_004677@0.png",
+      "patient_id": "TFUSL@000442",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.11008787900209427
+    },
+    {
+      "key": "trainval_004678@0.png",
+      "patient_id": "TFUSL@000442",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.930268406867981
+    },
+    {
+      "key": "trainval_004679@0.png",
+      "patient_id": "TFUSL@000442",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.28616926074028015
+    },
+    {
+      "key": "trainval_004680@0.png",
+      "patient_id": "TFUSL@000442",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.8842393159866333
+    },
+    {
+      "key": "trainval_004688@0.png",
+      "patient_id": "TFUSL@000421",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.9053223133087158
+    },
+    {
+      "key": "trainval_004689@0.png",
+      "patient_id": "TFUSL@000421",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.846831202507019
+    },
+    {
+      "key": "trainval_004690@0.png",
+      "patient_id": "TFUSL@000421",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.5708098411560059
+    },
+    {
+      "key": "trainval_004691@0.png",
+      "patient_id": "TFUSL@000421",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.9373112916946411
+    },
+    {
+      "key": "trainval_004699@0.png",
+      "patient_id": "TFUSL@000333",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.15152934193611145
+    },
+    {
+      "key": "trainval_004700@0.png",
+      "patient_id": "TFUSL@000333",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.9190633296966553
+    },
+    {
+      "key": "trainval_004714@0.png",
+      "patient_id": "TFUSL@000484",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.9826908707618713
+    },
+    {
+      "key": "trainval_004715@0.png",
+      "patient_id": "TFUSL@000484",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.2704802453517914
+    },
+    {
+      "key": "trainval_004717@0.png",
+      "patient_id": "TFUSL@000484",
+      "source_dataset": "TFUSL",
+      "label": 0,
+      "probability_malignant": 0.8853591680526733
+    },
+    {
+      "key": "trainval_004792@0.png",
+      "patient_id": "TFUSL@000093",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9039745330810547
+    },
+    {
+      "key": "trainval_004793@0.png",
+      "patient_id": "TFUSL@000094",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9956685304641724
+    },
+    {
+      "key": "trainval_004794@0.png",
+      "patient_id": "TFUSL@000094",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.6693127155303955
+    },
+    {
+      "key": "trainval_004795@0.png",
+      "patient_id": "TFUSL@000094",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9913222789764404
+    },
+    {
+      "key": "trainval_004932@0.png",
+      "patient_id": "TFUSL@000507",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9813107252120972
+    },
+    {
+      "key": "trainval_004933@0.png",
+      "patient_id": "TFUSL@000507",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.7549149990081787
+    },
+    {
+      "key": "trainval_004934@0.png",
+      "patient_id": "TFUSL@000507",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.77390056848526
+    },
+    {
+      "key": "trainval_004935@0.png",
+      "patient_id": "TFUSL@000507",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9075173139572144
+    },
+    {
+      "key": "trainval_004936@0.png",
+      "patient_id": "TFUSL@000507",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.6229182481765747
+    },
+    {
+      "key": "trainval_004937@0.png",
+      "patient_id": "TFUSL@000507",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.36658975481987
+    },
+    {
+      "key": "trainval_004955@0.png",
+      "patient_id": "TFUSL@000225",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.31336066126823425
+    },
+    {
+      "key": "trainval_004957@0.png",
+      "patient_id": "TFUSL@000225",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9026095867156982
+    },
+    {
+      "key": "trainval_004958@0.png",
+      "patient_id": "TFUSL@000225",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9717789888381958
+    },
+    {
+      "key": "trainval_004959@0.png",
+      "patient_id": "TFUSL@000225",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.8946054577827454
+    },
+    {
+      "key": "trainval_004960@0.png",
+      "patient_id": "TFUSL@000225",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.8807970285415649
+    },
+    {
+      "key": "trainval_004961@0.png",
+      "patient_id": "TFUSL@000225",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.8433797955513
+    },
+    {
+      "key": "trainval_005072@0.png",
+      "patient_id": "TFUSL@000427",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.0035936026833951473
+    },
+    {
+      "key": "trainval_005096@0.png",
+      "patient_id": "TFUSL@000515",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.939024806022644
+    },
+    {
+      "key": "trainval_005097@0.png",
+      "patient_id": "TFUSL@000515",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9384068250656128
+    },
+    {
+      "key": "trainval_005098@0.png",
+      "patient_id": "TFUSL@000515",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9805806875228882
+    },
+    {
+      "key": "trainval_005146@0.png",
+      "patient_id": "TFUSL@000136",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.6397360563278198
+    },
+    {
+      "key": "trainval_005151@0.png",
+      "patient_id": "TFUSL@000108",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.03308597952127457
+    },
+    {
+      "key": "trainval_005172@0.png",
+      "patient_id": "TFUSL@000511",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.17469169199466705
+    },
+    {
+      "key": "trainval_005173@0.png",
+      "patient_id": "TFUSL@000511",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.5350984334945679
+    },
+    {
+      "key": "trainval_005174@0.png",
+      "patient_id": "TFUSL@000511",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.5669777989387512
+    },
+    {
+      "key": "trainval_005175@0.png",
+      "patient_id": "TFUSL@000511",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.12808823585510254
+    },
+    {
+      "key": "trainval_005177@0.png",
+      "patient_id": "TFUSL@000511",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.8984104990959167
+    },
+    {
+      "key": "trainval_005178@0.png",
+      "patient_id": "TFUSL@000511",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.7927852869033813
+    },
+    {
+      "key": "trainval_005179@0.png",
+      "patient_id": "TFUSL@000511",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9726234674453735
+    },
+    {
+      "key": "trainval_005180@0.png",
+      "patient_id": "TFUSL@000511",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.8534248471260071
+    },
+    {
+      "key": "trainval_005180@1.png",
+      "patient_id": "TFUSL@000511",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.5486735105514526
+    },
+    {
+      "key": "trainval_005380@0.png",
+      "patient_id": "TFUSL@000453",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.5083000063896179
+    },
+    {
+      "key": "trainval_005381@0.png",
+      "patient_id": "TFUSL@000453",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9651191234588623
+    },
+    {
+      "key": "trainval_005382@0.png",
+      "patient_id": "TFUSL@000453",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9817357659339905
+    },
+    {
+      "key": "trainval_005383@0.png",
+      "patient_id": "TFUSL@000453",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.7875638008117676
+    },
+    {
+      "key": "trainval_005384@0.png",
+      "patient_id": "TFUSL@000453",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9976769089698792
+    },
+    {
+      "key": "trainval_005385@0.png",
+      "patient_id": "TFUSL@000453",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9990890026092529
+    },
+    {
+      "key": "trainval_005386@0.png",
+      "patient_id": "TFUSL@000453",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.6716051697731018
+    },
+    {
+      "key": "trainval_005389@1.png",
+      "patient_id": "TFUSL@000453",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.6731916666030884
+    },
+    {
+      "key": "trainval_005390@0.png",
+      "patient_id": "TFUSL@000453",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.1718936413526535
+    },
+    {
+      "key": "trainval_005391@0.png",
+      "patient_id": "TFUSL@000453",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.167763352394104
+    },
+    {
+      "key": "trainval_005392@0.png",
+      "patient_id": "TFUSL@000453",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.5547116994857788
+    },
+    {
+      "key": "trainval_005428@0.png",
+      "patient_id": "TFUSL@000465",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9915544390678406
+    },
+    {
+      "key": "trainval_005431@0.png",
+      "patient_id": "TFUSL@000465",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9795114994049072
+    },
+    {
+      "key": "trainval_005432@0.png",
+      "patient_id": "TFUSL@000465",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9834704995155334
+    },
+    {
+      "key": "trainval_005532@0.png",
+      "patient_id": "TFUSL@000239",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9751782417297363
+    },
+    {
+      "key": "trainval_005533@0.png",
+      "patient_id": "TFUSL@000239",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.8755743503570557
+    },
+    {
+      "key": "trainval_005534@0.png",
+      "patient_id": "TFUSL@000239",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.6531268954277039
+    },
+    {
+      "key": "trainval_005535@0.png",
+      "patient_id": "TFUSL@000239",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9267027974128723
+    },
+    {
+      "key": "trainval_005537@0.png",
+      "patient_id": "TFUSL@000239",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9412234425544739
+    },
+    {
+      "key": "trainval_005564@0.png",
+      "patient_id": "TFUSL@000270",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.7767922878265381
+    },
+    {
+      "key": "trainval_005566@0.png",
+      "patient_id": "TFUSL@000270",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9963500499725342
+    },
+    {
+      "key": "trainval_005567@0.png",
+      "patient_id": "TFUSL@000270",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9728307723999023
+    },
+    {
+      "key": "trainval_005587@0.png",
+      "patient_id": "TFUSL@000486",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9937587976455688
+    },
+    {
+      "key": "trainval_005589@0.png",
+      "patient_id": "TFUSL@000486",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.8524448275566101
+    },
+    {
+      "key": "trainval_005590@0.png",
+      "patient_id": "TFUSL@000486",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9957020878791809
+    },
+    {
+      "key": "trainval_005591@0.png",
+      "patient_id": "TFUSL@000486",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9869794845581055
+    },
+    {
+      "key": "trainval_005592@0.png",
+      "patient_id": "TFUSL@000486",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.8560919761657715
+    },
+    {
+      "key": "trainval_005593@0.png",
+      "patient_id": "TFUSL@000486",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.167763352394104
+    },
+    {
+      "key": "trainval_005594@0.png",
+      "patient_id": "TFUSL@000486",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9695556163787842
+    },
+    {
+      "key": "trainval_005637@0.png",
+      "patient_id": "TFUSL@000409",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.48584359884262085
+    },
+    {
+      "key": "trainval_005639@0.png",
+      "patient_id": "TFUSL@000409",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.594904363155365
+    },
+    {
+      "key": "trainval_005640@0.png",
+      "patient_id": "TFUSL@000409",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.0204885546118021
+    },
+    {
+      "key": "trainval_005641@0.png",
+      "patient_id": "TFUSL@000409",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.18922127783298492
+    },
+    {
+      "key": "trainval_005642@0.png",
+      "patient_id": "TFUSL@000409",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.6001883149147034
+    },
+    {
+      "key": "trainval_005737@0.png",
+      "patient_id": "TFUSL@000401",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.999779999256134
+    },
+    {
+      "key": "trainval_005738@0.png",
+      "patient_id": "TFUSL@000401",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9747251272201538
+    },
+    {
+      "key": "trainval_005739@0.png",
+      "patient_id": "TFUSL@000401",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9895108342170715
+    },
+    {
+      "key": "trainval_005780@0.png",
+      "patient_id": "TFUSL@000273",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.995354413986206
+    },
+    {
+      "key": "trainval_005781@0.png",
+      "patient_id": "TFUSL@000273",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.986415684223175
+    },
+    {
+      "key": "trainval_005782@0.png",
+      "patient_id": "TFUSL@000274",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9412234425544739
+    },
+    {
+      "key": "trainval_005783@0.png",
+      "patient_id": "TFUSL@000274",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.8879840970039368
+    },
+    {
+      "key": "trainval_005786@0.png",
+      "patient_id": "TFUSL@000274",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9838472008705139
+    },
+    {
+      "key": "trainval_005864@0.png",
+      "patient_id": "TFUSL@000523",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.6817267537117004
+    },
+    {
+      "key": "trainval_005865@0.png",
+      "patient_id": "TFUSL@000523",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9998666048049927
+    },
+    {
+      "key": "trainval_005866@0.png",
+      "patient_id": "TFUSL@000523",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9709092378616333
+    },
+    {
+      "key": "trainval_005889@0.png",
+      "patient_id": "TFUSL@000517",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.07211220264434814
+    },
+    {
+      "key": "trainval_005890@0.png",
+      "patient_id": "TFUSL@000517",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.6187804341316223
+    },
+    {
+      "key": "trainval_005891@0.png",
+      "patient_id": "TFUSL@000517",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.026556573808193207
+    },
+    {
+      "key": "trainval_005923@0.png",
+      "patient_id": "TFUSL@000291",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.8122723698616028
+    },
+    {
+      "key": "trainval_005925@0.png",
+      "patient_id": "TFUSL@000291",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9884918928146362
+    },
+    {
+      "key": "trainval_005926@0.png",
+      "patient_id": "TFUSL@000291",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.7127322554588318
+    },
+    {
+      "key": "trainval_005927@0.png",
+      "patient_id": "TFUSL@000291",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.8906751871109009
+    },
+    {
+      "key": "trainval_006033@0.png",
+      "patient_id": "TFUSL@000515",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.939024806022644
+    },
+    {
+      "key": "trainval_006034@0.png",
+      "patient_id": "TFUSL@000515",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9384068250656128
+    },
+    {
+      "key": "trainval_006035@0.png",
+      "patient_id": "TFUSL@000515",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9805806875228882
+    },
+    {
+      "key": "trainval_006074@0.png",
+      "patient_id": "TFUSL@000212",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.0844927579164505
+    },
+    {
+      "key": "trainval_006075@0.png",
+      "patient_id": "TFUSL@000212",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.05146276578307152
+    },
+    {
+      "key": "trainval_006122@0.png",
+      "patient_id": "TFUSL@000484",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.8453049659729004
+    },
+    {
+      "key": "trainval_006124@0.png",
+      "patient_id": "TFUSL@000484",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.2751297354698181
+    },
+    {
+      "key": "trainval_006133@0.png",
+      "patient_id": "TFUSL@000256",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.5674572587013245
+    },
+    {
+      "key": "trainval_006134@0.png",
+      "patient_id": "TFUSL@000256",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.8204693794250488
+    },
+    {
+      "key": "trainval_006135@0.png",
+      "patient_id": "TFUSL@000256",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.45665207505226135
+    },
+    {
+      "key": "trainval_006136@0.png",
+      "patient_id": "TFUSL@000256",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.665410578250885
+    },
+    {
+      "key": "trainval_006137@0.png",
+      "patient_id": "TFUSL@000256",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.902265727519989
+    },
+    {
+      "key": "trainval_006138@0.png",
+      "patient_id": "TFUSL@000256",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.03649376705288887
+    },
+    {
+      "key": "trainval_006142@0.png",
+      "patient_id": "TFUSL@000256",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.9485372304916382
+    },
+    {
+      "key": "trainval_006143@0.png",
+      "patient_id": "TFUSL@000256",
+      "source_dataset": "TFUSL",
+      "label": 1,
+      "probability_malignant": 0.957277774810791
+    },
+    {
+      "key": "trainval_006239@0.png",
+      "patient_id": "Web data@000212",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.4539879560470581
+    },
+    {
+      "key": "trainval_006241@0.png",
+      "patient_id": "Web data@000212",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.7602949142456055
+    },
+    {
+      "key": "trainval_006293@0.png",
+      "patient_id": "Web data@000415",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.4263215959072113
+    },
+    {
+      "key": "trainval_006294@0.png",
+      "patient_id": "Web data@000415",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.4668456017971039
+    },
+    {
+      "key": "trainval_006299@0.png",
+      "patient_id": "Web data@000218",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.04216654226183891
+    },
+    {
+      "key": "trainval_006358@0.png",
+      "patient_id": "Web data@000650",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.957912266254425
+    },
+    {
+      "key": "trainval_006359@0.png",
+      "patient_id": "Web data@000650",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.7981867790222168
+    },
+    {
+      "key": "trainval_006374@0.png",
+      "patient_id": "Web data@000349",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.05749327689409256
+    },
+    {
+      "key": "trainval_006383@0.png",
+      "patient_id": "Web data@000656",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.34665191173553467
+    },
+    {
+      "key": "trainval_006630@0.png",
+      "patient_id": "Web data@000746",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.21535073220729828
+    },
+    {
+      "key": "trainval_006652@0.png",
+      "patient_id": "Web data@000114",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.3393895924091339
+    },
+    {
+      "key": "trainval_006682@0.png",
+      "patient_id": "Web data@000277",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.8992984294891357
+    },
+    {
+      "key": "trainval_006720@0.png",
+      "patient_id": "Web data@000014",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.679816722869873
+    },
+    {
+      "key": "trainval_006722@0.png",
+      "patient_id": "Web data@000014",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.12100895494222641
+    },
+    {
+      "key": "trainval_007093@0.png",
+      "patient_id": "Web data@000776",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.7697732448577881
+    },
+    {
+      "key": "trainval_007104@0.png",
+      "patient_id": "Web data@000889",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.6477982401847839
+    },
+    {
+      "key": "trainval_007105@0.png",
+      "patient_id": "Web data@000889",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.5193994641304016
+    },
+    {
+      "key": "trainval_007108@0.png",
+      "patient_id": "Web data@000889",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.9881309270858765
+    },
+    {
+      "key": "trainval_007182@0.png",
+      "patient_id": "Web data@000250",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.9810219407081604
+    },
+    {
+      "key": "trainval_007273@0.png",
+      "patient_id": "Web data@000659",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.09073548763990402
+    },
+    {
+      "key": "trainval_007279@0.png",
+      "patient_id": "Web data@000688",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.9155072569847107
+    },
+    {
+      "key": "trainval_007281@0.png",
+      "patient_id": "Web data@000688",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.7617157697677612
+    },
+    {
+      "key": "trainval_007464@0.png",
+      "patient_id": "Web data@000758",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.9978843331336975
+    },
+    {
+      "key": "trainval_007514@0.png",
+      "patient_id": "Web data@000655",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.20817893743515015
+    },
+    {
+      "key": "trainval_007574@0.png",
+      "patient_id": "Web data@000324",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.954094648361206
+    },
+    {
+      "key": "trainval_007614@0.png",
+      "patient_id": "Web data@000889",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.5389832258224487
+    },
+    {
+      "key": "trainval_007617@0.png",
+      "patient_id": "Web data@000889",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.342557817697525
+    },
+    {
+      "key": "trainval_007618@0.png",
+      "patient_id": "Web data@000889",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.7229183912277222
+    },
+    {
+      "key": "trainval_007619@0.png",
+      "patient_id": "Web data@000889",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.9932025074958801
+    },
+    {
+      "key": "trainval_007647@0.png",
+      "patient_id": "Web data@000531",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.9362850189208984
+    },
+    {
+      "key": "trainval_007648@0.png",
+      "patient_id": "Web data@000531",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.9832144975662231
+    },
+    {
+      "key": "trainval_007669@0.png",
+      "patient_id": "Web data@000266",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.1196136623620987
+    },
+    {
+      "key": "trainval_007670@0.png",
+      "patient_id": "Web data@000266",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.1711304485797882
+    },
+    {
+      "key": "trainval_007672@0.png",
+      "patient_id": "Web data@000266",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.47755417227745056
+    },
+    {
+      "key": "trainval_007685@0.png",
+      "patient_id": "Web data@000409",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.3225260078907013
+    },
+    {
+      "key": "trainval_007687@0.png",
+      "patient_id": "Web data@000409",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.06656918674707413
+    },
+    {
+      "key": "trainval_007925@0.png",
+      "patient_id": "Web data@000083",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.03704717382788658
+    },
+    {
+      "key": "trainval_008048@0.png",
+      "patient_id": "Web data@000316",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.7725306749343872
+    },
+    {
+      "key": "trainval_008056@0.png",
+      "patient_id": "Web data@000658",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.010091315023601055
+    },
+    {
+      "key": "trainval_008061@0.png",
+      "patient_id": "Web data@000262",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.9785493016242981
+    },
+    {
+      "key": "trainval_008072@0.png",
+      "patient_id": "Web data@000874",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.08663207292556763
+    },
+    {
+      "key": "trainval_008073@0.png",
+      "patient_id": "Web data@000874",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.007815889082849026
+    },
+    {
+      "key": "trainval_008074@0.png",
+      "patient_id": "Web data@000874",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.01024860143661499
+    },
+    {
+      "key": "trainval_008086@0.png",
+      "patient_id": "Web data@000184",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.13706977665424347
+    },
+    {
+      "key": "trainval_008174@0.png",
+      "patient_id": "Web data@000752",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.6306849718093872
+    },
+    {
+      "key": "trainval_008233@0.png",
+      "patient_id": "Web data@000100",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.05079945921897888
+    },
+    {
+      "key": "trainval_008234@0.png",
+      "patient_id": "Web data@000100",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.29624688625335693
+    },
+    {
+      "key": "trainval_008237@0.png",
+      "patient_id": "Web data@000100",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.006797531619668007
+    },
+    {
+      "key": "trainval_008500@0.png",
+      "patient_id": "Web data@000514",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.6693127155303955
+    },
+    {
+      "key": "trainval_008502@0.png",
+      "patient_id": "Web data@000514",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.438785195350647
+    },
+    {
+      "key": "trainval_008609@0.png",
+      "patient_id": "Web data@000484",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.08093671500682831
+    },
+    {
+      "key": "trainval_008610@0.png",
+      "patient_id": "Web data@000484",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.15869519114494324
+    },
+    {
+      "key": "trainval_008683@0.png",
+      "patient_id": "Web data@000515",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.6067315340042114
+    },
+    {
+      "key": "trainval_008686@0.png",
+      "patient_id": "Web data@000779",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.33497005701065063
+    },
+    {
+      "key": "trainval_008691@0.png",
+      "patient_id": "Web data@000515",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.997285008430481
+    },
+    {
+      "key": "trainval_008693@0.png",
+      "patient_id": "Web data@000515",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.14414885640144348
+    },
+    {
+      "key": "trainval_008701@0.png",
+      "patient_id": "Web data@000358",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.10087861120700836
+    },
+    {
+      "key": "trainval_008701@1.png",
+      "patient_id": "Web data@000358",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.46004629135131836
+    },
+    {
+      "key": "trainval_008702@0.png",
+      "patient_id": "Web data@000358",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.14854055643081665
+    },
+    {
+      "key": "trainval_008704@0.png",
+      "patient_id": "Web data@000358",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.28626900911331177
+    },
+    {
+      "key": "trainval_008704@1.png",
+      "patient_id": "Web data@000358",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.9319595694541931
+    },
+    {
+      "key": "trainval_008705@0.png",
+      "patient_id": "Web data@000358",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.3378585875034332
+    },
+    {
+      "key": "trainval_008705@1.png",
+      "patient_id": "Web data@000358",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.47073662281036377
+    },
+    {
+      "key": "trainval_008730@0.png",
+      "patient_id": "Web data@000828",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.01065251138061285
+    },
+    {
+      "key": "trainval_008741@0.png",
+      "patient_id": "Web data@000368",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.024798160418868065
+    },
+    {
+      "key": "trainval_008743@0.png",
+      "patient_id": "Web data@000368",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.04401865229010582
+    },
+    {
+      "key": "trainval_008746@0.png",
+      "patient_id": "Web data@000547",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.367951363325119
+    },
+    {
+      "key": "trainval_008747@0.png",
+      "patient_id": "Web data@000547",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.8169911503791809
+    },
+    {
+      "key": "trainval_008844@0.png",
+      "patient_id": "Web data@000153",
+      "source_dataset": "Web data",
+      "label": 0,
+      "probability_malignant": 0.3808740973472595
+    },
+    {
+      "key": "trainval_009152@0.png",
+      "patient_id": "Web data@000823",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.869714617729187
+    },
+    {
+      "key": "trainval_009159@0.png",
+      "patient_id": "Web data@000130",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.7457688450813293
+    },
+    {
+      "key": "trainval_009410@0.png",
+      "patient_id": "Web data@000605",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.23265865445137024
+    },
+    {
+      "key": "trainval_009412@0.png",
+      "patient_id": "Web data@000605",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.01342825498431921
+    },
+    {
+      "key": "trainval_009440@0.png",
+      "patient_id": "Web data@000761",
+      "source_dataset": "Web data",
+      "label": 1,
+      "probability_malignant": 0.9249592423439026
+    }
+  ],
+  "arguments": {
+    "model": "facebook/dinov2-base",
+    "train_manifest": "manifests/buscot_lora_v1/train.csv",
+    "val_manifest": "manifests/buscot_lora_v1/val.csv",
+    "output_dir": "outputs/dinov2_base_last2_fulltrain_seed43",
+    "max_train_samples": 0,
+    "selection_val_samples": 128,
+    "epochs": 15,
+    "batch_size": 24,
+    "backbone_learning_rate": 5e-06,
+    "head_learning_rate": 0.0003,
+    "weight_decay": 0.05,
+    "train_last_blocks": 2,
+    "workers": 12,
+    "seed": 43,
+    "device": "cuda:1"
+  }
+}

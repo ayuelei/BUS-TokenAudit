@@ -1,0 +1,22 @@
+{
+  "module": "scripts.train_visual_encoder",
+  "source_report": "outputs/dinov2_base_last2_fulltrain_seed43/results.json",
+  "arguments": {
+    "model": "facebook/dinov2-base",
+    "train_manifest": "manifests/buscot_lora_v1/train.csv",
+    "val_manifest": "manifests/buscot_lora_v1/val.csv",
+    "output_dir": "outputs/dinov2_base_last2_fulltrain_seed43",
+    "max_train_samples": 0,
+    "selection_val_samples": 128,
+    "epochs": 15,
+    "batch_size": 24,
+    "backbone_learning_rate": 5e-06,
+    "head_learning_rate": 0.0003,
+    "weight_decay": 0.05,
+    "train_last_blocks": 2,
+    "workers": 12,
+    "seed": 43,
+    "device": "cuda:1"
+  },
+  "model_commit": null
+}

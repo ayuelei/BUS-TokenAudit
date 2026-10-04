@@ -1,0 +1,5161 @@
+{
+  "gate": "same-image token-replacement distribution diagnostic",
+  "protocol": "docs/token_intervention_distribution_protocol.md",
+  "model_family": "dino",
+  "cohort": "bus_uclm",
+  "seed": 43,
+  "checkpoint": "outputs/dinov2_base_last2_fulltrain_seed43/best_model.pt",
+  "manifest": "manifests/token_distribution_diagnostic_v1/dino_bus_uclm.csv",
+  "manifest_sha256": "8786230d540bc3fcbc021ed3e33fd8857e75c8cfd2a7f93717dc9cd220d3f47b",
+  "custom_forward_max_absolute_logit_difference": 0.0,
+  "predictions": [
+    {
+      "key": "BUS-UCLM@ALWI_000",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9359463453292847,
+        "pair0_lesion": 0.9727739095687866,
+        "pair0_background": 0.9098314046859741,
+        "pair1_lesion": 0.9824204444885254,
+        "pair1_background": 0.9672845602035522,
+        "pair2_lesion": 0.9787731766700745,
+        "pair2_background": 0.7605891823768616,
+        "pair3_lesion": 0.9851367473602295,
+        "pair3_background": 0.9178104996681213
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.28190428018569946,
+        "donor_relative_norm_change": 0.1761624738574028,
+        "mean_cosine_distance": 0.27780452370643616,
+        "donor_cosine_distance": 0.3940420001745224
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_002",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.4390241503715515,
+        "pair0_lesion": 0.897443950176239,
+        "pair0_background": 0.5078684091567993,
+        "pair1_lesion": 0.8771345615386963,
+        "pair1_background": 0.3997116982936859,
+        "pair2_lesion": 0.893378496170044,
+        "pair2_background": 0.14386123418807983,
+        "pair3_lesion": 0.8647451400756836,
+        "pair3_background": 0.3284826874732971
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3710756301879883,
+        "donor_relative_norm_change": 0.20910297706723213,
+        "mean_cosine_distance": 0.35929399728775024,
+        "donor_cosine_distance": 0.4802892208099365
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_003",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.5306906700134277,
+        "pair0_lesion": 0.7921659350395203,
+        "pair0_background": 0.6275481581687927,
+        "pair1_lesion": 0.738056480884552,
+        "pair1_background": 0.4408724904060364,
+        "pair2_lesion": 0.8003857135772705,
+        "pair2_background": 0.38219159841537476,
+        "pair3_lesion": 0.7718037962913513,
+        "pair3_background": 0.5495398640632629
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3992392420768738,
+        "donor_relative_norm_change": 0.25026363506913185,
+        "mean_cosine_distance": 0.40839648246765137,
+        "donor_cosine_distance": 0.5501063615083694
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_004",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.5949411988258362,
+        "pair0_lesion": 0.7878215909004211,
+        "pair0_background": 0.5806525945663452,
+        "pair1_lesion": 0.850922167301178,
+        "pair1_background": 0.7376609444618225,
+        "pair2_lesion": 0.7974703311920166,
+        "pair2_background": 0.5286601185798645,
+        "pair3_lesion": 0.8530558943748474,
+        "pair3_background": 0.6685866117477417
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3933120667934418,
+        "donor_relative_norm_change": 0.2553213983774185,
+        "mean_cosine_distance": 0.4023765027523041,
+        "donor_cosine_distance": 0.5230891853570938
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_005",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.8920494914054871,
+        "pair0_lesion": 0.8864790201187134,
+        "pair0_background": 0.8616726398468018,
+        "pair1_lesion": 0.898638904094696,
+        "pair1_background": 0.6393406391143799,
+        "pair2_lesion": 0.8703896403312683,
+        "pair2_background": 0.8962864279747009,
+        "pair3_lesion": 0.8262253403663635,
+        "pair3_background": 0.811562180519104
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1933230757713318,
+        "donor_relative_norm_change": 0.168957045301795,
+        "mean_cosine_distance": 0.1850292682647705,
+        "donor_cosine_distance": 0.3108569346368313
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_007",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.012094276957213879,
+        "pair0_lesion": 0.33137089014053345,
+        "pair0_background": 0.01796783320605755,
+        "pair1_lesion": 0.2083989679813385,
+        "pair1_background": 0.010494438000023365,
+        "pair2_lesion": 0.13311165571212769,
+        "pair2_background": 0.038914430886507034,
+        "pair3_lesion": 0.41700804233551025,
+        "pair3_background": 0.027232028543949127
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.21765342354774475,
+        "donor_relative_norm_change": 0.34214508533477783,
+        "mean_cosine_distance": 0.23331543803215027,
+        "donor_cosine_distance": 0.43760596960783005
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_008",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9685173630714417,
+        "pair0_lesion": 0.973788321018219,
+        "pair0_background": 0.9746147990226746,
+        "pair1_lesion": 0.9769712090492249,
+        "pair1_background": 0.9827551245689392,
+        "pair2_lesion": 0.9591284990310669,
+        "pair2_background": 0.9461970329284668,
+        "pair3_lesion": 0.9523164629936218,
+        "pair3_background": 0.9589555859565735
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.30424386262893677,
+        "donor_relative_norm_change": 0.38986658304929733,
+        "mean_cosine_distance": 0.3109574615955353,
+        "donor_cosine_distance": 0.49424660205841064
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_009",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.653394877910614,
+        "pair0_lesion": 0.8217694163322449,
+        "pair0_background": 0.48192664980888367,
+        "pair1_lesion": 0.8756770491600037,
+        "pair1_background": 0.7320676445960999,
+        "pair2_lesion": 0.8811140060424805,
+        "pair2_background": 0.28659549355506897,
+        "pair3_lesion": 0.8691340684890747,
+        "pair3_background": 0.5265470147132874
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.25826495885849,
+        "donor_relative_norm_change": 0.23640171438455582,
+        "mean_cosine_distance": 0.2537994384765625,
+        "donor_cosine_distance": 0.42769839614629745
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_010",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.5961632132530212,
+        "pair0_lesion": 0.6952084898948669,
+        "pair0_background": 0.6281003355979919,
+        "pair1_lesion": 0.827672004699707,
+        "pair1_background": 0.7159113883972168,
+        "pair2_lesion": 0.7421702146530151,
+        "pair2_background": 0.6106401681900024,
+        "pair3_lesion": 0.8038704991340637,
+        "pair3_background": 0.7498478889465332
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.21758940815925598,
+        "donor_relative_norm_change": 0.2775299474596977,
+        "mean_cosine_distance": 0.21812093257904053,
+        "donor_cosine_distance": 0.4029381349682808
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_011",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9524871706962585,
+        "pair0_lesion": 0.9687766432762146,
+        "pair0_background": 0.932175874710083,
+        "pair1_lesion": 0.9836307764053345,
+        "pair1_background": 0.987840473651886,
+        "pair2_lesion": 0.9811694025993347,
+        "pair2_background": 0.9403872489929199,
+        "pair3_lesion": 0.9786778688430786,
+        "pair3_background": 0.9651647806167603
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2931751012802124,
+        "donor_relative_norm_change": 0.3088455908000469,
+        "mean_cosine_distance": 0.29179757833480835,
+        "donor_cosine_distance": 0.4671677500009537
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_015",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.12844564020633698,
+        "pair0_lesion": 0.4679146409034729,
+        "pair0_background": 0.08814729750156403,
+        "pair1_lesion": 0.49070608615875244,
+        "pair1_background": 0.0717509388923645,
+        "pair2_lesion": 0.6017900705337524,
+        "pair2_background": 0.10508203506469727,
+        "pair3_lesion": 0.6557856202125549,
+        "pair3_background": 0.19269932806491852
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.16693995893001556,
+        "donor_relative_norm_change": 0.14530348405241966,
+        "mean_cosine_distance": 0.14941425621509552,
+        "donor_cosine_distance": 0.2519857734441757
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_016",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.009023289196193218,
+        "pair0_lesion": 0.14217601716518402,
+        "pair0_background": 0.005697116255760193,
+        "pair1_lesion": 0.279947429895401,
+        "pair1_background": 0.01492835208773613,
+        "pair2_lesion": 0.2974430322647095,
+        "pair2_background": 0.010972388088703156,
+        "pair3_lesion": 0.346211701631546,
+        "pair3_background": 0.012646187096834183
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.17996926605701447,
+        "donor_relative_norm_change": 0.18495188280940056,
+        "mean_cosine_distance": 0.16348031163215637,
+        "donor_cosine_distance": 0.29353929311037064
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_017",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.002144240541383624,
+        "pair0_lesion": 0.5912616848945618,
+        "pair0_background": 0.0020455350168049335,
+        "pair1_lesion": 0.5855967998504639,
+        "pair1_background": 0.001776303630322218,
+        "pair2_lesion": 0.5763351917266846,
+        "pair2_background": 0.002106917090713978,
+        "pair3_lesion": 0.5614048838615417,
+        "pair3_background": 0.0047059147618710995
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.15283340215682983,
+        "donor_relative_norm_change": 0.14031616784632206,
+        "mean_cosine_distance": 0.1391553282737732,
+        "donor_cosine_distance": 0.25188805535435677
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_018",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.14439645409584045,
+        "pair0_lesion": 0.6969155669212341,
+        "pair0_background": 0.2234075516462326,
+        "pair1_lesion": 0.7692989706993103,
+        "pair1_background": 0.21747064590454102,
+        "pair2_lesion": 0.8447485566139221,
+        "pair2_background": 0.3193773329257965,
+        "pair3_lesion": 0.7450290322303772,
+        "pair3_background": 0.15043772757053375
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.20503006875514984,
+        "donor_relative_norm_change": 0.2942174822092056,
+        "mean_cosine_distance": 0.20709291100502014,
+        "donor_cosine_distance": 0.3810229226946831
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_019",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.4625927805900574,
+        "pair0_lesion": 0.3166063129901886,
+        "pair0_background": 0.4548466205596924,
+        "pair1_lesion": 0.26385658979415894,
+        "pair1_background": 0.4070652425289154,
+        "pair2_lesion": 0.2791500985622406,
+        "pair2_background": 0.5137639045715332,
+        "pair3_lesion": 0.5121520161628723,
+        "pair3_background": 0.806554913520813
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2860916256904602,
+        "donor_relative_norm_change": 0.30303559079766273,
+        "mean_cosine_distance": 0.28827357292175293,
+        "donor_cosine_distance": 0.5351452082395554
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_020",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.2945410907268524,
+        "pair0_lesion": 0.7999625205993652,
+        "pair0_background": 0.35532286763191223,
+        "pair1_lesion": 0.6627280712127686,
+        "pair1_background": 0.15422742068767548,
+        "pair2_lesion": 0.5616794228553772,
+        "pair2_background": 0.2617698907852173,
+        "pair3_lesion": 0.6495804786682129,
+        "pair3_background": 0.35851073265075684
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.23782798647880554,
+        "donor_relative_norm_change": 0.26314468681812286,
+        "mean_cosine_distance": 0.25648748874664307,
+        "donor_cosine_distance": 0.43686573952436447
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_021",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.4591551423072815,
+        "pair0_lesion": 0.8632354736328125,
+        "pair0_background": 0.616139829158783,
+        "pair1_lesion": 0.8071017265319824,
+        "pair1_background": 0.2626052498817444,
+        "pair2_lesion": 0.7498544454574585,
+        "pair2_background": 0.477642297744751,
+        "pair3_lesion": 0.8267168402671814,
+        "pair3_background": 0.44536298513412476
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.18457864224910736,
+        "donor_relative_norm_change": 0.19464735127985477,
+        "mean_cosine_distance": 0.18901580572128296,
+        "donor_cosine_distance": 0.35017309337854385
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_022",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.49480798840522766,
+        "pair0_lesion": 0.6286500096321106,
+        "pair0_background": 0.3295312225818634,
+        "pair1_lesion": 0.6507216691970825,
+        "pair1_background": 0.4167186915874481,
+        "pair2_lesion": 0.6526942253112793,
+        "pair2_background": 0.3372548520565033,
+        "pair3_lesion": 0.6779871582984924,
+        "pair3_background": 0.26403936743736267
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2434731423854828,
+        "donor_relative_norm_change": 0.3994749039411545,
+        "mean_cosine_distance": 0.2534504234790802,
+        "donor_cosine_distance": 0.44715267419815063
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_023",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.18450088798999786,
+        "pair0_lesion": 0.08834918588399887,
+        "pair0_background": 0.16788993775844574,
+        "pair1_lesion": 0.10688669979572296,
+        "pair1_background": 0.203477144241333,
+        "pair2_lesion": 0.11308551579713821,
+        "pair2_background": 0.1636561006307602,
+        "pair3_lesion": 0.10353545844554901,
+        "pair3_background": 0.14039859175682068
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3266303241252899,
+        "donor_relative_norm_change": 0.34767090529203415,
+        "mean_cosine_distance": 0.3359557092189789,
+        "donor_cosine_distance": 0.5663608312606812
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_026",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.1319151371717453,
+        "pair0_lesion": 0.813347578048706,
+        "pair0_background": 0.07932628691196442,
+        "pair1_lesion": 0.8324266672134399,
+        "pair1_background": 0.07550100237131119,
+        "pair2_lesion": 0.825337827205658,
+        "pair2_background": 0.17731592059135437,
+        "pair3_lesion": 0.8697715401649475,
+        "pair3_background": 0.15455611050128937
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.4392106831073761,
+        "donor_relative_norm_change": 0.41714203357696533,
+        "mean_cosine_distance": 0.44254645705223083,
+        "donor_cosine_distance": 0.5652799978852272
+      }
+    },
+    {
+      "key": "BUS-UCLM@ALWI_027",
+      "patient_id": "BUS-UCLM@ALWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.5265862941741943,
+        "pair0_lesion": 0.8410152196884155,
+        "pair0_background": 0.7163472175598145,
+        "pair1_lesion": 0.8198497891426086,
+        "pair1_background": 0.4077734053134918,
+        "pair2_lesion": 0.8789341449737549,
+        "pair2_background": 0.20941779017448425,
+        "pair3_lesion": 0.8372707366943359,
+        "pair3_background": 0.8721822500228882
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1541733741760254,
+        "donor_relative_norm_change": 0.1670058872550726,
+        "mean_cosine_distance": 0.14754755795001984,
+        "donor_cosine_distance": 0.31548233330249786
+      }
+    },
+    {
+      "key": "BUS-UCLM@ANFO_009",
+      "patient_id": "BUS-UCLM@ANFO",
+      "label": 0,
+      "probabilities": {
+        "original": 0.5455917119979858,
+        "pair0_lesion": 0.5583932399749756,
+        "pair0_background": 0.7097482681274414,
+        "pair1_lesion": 0.4670022428035736,
+        "pair1_background": 0.45406126976013184,
+        "pair2_lesion": 0.5030310153961182,
+        "pair2_background": 0.6360824704170227,
+        "pair3_lesion": 0.4455260932445526,
+        "pair3_background": 0.48777544498443604
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.16960260272026062,
+        "donor_relative_norm_change": 0.3647420406341553,
+        "mean_cosine_distance": 0.17324180901050568,
+        "donor_cosine_distance": 0.43095000833272934
+      }
+    },
+    {
+      "key": "BUS-UCLM@ASSC_000",
+      "patient_id": "BUS-UCLM@ASSC",
+      "label": 0,
+      "probabilities": {
+        "original": 0.20649755001068115,
+        "pair0_lesion": 0.2809937596321106,
+        "pair0_background": 0.4139236509799957,
+        "pair1_lesion": 0.34601980447769165,
+        "pair1_background": 0.14304779469966888,
+        "pair2_lesion": 0.33075064420700073,
+        "pair2_background": 0.17801283299922943,
+        "pair3_lesion": 0.3533422350883484,
+        "pair3_background": 0.254265159368515
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.20498406887054443,
+        "donor_relative_norm_change": 0.22068333998322487,
+        "mean_cosine_distance": 0.21053335070610046,
+        "donor_cosine_distance": 0.3467865586280823
+      }
+    },
+    {
+      "key": "BUS-UCLM@ASSC_001",
+      "patient_id": "BUS-UCLM@ASSC",
+      "label": 0,
+      "probabilities": {
+        "original": 0.2054547816514969,
+        "pair0_lesion": 0.5272337794303894,
+        "pair0_background": 0.19328093528747559,
+        "pair1_lesion": 0.4594218134880066,
+        "pair1_background": 0.1756720393896103,
+        "pair2_lesion": 0.533462643623352,
+        "pair2_background": 0.16981105506420135,
+        "pair3_lesion": 0.4950833022594452,
+        "pair3_background": 0.26929357647895813
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2925732433795929,
+        "donor_relative_norm_change": 0.2782968506217003,
+        "mean_cosine_distance": 0.29191166162490845,
+        "donor_cosine_distance": 0.5123386457562447
+      }
+    },
+    {
+      "key": "BUS-UCLM@ASSC_002",
+      "patient_id": "BUS-UCLM@ASSC",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9060652852058411,
+        "pair0_lesion": 0.8718090653419495,
+        "pair0_background": 0.9168870449066162,
+        "pair1_lesion": 0.8707319498062134,
+        "pair1_background": 0.827854573726654,
+        "pair2_lesion": 0.872331440448761,
+        "pair2_background": 0.8810637593269348,
+        "pair3_lesion": 0.8679617047309875,
+        "pair3_background": 0.9016575813293457
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2921506464481354,
+        "donor_relative_norm_change": 0.21516422554850578,
+        "mean_cosine_distance": 0.30182576179504395,
+        "donor_cosine_distance": 0.4033411666750908
+      }
+    },
+    {
+      "key": "BUS-UCLM@ASSC_003",
+      "patient_id": "BUS-UCLM@ASSC",
+      "label": 0,
+      "probabilities": {
+        "original": 0.38149985671043396,
+        "pair0_lesion": 0.6691691875457764,
+        "pair0_background": 0.41624027490615845,
+        "pair1_lesion": 0.6624734401702881,
+        "pair1_background": 0.17451198399066925,
+        "pair2_lesion": 0.6861277222633362,
+        "pair2_background": 0.5437216758728027,
+        "pair3_lesion": 0.6313031315803528,
+        "pair3_background": 0.3183557093143463
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.33410534262657166,
+        "donor_relative_norm_change": 0.2223699502646923,
+        "mean_cosine_distance": 0.33441251516342163,
+        "donor_cosine_distance": 0.4480108916759491
+      }
+    },
+    {
+      "key": "BUS-UCLM@ASSC_005",
+      "patient_id": "BUS-UCLM@ASSC",
+      "label": 0,
+      "probabilities": {
+        "original": 0.634125828742981,
+        "pair0_lesion": 0.7734121680259705,
+        "pair0_background": 0.513129472732544,
+        "pair1_lesion": 0.7855446934700012,
+        "pair1_background": 0.5825721025466919,
+        "pair2_lesion": 0.7601219415664673,
+        "pair2_background": 0.642946720123291,
+        "pair3_lesion": 0.7684316635131836,
+        "pair3_background": 0.6155696511268616
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.29775679111480713,
+        "donor_relative_norm_change": 0.2640947848558426,
+        "mean_cosine_distance": 0.2920275032520294,
+        "donor_cosine_distance": 0.48973364382982254
+      }
+    },
+    {
+      "key": "BUS-UCLM@ASSC_006",
+      "patient_id": "BUS-UCLM@ASSC",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7338606715202332,
+        "pair0_lesion": 0.7251807451248169,
+        "pair0_background": 0.7310748100280762,
+        "pair1_lesion": 0.7903274297714233,
+        "pair1_background": 0.6603992581367493,
+        "pair2_lesion": 0.7915802001953125,
+        "pair2_background": 0.7671619057655334,
+        "pair3_lesion": 0.7640169858932495,
+        "pair3_background": 0.6951497197151184
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.30365094542503357,
+        "donor_relative_norm_change": 0.21796783059835434,
+        "mean_cosine_distance": 0.30798131227493286,
+        "donor_cosine_distance": 0.41845691949129105
+      }
+    },
+    {
+      "key": "BUS-UCLM@ASSC_014",
+      "patient_id": "BUS-UCLM@ASSC",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7833105325698853,
+        "pair0_lesion": 0.9290205836296082,
+        "pair0_background": 0.7707940340042114,
+        "pair1_lesion": 0.937686562538147,
+        "pair1_background": 0.8267595171928406,
+        "pair2_lesion": 0.9257798790931702,
+        "pair2_background": 0.578896701335907,
+        "pair3_lesion": 0.9266933798789978,
+        "pair3_background": 0.8246005773544312
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.15169404447078705,
+        "donor_relative_norm_change": 0.34290723968297243,
+        "mean_cosine_distance": 0.13180392980575562,
+        "donor_cosine_distance": 0.41541776061058044
+      }
+    },
+    {
+      "key": "BUS-UCLM@ASSC_015",
+      "patient_id": "BUS-UCLM@ASSC",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9522171020507812,
+        "pair0_lesion": 0.9442445039749146,
+        "pair0_background": 0.9585158824920654,
+        "pair1_lesion": 0.946876585483551,
+        "pair1_background": 0.9423549175262451,
+        "pair2_lesion": 0.9362695217132568,
+        "pair2_background": 0.8563233613967896,
+        "pair3_lesion": 0.9406164288520813,
+        "pair3_background": 0.9570856690406799
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.5563715696334839,
+        "donor_relative_norm_change": 0.5119375586509705,
+        "mean_cosine_distance": 0.5484977960586548,
+        "donor_cosine_distance": 0.7273486852645874
+      }
+    },
+    {
+      "key": "BUS-UCLM@ASSC_016",
+      "patient_id": "BUS-UCLM@ASSC",
+      "label": 0,
+      "probabilities": {
+        "original": 0.8511917591094971,
+        "pair0_lesion": 0.8735159039497375,
+        "pair0_background": 0.8391260504722595,
+        "pair1_lesion": 0.8844146728515625,
+        "pair1_background": 0.8682349324226379,
+        "pair2_lesion": 0.8824625611305237,
+        "pair2_background": 0.6661375164985657,
+        "pair3_lesion": 0.8779566287994385,
+        "pair3_background": 0.8888024091720581
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.25759172439575195,
+        "donor_relative_norm_change": 0.2226141318678856,
+        "mean_cosine_distance": 0.2540985345840454,
+        "donor_cosine_distance": 0.4558236449956894
+      }
+    },
+    {
+      "key": "BUS-UCLM@ASSC_027",
+      "patient_id": "BUS-UCLM@ASSC",
+      "label": 0,
+      "probabilities": {
+        "original": 0.538762092590332,
+        "pair0_lesion": 0.58868408203125,
+        "pair0_background": 0.5233739018440247,
+        "pair1_lesion": 0.5550668239593506,
+        "pair1_background": 0.5470151901245117,
+        "pair2_lesion": 0.5804072618484497,
+        "pair2_background": 0.5369916558265686,
+        "pair3_lesion": 0.5782334208488464,
+        "pair3_background": 0.6161113977432251
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.24407045543193817,
+        "donor_relative_norm_change": 0.11812800262123346,
+        "mean_cosine_distance": 0.2468400001525879,
+        "donor_cosine_distance": 0.3480841666460037
+      }
+    },
+    {
+      "key": "BUS-UCLM@ASSC_028",
+      "patient_id": "BUS-UCLM@ASSC",
+      "label": 0,
+      "probabilities": {
+        "original": 0.317499041557312,
+        "pair0_lesion": 0.6390708088874817,
+        "pair0_background": 0.36419522762298584,
+        "pair1_lesion": 0.6349325180053711,
+        "pair1_background": 0.34910306334495544,
+        "pair2_lesion": 0.6376032829284668,
+        "pair2_background": 0.26140111684799194,
+        "pair3_lesion": 0.6572768688201904,
+        "pair3_background": 0.3353865444660187
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2892172932624817,
+        "donor_relative_norm_change": 0.22511055320501328,
+        "mean_cosine_distance": 0.28499263525009155,
+        "donor_cosine_distance": 0.42216306179761887
+      }
+    },
+    {
+      "key": "BUS-UCLM@CAWI_003",
+      "patient_id": "BUS-UCLM@CAWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.08281658589839935,
+        "pair0_lesion": 0.1619953215122223,
+        "pair0_background": 0.09178806096315384,
+        "pair1_lesion": 0.14651913940906525,
+        "pair1_background": 0.09304507076740265,
+        "pair2_lesion": 0.18870647251605988,
+        "pair2_background": 0.016830310225486755,
+        "pair3_lesion": 0.11925093829631805,
+        "pair3_background": 0.11180875450372696
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.38387826085090637,
+        "donor_relative_norm_change": 0.3030853867530823,
+        "mean_cosine_distance": 0.374928742647171,
+        "donor_cosine_distance": 0.5149449557065964
+      }
+    },
+    {
+      "key": "BUS-UCLM@CAWI_004",
+      "patient_id": "BUS-UCLM@CAWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.107029028236866,
+        "pair0_lesion": 0.14016221463680267,
+        "pair0_background": 0.09257615357637405,
+        "pair1_lesion": 0.1685744971036911,
+        "pair1_background": 0.10749517381191254,
+        "pair2_lesion": 0.15933792293071747,
+        "pair2_background": 0.1816248893737793,
+        "pair3_lesion": 0.14183351397514343,
+        "pair3_background": 0.15925182402133942
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.08361786603927612,
+        "donor_relative_norm_change": 0.09537158068269491,
+        "mean_cosine_distance": 0.06597185134887695,
+        "donor_cosine_distance": 0.18751989677548409
+      }
+    },
+    {
+      "key": "BUS-UCLM@CAWI_005",
+      "patient_id": "BUS-UCLM@CAWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.853916347026825,
+        "pair0_lesion": 0.630675733089447,
+        "pair0_background": 0.8555088043212891,
+        "pair1_lesion": 0.6191899180412292,
+        "pair1_background": 0.8434115052223206,
+        "pair2_lesion": 0.7457160949707031,
+        "pair2_background": 0.9031749963760376,
+        "pair3_lesion": 0.660376787185669,
+        "pair3_background": 0.8994301557540894
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.149210125207901,
+        "donor_relative_norm_change": 0.23298678547143936,
+        "mean_cosine_distance": 0.14684262871742249,
+        "donor_cosine_distance": 0.3127969056367874
+      }
+    },
+    {
+      "key": "BUS-UCLM@CAWI_009",
+      "patient_id": "BUS-UCLM@CAWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.0462493859231472,
+        "pair0_lesion": 0.3006049692630768,
+        "pair0_background": 0.04937031865119934,
+        "pair1_lesion": 0.3078731596469879,
+        "pair1_background": 0.057728372514247894,
+        "pair2_lesion": 0.3574814796447754,
+        "pair2_background": 0.20893743634223938,
+        "pair3_lesion": 0.26513659954071045,
+        "pair3_background": 0.12532858550548553
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.11842668056488037,
+        "donor_relative_norm_change": 0.27323712781071663,
+        "mean_cosine_distance": 0.10883137583732605,
+        "donor_cosine_distance": 0.3202286511659622
+      }
+    },
+    {
+      "key": "BUS-UCLM@CAWI_011",
+      "patient_id": "BUS-UCLM@CAWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.45521309971809387,
+        "pair0_lesion": 0.5449284315109253,
+        "pair0_background": 0.7149778008460999,
+        "pair1_lesion": 0.5663948655128479,
+        "pair1_background": 0.11762706190347672,
+        "pair2_lesion": 0.6063655018806458,
+        "pair2_background": 0.5488134622573853,
+        "pair3_lesion": 0.5764065980911255,
+        "pair3_background": 0.4934799075126648
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.15470843017101288,
+        "donor_relative_norm_change": 0.2397094238549471,
+        "mean_cosine_distance": 0.14617618918418884,
+        "donor_cosine_distance": 0.3092958331108093
+      }
+    },
+    {
+      "key": "BUS-UCLM@CAWI_012",
+      "patient_id": "BUS-UCLM@CAWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.09655144810676575,
+        "pair0_lesion": 0.4641975164413452,
+        "pair0_background": 0.5162165760993958,
+        "pair1_lesion": 0.4876461625099182,
+        "pair1_background": 0.07407312095165253,
+        "pair2_lesion": 0.31783565878868103,
+        "pair2_background": 0.119158074259758,
+        "pair3_lesion": 0.3174521028995514,
+        "pair3_background": 0.10379807651042938
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.17250119149684906,
+        "donor_relative_norm_change": 0.21038686484098434,
+        "mean_cosine_distance": 0.16171006858348846,
+        "donor_cosine_distance": 0.3374234139919281
+      }
+    },
+    {
+      "key": "BUS-UCLM@CAWI_016",
+      "patient_id": "BUS-UCLM@CAWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.0396716333925724,
+        "pair0_lesion": 0.16630461812019348,
+        "pair0_background": 0.03991346061229706,
+        "pair1_lesion": 0.15523399412631989,
+        "pair1_background": 0.07744345813989639,
+        "pair2_lesion": 0.15299707651138306,
+        "pair2_background": 0.033142928034067154,
+        "pair3_lesion": 0.11884903907775879,
+        "pair3_background": 0.0353144071996212
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.25708767771720886,
+        "donor_relative_norm_change": 0.23447392135858536,
+        "mean_cosine_distance": 0.24844203889369965,
+        "donor_cosine_distance": 0.40561769157648087
+      }
+    },
+    {
+      "key": "BUS-UCLM@CAWI_023",
+      "patient_id": "BUS-UCLM@CAWI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.06486870348453522,
+        "pair0_lesion": 0.05567826330661774,
+        "pair0_background": 0.0572548508644104,
+        "pair1_lesion": 0.07991830259561539,
+        "pair1_background": 0.10264117270708084,
+        "pair2_lesion": 0.05811874940991402,
+        "pair2_background": 0.046945031732320786,
+        "pair3_lesion": 0.058963023126125336,
+        "pair3_background": 0.07588499784469604
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2483406662940979,
+        "donor_relative_norm_change": 0.22927509248256683,
+        "mean_cosine_distance": 0.23078280687332153,
+        "donor_cosine_distance": 0.38634707778692245
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHCO_000",
+      "patient_id": "BUS-UCLM@CHCO",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9768248200416565,
+        "pair0_lesion": 0.9691344499588013,
+        "pair0_background": 0.9404388070106506,
+        "pair1_lesion": 0.9662957787513733,
+        "pair1_background": 0.9594378471374512,
+        "pair2_lesion": 0.9650179743766785,
+        "pair2_background": 0.9743412137031555,
+        "pair3_lesion": 0.9690456986427307,
+        "pair3_background": 0.9771789312362671
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.12465118616819382,
+        "donor_relative_norm_change": 0.23446998931467533,
+        "mean_cosine_distance": 0.15750181674957275,
+        "donor_cosine_distance": 0.2817521281540394
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHSP_006",
+      "patient_id": "BUS-UCLM@CHSP",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9858788847923279,
+        "pair0_lesion": 0.8836750388145447,
+        "pair0_background": 0.9942336678504944,
+        "pair1_lesion": 0.9238848090171814,
+        "pair1_background": 0.9730318784713745,
+        "pair2_lesion": 0.9247236251831055,
+        "pair2_background": 0.9826525449752808,
+        "pair3_lesion": 0.8990216255187988,
+        "pair3_background": 0.9796058535575867
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.08416016399860382,
+        "donor_relative_norm_change": 0.24771446734666824,
+        "mean_cosine_distance": 0.07198721170425415,
+        "donor_cosine_distance": 0.27106496691703796
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHSP_007",
+      "patient_id": "BUS-UCLM@CHSP",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9550979137420654,
+        "pair0_lesion": 0.8631387948989868,
+        "pair0_background": 0.9818314909934998,
+        "pair1_lesion": 0.8950840830802917,
+        "pair1_background": 0.8934255838394165,
+        "pair2_lesion": 0.9056693315505981,
+        "pair2_background": 0.9721036553382874,
+        "pair3_lesion": 0.8804325461387634,
+        "pair3_background": 0.96684330701828
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.10665196925401688,
+        "donor_relative_norm_change": 0.2125738076865673,
+        "mean_cosine_distance": 0.09617312997579575,
+        "donor_cosine_distance": 0.2618337832391262
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHSP_008",
+      "patient_id": "BUS-UCLM@CHSP",
+      "label": 1,
+      "probabilities": {
+        "original": 0.880393922328949,
+        "pair0_lesion": 0.44109266996383667,
+        "pair0_background": 0.7901809811592102,
+        "pair1_lesion": 0.3323569893836975,
+        "pair1_background": 0.6915010809898376,
+        "pair2_lesion": 0.4326358437538147,
+        "pair2_background": 0.5236378312110901,
+        "pair3_lesion": 0.5438088178634644,
+        "pair3_background": 0.901049017906189
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.10168561339378357,
+        "donor_relative_norm_change": 0.22320019826292992,
+        "mean_cosine_distance": 0.09665115177631378,
+        "donor_cosine_distance": 0.3044537454843521
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_000",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 1,
+      "probabilities": {
+        "original": 0.6276421546936035,
+        "pair0_lesion": 0.28260838985443115,
+        "pair0_background": 0.6056810617446899,
+        "pair1_lesion": 0.17585691809654236,
+        "pair1_background": 0.3545716404914856,
+        "pair2_lesion": 0.19540829956531525,
+        "pair2_background": 0.7315661907196045,
+        "pair3_lesion": 0.23835407197475433,
+        "pair3_background": 0.7991262674331665
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.09450565278530121,
+        "donor_relative_norm_change": 0.2823277786374092,
+        "mean_cosine_distance": 0.09063129127025604,
+        "donor_cosine_distance": 0.2949218302965164
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_001",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 1,
+      "probabilities": {
+        "original": 0.21239279210567474,
+        "pair0_lesion": 0.21555960178375244,
+        "pair0_background": 0.21746860444545746,
+        "pair1_lesion": 0.17914798855781555,
+        "pair1_background": 0.2281312793493271,
+        "pair2_lesion": 0.21083849668502808,
+        "pair2_background": 0.1253633052110672,
+        "pair3_lesion": 0.3217083215713501,
+        "pair3_background": 0.311713844537735
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.20973403751850128,
+        "donor_relative_norm_change": 0.2158680185675621,
+        "mean_cosine_distance": 0.2269168645143509,
+        "donor_cosine_distance": 0.3621475473046303
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_002",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 1,
+      "probabilities": {
+        "original": 0.13982468843460083,
+        "pair0_lesion": 0.10177838802337646,
+        "pair0_background": 0.13830329477787018,
+        "pair1_lesion": 0.1488892138004303,
+        "pair1_background": 0.2586126923561096,
+        "pair2_lesion": 0.10249593108892441,
+        "pair2_background": 0.11908214539289474,
+        "pair3_lesion": 0.10653266310691833,
+        "pair3_background": 0.15994369983673096
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.21247434616088867,
+        "donor_relative_norm_change": 0.24452294409275055,
+        "mean_cosine_distance": 0.22985410690307617,
+        "donor_cosine_distance": 0.36874858289957047
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_004",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 1,
+      "probabilities": {
+        "original": 0.30837148427963257,
+        "pair0_lesion": 0.329510897397995,
+        "pair0_background": 0.4191039204597473,
+        "pair1_lesion": 0.37280943989753723,
+        "pair1_background": 0.341674268245697,
+        "pair2_lesion": 0.24668081104755402,
+        "pair2_background": 0.3059633672237396,
+        "pair3_lesion": 0.2513749301433563,
+        "pair3_background": 0.21311281621456146
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.07903969287872314,
+        "donor_relative_norm_change": 0.429078072309494,
+        "mean_cosine_distance": 0.07872509956359863,
+        "donor_cosine_distance": 0.3387245759367943
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_005",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9768248200416565,
+        "pair0_lesion": 0.9623863697052002,
+        "pair0_background": 0.9727557897567749,
+        "pair1_lesion": 0.9643928408622742,
+        "pair1_background": 0.9711101651191711,
+        "pair2_lesion": 0.9671182036399841,
+        "pair2_background": 0.9814032316207886,
+        "pair3_lesion": 0.9596204161643982,
+        "pair3_background": 0.9721257090568542
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.09254720062017441,
+        "donor_relative_norm_change": 0.24291233718395233,
+        "mean_cosine_distance": 0.11966925859451294,
+        "donor_cosine_distance": 0.2903842329978943
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_006",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 1,
+      "probabilities": {
+        "original": 0.44177621603012085,
+        "pair0_lesion": 0.5346760153770447,
+        "pair0_background": 0.6192418932914734,
+        "pair1_lesion": 0.6164292693138123,
+        "pair1_background": 0.3036057949066162,
+        "pair2_lesion": 0.49421101808547974,
+        "pair2_background": 0.3953719437122345,
+        "pair3_lesion": 0.6360710263252258,
+        "pair3_background": 0.517266035079956
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.09882538765668869,
+        "donor_relative_norm_change": 0.17078020563349128,
+        "mean_cosine_distance": 0.08014607429504395,
+        "donor_cosine_distance": 0.23802300915122032
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_007",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 1,
+      "probabilities": {
+        "original": 0.7367200255393982,
+        "pair0_lesion": 0.7333926558494568,
+        "pair0_background": 0.6061695218086243,
+        "pair1_lesion": 0.7244037389755249,
+        "pair1_background": 0.6859014630317688,
+        "pair2_lesion": 0.7423750758171082,
+        "pair2_background": 0.6494084596633911,
+        "pair3_lesion": 0.7133274674415588,
+        "pair3_background": 0.7208439707756042
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.09020283818244934,
+        "donor_relative_norm_change": 0.3137688497081399,
+        "mean_cosine_distance": 0.08799532055854797,
+        "donor_cosine_distance": 0.32851579040288925
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_014",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9178344011306763,
+        "pair0_lesion": 0.8524197936058044,
+        "pair0_background": 0.7828214168548584,
+        "pair1_lesion": 0.8826980590820312,
+        "pair1_background": 0.9379279613494873,
+        "pair2_lesion": 0.875580906867981,
+        "pair2_background": 0.7649021744728088,
+        "pair3_lesion": 0.888495922088623,
+        "pair3_background": 0.7927641868591309
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.07980641722679138,
+        "donor_relative_norm_change": 0.2440338023006916,
+        "mean_cosine_distance": 0.07557611912488937,
+        "donor_cosine_distance": 0.2252165973186493
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_015",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9062199592590332,
+        "pair0_lesion": 0.899830162525177,
+        "pair0_background": 0.8989723920822144,
+        "pair1_lesion": 0.8986915349960327,
+        "pair1_background": 0.9137903451919556,
+        "pair2_lesion": 0.7889254689216614,
+        "pair2_background": 0.7335935235023499,
+        "pair3_lesion": 0.8887429237365723,
+        "pair3_background": 0.912353515625
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.09214740991592407,
+        "donor_relative_norm_change": 0.2219886053353548,
+        "mean_cosine_distance": 0.08520194888114929,
+        "donor_cosine_distance": 0.24722686409950256
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_017",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 1,
+      "probabilities": {
+        "original": 0.4763648211956024,
+        "pair0_lesion": 0.5657841563224792,
+        "pair0_background": 0.7358878254890442,
+        "pair1_lesion": 0.5592021346092224,
+        "pair1_background": 0.4768158197402954,
+        "pair2_lesion": 0.36533963680267334,
+        "pair2_background": 0.5742453932762146,
+        "pair3_lesion": 0.5599281787872314,
+        "pair3_background": 0.5174265503883362
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.06802713125944138,
+        "donor_relative_norm_change": 0.20861809700727463,
+        "mean_cosine_distance": 0.04810533672571182,
+        "donor_cosine_distance": 0.2360829859972
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_018",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 1,
+      "probabilities": {
+        "original": 0.37879064679145813,
+        "pair0_lesion": 0.47331032156944275,
+        "pair0_background": 0.3636026084423065,
+        "pair1_lesion": 0.6578083634376526,
+        "pair1_background": 0.8581375479698181,
+        "pair2_lesion": 0.46411141753196716,
+        "pair2_background": 0.7819955945014954,
+        "pair3_lesion": 0.35496437549591064,
+        "pair3_background": 0.46014368534088135
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.06609590351581573,
+        "donor_relative_norm_change": 0.11687463894486427,
+        "mean_cosine_distance": 0.045880358666181564,
+        "donor_cosine_distance": 0.17551951110363007
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_019",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 1,
+      "probabilities": {
+        "original": 0.8813208937644958,
+        "pair0_lesion": 0.9215370416641235,
+        "pair0_background": 0.8675788044929504,
+        "pair1_lesion": 0.8983520865440369,
+        "pair1_background": 0.8861607909202576,
+        "pair2_lesion": 0.8299722671508789,
+        "pair2_background": 0.8615840673446655,
+        "pair3_lesion": 0.8808099031448364,
+        "pair3_background": 0.8752317428588867
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.105047307908535,
+        "donor_relative_norm_change": 0.16086800582706928,
+        "mean_cosine_distance": 0.08654062449932098,
+        "donor_cosine_distance": 0.26071715727448463
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_020",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.4864439070224762,
+        "pair0_lesion": 0.3800203502178192,
+        "pair0_background": 0.4830790162086487,
+        "pair1_lesion": 0.38606587052345276,
+        "pair1_background": 0.4731609523296356,
+        "pair2_lesion": 0.373932421207428,
+        "pair2_background": 0.15478073060512543,
+        "pair3_lesion": 0.38262227177619934,
+        "pair3_background": 0.49000290036201477
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2415846586227417,
+        "donor_relative_norm_change": 0.24401975981891155,
+        "mean_cosine_distance": 0.2537939250469208,
+        "donor_cosine_distance": 0.4160003513097763
+      }
+    },
+    {
+      "key": "BUS-UCLM@CHVI_021",
+      "patient_id": "BUS-UCLM@CHVI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7810529470443726,
+        "pair0_lesion": 0.5918335318565369,
+        "pair0_background": 0.8117898106575012,
+        "pair1_lesion": 0.559241771697998,
+        "pair1_background": 0.79994797706604,
+        "pair2_lesion": 0.5484012961387634,
+        "pair2_background": 0.5874639749526978,
+        "pair3_lesion": 0.5182659029960632,
+        "pair3_background": 0.7619092464447021
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.38269054889678955,
+        "donor_relative_norm_change": 0.33093836158514023,
+        "mean_cosine_distance": 0.4068482518196106,
+        "donor_cosine_distance": 0.5471726283431053
+      }
+    },
+    {
+      "key": "BUS-UCLM@CODE_000",
+      "patient_id": "BUS-UCLM@CODE",
+      "label": 1,
+      "probabilities": {
+        "original": 0.3579324185848236,
+        "pair0_lesion": 0.5020493865013123,
+        "pair0_background": 0.3750244081020355,
+        "pair1_lesion": 0.5000014305114746,
+        "pair1_background": 0.3843473494052887,
+        "pair2_lesion": 0.46014806628227234,
+        "pair2_background": 0.18173569440841675,
+        "pair3_lesion": 0.4581070840358734,
+        "pair3_background": 0.30645760893821716
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3841075301170349,
+        "donor_relative_norm_change": 0.3396257907152176,
+        "mean_cosine_distance": 0.3798642158508301,
+        "donor_cosine_distance": 0.5861820876598358
+      }
+    },
+    {
+      "key": "BUS-UCLM@CODE_001",
+      "patient_id": "BUS-UCLM@CODE",
+      "label": 1,
+      "probabilities": {
+        "original": 0.008664334192872047,
+        "pair0_lesion": 0.014122978784143925,
+        "pair0_background": 0.011977001093327999,
+        "pair1_lesion": 0.014199826866388321,
+        "pair1_background": 0.007980871945619583,
+        "pair2_lesion": 0.014454849064350128,
+        "pair2_background": 0.0038578109815716743,
+        "pair3_lesion": 0.01407292764633894,
+        "pair3_background": 0.00935349054634571
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.36761075258255005,
+        "donor_relative_norm_change": 0.226166270673275,
+        "mean_cosine_distance": 0.3605513870716095,
+        "donor_cosine_distance": 0.5374624356627464
+      }
+    },
+    {
+      "key": "BUS-UCLM@CODE_005",
+      "patient_id": "BUS-UCLM@CODE",
+      "label": 1,
+      "probabilities": {
+        "original": 0.6078869700431824,
+        "pair0_lesion": 0.7124616503715515,
+        "pair0_background": 0.6968921422958374,
+        "pair1_lesion": 0.7439208626747131,
+        "pair1_background": 0.681625247001648,
+        "pair2_lesion": 0.7269597053527832,
+        "pair2_background": 0.4764667749404907,
+        "pair3_lesion": 0.733731210231781,
+        "pair3_background": 0.693867027759552
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.4034692347049713,
+        "donor_relative_norm_change": 0.33611541986465454,
+        "mean_cosine_distance": 0.39979228377342224,
+        "donor_cosine_distance": 0.5984120070934296
+      }
+    },
+    {
+      "key": "BUS-UCLM@CODE_006",
+      "patient_id": "BUS-UCLM@CODE",
+      "label": 1,
+      "probabilities": {
+        "original": 0.5123721957206726,
+        "pair0_lesion": 0.5387697815895081,
+        "pair0_background": 0.5338239669799805,
+        "pair1_lesion": 0.5640743970870972,
+        "pair1_background": 0.590653121471405,
+        "pair2_lesion": 0.5295478105545044,
+        "pair2_background": 0.3532907962799072,
+        "pair3_lesion": 0.5430408120155334,
+        "pair3_background": 0.5504732131958008
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.4268656373023987,
+        "donor_relative_norm_change": 0.30725016444921494,
+        "mean_cosine_distance": 0.43979817628860474,
+        "donor_cosine_distance": 0.5906516462564468
+      }
+    },
+    {
+      "key": "BUS-UCLM@COPE_012",
+      "patient_id": "BUS-UCLM@COPE",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9502386450767517,
+        "pair0_lesion": 0.6644031405448914,
+        "pair0_background": 0.9674336910247803,
+        "pair1_lesion": 0.6418411135673523,
+        "pair1_background": 0.9697606563568115,
+        "pair2_lesion": 0.5239325761795044,
+        "pair2_background": 0.90184485912323,
+        "pair3_lesion": 0.7805905938148499,
+        "pair3_background": 0.954108715057373
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.13116323947906494,
+        "donor_relative_norm_change": 0.26001232489943504,
+        "mean_cosine_distance": 0.1227852925658226,
+        "donor_cosine_distance": 0.3083351328969002
+      }
+    },
+    {
+      "key": "BUS-UCLM@COPE_013",
+      "patient_id": "BUS-UCLM@COPE",
+      "label": 1,
+      "probabilities": {
+        "original": 0.6074413061141968,
+        "pair0_lesion": 0.5977223515510559,
+        "pair0_background": 0.5414981245994568,
+        "pair1_lesion": 0.7246913313865662,
+        "pair1_background": 0.660475492477417,
+        "pair2_lesion": 0.6822986602783203,
+        "pair2_background": 0.5911573767662048,
+        "pair3_lesion": 0.6354925632476807,
+        "pair3_background": 0.8178608417510986
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1177763044834137,
+        "donor_relative_norm_change": 0.21987738087773323,
+        "mean_cosine_distance": 0.11076085269451141,
+        "donor_cosine_distance": 0.2854057252407074
+      }
+    },
+    {
+      "key": "BUS-UCLM@COPE_014",
+      "patient_id": "BUS-UCLM@COPE",
+      "label": 1,
+      "probabilities": {
+        "original": 0.39641231298446655,
+        "pair0_lesion": 0.08145636320114136,
+        "pair0_background": 0.4601679742336273,
+        "pair1_lesion": 0.08517526090145111,
+        "pair1_background": 0.15799207985401154,
+        "pair2_lesion": 0.07046128064393997,
+        "pair2_background": 0.3002145290374756,
+        "pair3_lesion": 0.11636848002672195,
+        "pair3_background": 0.29536759853363037
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.19811969995498657,
+        "donor_relative_norm_change": 0.35229087993502617,
+        "mean_cosine_distance": 0.19531992077827454,
+        "donor_cosine_distance": 0.43291114270687103
+      }
+    },
+    {
+      "key": "BUS-UCLM@COPE_015",
+      "patient_id": "BUS-UCLM@COPE",
+      "label": 1,
+      "probabilities": {
+        "original": 0.8661572337150574,
+        "pair0_lesion": 0.8049762845039368,
+        "pair0_background": 0.9578282237052917,
+        "pair1_lesion": 0.6592135429382324,
+        "pair1_background": 0.4984033703804016,
+        "pair2_lesion": 0.892610490322113,
+        "pair2_background": 0.9942171573638916,
+        "pair3_lesion": 0.7126518487930298,
+        "pair3_background": 0.9302161335945129
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.17020191252231598,
+        "donor_relative_norm_change": 0.3132132515311241,
+        "mean_cosine_distance": 0.16452370584011078,
+        "donor_cosine_distance": 0.3825698718428612
+      }
+    },
+    {
+      "key": "BUS-UCLM@COPE_016",
+      "patient_id": "BUS-UCLM@COPE",
+      "label": 1,
+      "probabilities": {
+        "original": 0.20461536943912506,
+        "pair0_lesion": 0.01778864674270153,
+        "pair0_background": 0.2974216043949127,
+        "pair1_lesion": 0.029979433864355087,
+        "pair1_background": 0.15379643440246582,
+        "pair2_lesion": 0.04153996706008911,
+        "pair2_background": 0.4223378598690033,
+        "pair3_lesion": 0.02398323453962803,
+        "pair3_background": 0.18216527998447418
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.14305827021598816,
+        "donor_relative_norm_change": 0.2811366580426693,
+        "mean_cosine_distance": 0.13946492969989777,
+        "donor_cosine_distance": 0.35443614423274994
+      }
+    },
+    {
+      "key": "BUS-UCLM@COPE_017",
+      "patient_id": "BUS-UCLM@COPE",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9542688131332397,
+        "pair0_lesion": 0.9181064367294312,
+        "pair0_background": 0.9676321148872375,
+        "pair1_lesion": 0.9118611216545105,
+        "pair1_background": 0.9404876232147217,
+        "pair2_lesion": 0.9338779449462891,
+        "pair2_background": 0.9265936613082886,
+        "pair3_lesion": 0.9431660771369934,
+        "pair3_background": 0.9580562114715576
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.12275544553995132,
+        "donor_relative_norm_change": 0.206492580473423,
+        "mean_cosine_distance": 0.11541271209716797,
+        "donor_cosine_distance": 0.2646680995821953
+      }
+    },
+    {
+      "key": "BUS-UCLM@COPE_018",
+      "patient_id": "BUS-UCLM@COPE",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9040433168411255,
+        "pair0_lesion": 0.7908759713172913,
+        "pair0_background": 0.9096218347549438,
+        "pair1_lesion": 0.8789977431297302,
+        "pair1_background": 0.9083523750305176,
+        "pair2_lesion": 0.8707319498062134,
+        "pair2_background": 0.9542579650878906,
+        "pair3_lesion": 0.8896272778511047,
+        "pair3_background": 0.925998866558075
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.13672417402267456,
+        "donor_relative_norm_change": 0.257855799049139,
+        "mean_cosine_distance": 0.12707938253879547,
+        "donor_cosine_distance": 0.29067496210336685
+      }
+    },
+    {
+      "key": "BUS-UCLM@COST_010",
+      "patient_id": "BUS-UCLM@COST",
+      "label": 0,
+      "probabilities": {
+        "original": 0.8012441396713257,
+        "pair0_lesion": 0.5871496200561523,
+        "pair0_background": 0.8761751651763916,
+        "pair1_lesion": 0.7688810229301453,
+        "pair1_background": 0.891360878944397,
+        "pair2_lesion": 0.5366341471672058,
+        "pair2_background": 0.80320805311203,
+        "pair3_lesion": 0.5801031589508057,
+        "pair3_background": 0.7500753998756409
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.42031022906303406,
+        "donor_relative_norm_change": 0.3521494045853615,
+        "mean_cosine_distance": 0.42828309535980225,
+        "donor_cosine_distance": 0.5908436477184296
+      }
+    },
+    {
+      "key": "BUS-UCLM@COST_011",
+      "patient_id": "BUS-UCLM@COST",
+      "label": 0,
+      "probabilities": {
+        "original": 0.07368896156549454,
+        "pair0_lesion": 0.5568874478340149,
+        "pair0_background": 0.11896737664937973,
+        "pair1_lesion": 0.6590146422386169,
+        "pair1_background": 0.08634766936302185,
+        "pair2_lesion": 0.6596322655677795,
+        "pair2_background": 0.10491879284381866,
+        "pair3_lesion": 0.6755173206329346,
+        "pair3_background": 0.05965681001543999
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.24958805739879608,
+        "donor_relative_norm_change": 0.22380687668919563,
+        "mean_cosine_distance": 0.24929580092430115,
+        "donor_cosine_distance": 0.40058911591768265
+      }
+    },
+    {
+      "key": "BUS-UCLM@COVA_005",
+      "patient_id": "BUS-UCLM@COVA",
+      "label": 1,
+      "probabilities": {
+        "original": 0.938941240310669,
+        "pair0_lesion": 0.9498920440673828,
+        "pair0_background": 0.9323824644088745,
+        "pair1_lesion": 0.9389035105705261,
+        "pair1_background": 0.8169099688529968,
+        "pair2_lesion": 0.9334695339202881,
+        "pair2_background": 0.9238067865371704,
+        "pair3_lesion": 0.9162412285804749,
+        "pair3_background": 0.9197993874549866
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.29215288162231445,
+        "donor_relative_norm_change": 0.2729743421077728,
+        "mean_cosine_distance": 0.2883748412132263,
+        "donor_cosine_distance": 0.42003317177295685
+      }
+    },
+    {
+      "key": "BUS-UCLM@COVA_011",
+      "patient_id": "BUS-UCLM@COVA",
+      "label": 1,
+      "probabilities": {
+        "original": 0.024772129952907562,
+        "pair0_lesion": 0.006305007264018059,
+        "pair0_background": 0.0571872740983963,
+        "pair1_lesion": 0.007124301977455616,
+        "pair1_background": 0.03406817466020584,
+        "pair2_lesion": 0.006398950703442097,
+        "pair2_background": 0.051694605499506,
+        "pair3_lesion": 0.00777633348479867,
+        "pair3_background": 0.03866752237081528
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.30614951252937317,
+        "donor_relative_norm_change": 0.2561340294778347,
+        "mean_cosine_distance": 0.31823813915252686,
+        "donor_cosine_distance": 0.5268169343471527
+      }
+    },
+    {
+      "key": "BUS-UCLM@COVA_012",
+      "patient_id": "BUS-UCLM@COVA",
+      "label": 1,
+      "probabilities": {
+        "original": 0.46032649278640747,
+        "pair0_lesion": 0.2968645691871643,
+        "pair0_background": 0.6640208959579468,
+        "pair1_lesion": 0.5186141133308411,
+        "pair1_background": 0.919891893863678,
+        "pair2_lesion": 0.28914675116539,
+        "pair2_background": 0.41783493757247925,
+        "pair3_lesion": 0.2092064470052719,
+        "pair3_background": 0.33991920948028564
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1944018006324768,
+        "donor_relative_norm_change": 0.2463347278535366,
+        "mean_cosine_distance": 0.1914171278476715,
+        "donor_cosine_distance": 0.3806048780679703
+      }
+    },
+    {
+      "key": "BUS-UCLM@CRCI_000",
+      "patient_id": "BUS-UCLM@CRCI",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9149152040481567,
+        "pair0_lesion": 0.8219035863876343,
+        "pair0_background": 0.9483927488327026,
+        "pair1_lesion": 0.7203936576843262,
+        "pair1_background": 0.900955080986023,
+        "pair2_lesion": 0.8177661299705505,
+        "pair2_background": 0.869239866733551,
+        "pair3_lesion": 0.7927619814872742,
+        "pair3_background": 0.8805068135261536
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.10919184982776642,
+        "donor_relative_norm_change": 0.2578539438545704,
+        "mean_cosine_distance": 0.09782497584819794,
+        "donor_cosine_distance": 0.2959280237555504
+      }
+    },
+    {
+      "key": "BUS-UCLM@CRCI_001",
+      "patient_id": "BUS-UCLM@CRCI",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9817363023757935,
+        "pair0_lesion": 0.8824108839035034,
+        "pair0_background": 0.9901087284088135,
+        "pair1_lesion": 0.8918745517730713,
+        "pair1_background": 0.8745933771133423,
+        "pair2_lesion": 0.847763180732727,
+        "pair2_background": 0.9151764512062073,
+        "pair3_lesion": 0.9150665402412415,
+        "pair3_background": 0.9900829195976257
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.11918599158525467,
+        "donor_relative_norm_change": 0.18608438037335873,
+        "mean_cosine_distance": 0.10396689176559448,
+        "donor_cosine_distance": 0.28264398872852325
+      }
+    },
+    {
+      "key": "BUS-UCLM@CRCI_002",
+      "patient_id": "BUS-UCLM@CRCI",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9706223011016846,
+        "pair0_lesion": 0.9888647794723511,
+        "pair0_background": 0.977931022644043,
+        "pair1_lesion": 0.9782359600067139,
+        "pair1_background": 0.9849093556404114,
+        "pair2_lesion": 0.978796124458313,
+        "pair2_background": 0.9470760822296143,
+        "pair3_lesion": 0.9773786067962646,
+        "pair3_background": 0.9671201705932617
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.14124669134616852,
+        "donor_relative_norm_change": 0.23940452560782433,
+        "mean_cosine_distance": 0.1247098445892334,
+        "donor_cosine_distance": 0.2990603744983673
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_001",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.6641882061958313,
+        "pair0_lesion": 0.6041686534881592,
+        "pair0_background": 0.675517737865448,
+        "pair1_lesion": 0.6284517645835876,
+        "pair1_background": 0.6785317659378052,
+        "pair2_lesion": 0.5562174916267395,
+        "pair2_background": 0.2709658741950989,
+        "pair3_lesion": 0.5983276963233948,
+        "pair3_background": 0.6992952227592468
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.23061898350715637,
+        "donor_relative_norm_change": 0.48390771821141243,
+        "mean_cosine_distance": 0.2330225706100464,
+        "donor_cosine_distance": 0.5363660007715225
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_002",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.21945859491825104,
+        "pair0_lesion": 0.32037633657455444,
+        "pair0_background": 0.2466610223054886,
+        "pair1_lesion": 0.3024183213710785,
+        "pair1_background": 0.24847447872161865,
+        "pair2_lesion": 0.46249765157699585,
+        "pair2_background": 0.2290029078722,
+        "pair3_lesion": 0.28049400448799133,
+        "pair3_background": 0.24354355037212372
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1589595526456833,
+        "donor_relative_norm_change": 0.325783072039485,
+        "mean_cosine_distance": 0.15756213665008545,
+        "donor_cosine_distance": 0.3822874128818512
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_005",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7270988821983337,
+        "pair0_lesion": 0.7046478390693665,
+        "pair0_background": 0.7586787939071655,
+        "pair1_lesion": 0.7006925344467163,
+        "pair1_background": 0.6815999746322632,
+        "pair2_lesion": 0.7185673117637634,
+        "pair2_background": 0.6475455164909363,
+        "pair3_lesion": 0.7233089804649353,
+        "pair3_background": 0.8425868153572083
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.4533376693725586,
+        "donor_relative_norm_change": 0.34907809644937515,
+        "mean_cosine_distance": 0.4501165747642517,
+        "donor_cosine_distance": 0.5529070794582367
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_006",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.6059207320213318,
+        "pair0_lesion": 0.9543460011482239,
+        "pair0_background": 0.5840349793434143,
+        "pair1_lesion": 0.913367748260498,
+        "pair1_background": 0.2952020764350891,
+        "pair2_lesion": 0.9060539603233337,
+        "pair2_background": 0.48485249280929565,
+        "pair3_lesion": 0.9028007388114929,
+        "pair3_background": 0.5355653166770935
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.16777874529361725,
+        "donor_relative_norm_change": 0.11485909298062325,
+        "mean_cosine_distance": 0.15070077776908875,
+        "donor_cosine_distance": 0.21598773077130318
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_007",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.6185504198074341,
+        "pair0_lesion": 0.7221571207046509,
+        "pair0_background": 0.6212471723556519,
+        "pair1_lesion": 0.7423478364944458,
+        "pair1_background": 0.6955175399780273,
+        "pair2_lesion": 0.7313207983970642,
+        "pair2_background": 0.5059192776679993,
+        "pair3_lesion": 0.7448135614395142,
+        "pair3_background": 0.6683844327926636
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.15720191597938538,
+        "donor_relative_norm_change": 0.15192078240215778,
+        "mean_cosine_distance": 0.14321210980415344,
+        "donor_cosine_distance": 0.2265610322356224
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_012",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.870331346988678,
+        "pair0_lesion": 0.8891391158103943,
+        "pair0_background": 0.830349326133728,
+        "pair1_lesion": 0.9010670185089111,
+        "pair1_background": 0.8753899335861206,
+        "pair2_lesion": 0.9181267023086548,
+        "pair2_background": 0.7632028460502625,
+        "pair3_lesion": 0.9179674983024597,
+        "pair3_background": 0.9126455187797546
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.12978410720825195,
+        "donor_relative_norm_change": 0.2860887162387371,
+        "mean_cosine_distance": 0.1466488391160965,
+        "donor_cosine_distance": 0.33602558821439743
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_013",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.3102432191371918,
+        "pair0_lesion": 0.23201434314250946,
+        "pair0_background": 0.3314768075942993,
+        "pair1_lesion": 0.23610198497772217,
+        "pair1_background": 0.2588227689266205,
+        "pair2_lesion": 0.26895755529403687,
+        "pair2_background": 0.07736169546842575,
+        "pair3_lesion": 0.23380328714847565,
+        "pair3_background": 0.32948312163352966
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.27946019172668457,
+        "donor_relative_norm_change": 0.25378930009901524,
+        "mean_cosine_distance": 0.2885240912437439,
+        "donor_cosine_distance": 0.4658646136522293
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_014",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.18707892298698425,
+        "pair0_lesion": 0.14100371301174164,
+        "pair0_background": 0.20555658638477325,
+        "pair1_lesion": 0.13011474907398224,
+        "pair1_background": 0.16511791944503784,
+        "pair2_lesion": 0.12631987035274506,
+        "pair2_background": 0.04558829963207245,
+        "pair3_lesion": 0.13367612659931183,
+        "pair3_background": 0.18922685086727142
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.30190959572792053,
+        "donor_relative_norm_change": 0.25217485800385475,
+        "mean_cosine_distance": 0.2921009957790375,
+        "donor_cosine_distance": 0.4480639174580574
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_015",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.26224514842033386,
+        "pair0_lesion": 0.8164377212524414,
+        "pair0_background": 0.3327615559101105,
+        "pair1_lesion": 0.796962320804596,
+        "pair1_background": 0.20730186998844147,
+        "pair2_lesion": 0.8053345680236816,
+        "pair2_background": 0.06941460072994232,
+        "pair3_lesion": 0.7413200736045837,
+        "pair3_background": 0.406422883272171
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.19463889300823212,
+        "donor_relative_norm_change": 0.19868679717183113,
+        "mean_cosine_distance": 0.1977982372045517,
+        "donor_cosine_distance": 0.38062044233083725
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_016",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.0193198099732399,
+        "pair0_lesion": 0.3598794639110565,
+        "pair0_background": 0.02021108567714691,
+        "pair1_lesion": 0.3553584814071655,
+        "pair1_background": 0.020482780411839485,
+        "pair2_lesion": 0.37669384479522705,
+        "pair2_background": 0.006417175754904747,
+        "pair3_lesion": 0.3393004238605499,
+        "pair3_background": 0.01704767532646656
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.10262551158666611,
+        "donor_relative_norm_change": 0.09979075379669666,
+        "mean_cosine_distance": 0.08199307322502136,
+        "donor_cosine_distance": 0.16309087350964546
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_017",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7663164138793945,
+        "pair0_lesion": 0.6134586930274963,
+        "pair0_background": 0.7485260963439941,
+        "pair1_lesion": 0.5990890860557556,
+        "pair1_background": 0.6629481911659241,
+        "pair2_lesion": 0.6543571949005127,
+        "pair2_background": 0.7351948022842407,
+        "pair3_lesion": 0.6083067059516907,
+        "pair3_background": 0.7190525531768799
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2364068478345871,
+        "donor_relative_norm_change": 0.43657349795103073,
+        "mean_cosine_distance": 0.24320872128009796,
+        "donor_cosine_distance": 0.46052563935518265
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_019",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7579480409622192,
+        "pair0_lesion": 0.351191908121109,
+        "pair0_background": 0.7637275457382202,
+        "pair1_lesion": 0.4650440812110901,
+        "pair1_background": 0.7612097263336182,
+        "pair2_lesion": 0.4273010492324829,
+        "pair2_background": 0.751720666885376,
+        "pair3_lesion": 0.3880559504032135,
+        "pair3_background": 0.7838480472564697
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.29558810591697693,
+        "donor_relative_norm_change": 0.3178090825676918,
+        "mean_cosine_distance": 0.3001498281955719,
+        "donor_cosine_distance": 0.47398532927036285
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_020",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.41920360922813416,
+        "pair0_lesion": 0.2294907420873642,
+        "pair0_background": 0.48088136315345764,
+        "pair1_lesion": 0.24516576528549194,
+        "pair1_background": 0.5089488625526428,
+        "pair2_lesion": 0.21895113587379456,
+        "pair2_background": 0.3167881965637207,
+        "pair3_lesion": 0.27594703435897827,
+        "pair3_background": 0.27789759635925293
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3541247248649597,
+        "donor_relative_norm_change": 0.3155309744179249,
+        "mean_cosine_distance": 0.3547634482383728,
+        "donor_cosine_distance": 0.5706957504153252
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_021",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7083808183670044,
+        "pair0_lesion": 0.46977901458740234,
+        "pair0_background": 0.33482345938682556,
+        "pair1_lesion": 0.42866215109825134,
+        "pair1_background": 0.6640215516090393,
+        "pair2_lesion": 0.5424178242683411,
+        "pair2_background": 0.8719072937965393,
+        "pair3_lesion": 0.3996472656726837,
+        "pair3_background": 0.7555846571922302
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.15866385400295258,
+        "donor_relative_norm_change": 0.5225899517536163,
+        "mean_cosine_distance": 0.18511733412742615,
+        "donor_cosine_distance": 0.45414143800735474
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_022",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.4160619080066681,
+        "pair0_lesion": 0.23050560057163239,
+        "pair0_background": 0.6563319563865662,
+        "pair1_lesion": 0.30153435468673706,
+        "pair1_background": 0.5961965322494507,
+        "pair2_lesion": 0.3985035717487335,
+        "pair2_background": 0.5378211736679077,
+        "pair3_lesion": 0.19220897555351257,
+        "pair3_background": 0.3542521297931671
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.05721590295433998,
+        "donor_relative_norm_change": 0.6586684584617615,
+        "mean_cosine_distance": 0.08097624778747559,
+        "donor_cosine_distance": 0.3899068385362625
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_023",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.23298360407352448,
+        "pair0_lesion": 0.2996302843093872,
+        "pair0_background": 0.43549880385398865,
+        "pair1_lesion": 0.16206641495227814,
+        "pair1_background": 0.2742961347103119,
+        "pair2_lesion": 0.1949605643749237,
+        "pair2_background": 0.269422322511673,
+        "pair3_lesion": 0.25832387804985046,
+        "pair3_background": 0.37498632073402405
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.06831282377243042,
+        "donor_relative_norm_change": 0.5689071640372276,
+        "mean_cosine_distance": 0.0904097631573677,
+        "donor_cosine_distance": 0.3574135899543762
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_024",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.1555432677268982,
+        "pair0_lesion": 0.0473020114004612,
+        "pair0_background": 0.13737289607524872,
+        "pair1_lesion": 0.06600681692361832,
+        "pair1_background": 0.2662077844142914,
+        "pair2_lesion": 0.08244790136814117,
+        "pair2_background": 0.09014028310775757,
+        "pair3_lesion": 0.05152902752161026,
+        "pair3_background": 0.12817712128162384
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.09627623111009598,
+        "donor_relative_norm_change": 0.7226210981607437,
+        "mean_cosine_distance": 0.12166935205459595,
+        "donor_cosine_distance": 0.4566199705004692
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_025",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.16598734259605408,
+        "pair0_lesion": 0.22465121746063232,
+        "pair0_background": 0.4467908442020416,
+        "pair1_lesion": 0.2338484823703766,
+        "pair1_background": 0.09186053276062012,
+        "pair2_lesion": 0.22981666028499603,
+        "pair2_background": 0.12707166373729706,
+        "pair3_lesion": 0.22030118107795715,
+        "pair3_background": 0.131219744682312
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.26318544149398804,
+        "donor_relative_norm_change": 0.21110495179891586,
+        "mean_cosine_distance": 0.26508408784866333,
+        "donor_cosine_distance": 0.4445883706212044
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_029",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.06349611282348633,
+        "pair0_lesion": 0.015292834490537643,
+        "pair0_background": 0.040788859128952026,
+        "pair1_lesion": 0.013393907807767391,
+        "pair1_background": 0.07646369934082031,
+        "pair2_lesion": 0.014422568492591381,
+        "pair2_background": 0.10033932328224182,
+        "pair3_lesion": 0.012237101793289185,
+        "pair3_background": 0.0430932454764843
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.20928451418876648,
+        "donor_relative_norm_change": 0.24984315037727356,
+        "mean_cosine_distance": 0.2090294063091278,
+        "donor_cosine_distance": 0.42091426998376846
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_031",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.2554899752140045,
+        "pair0_lesion": 0.40809059143066406,
+        "pair0_background": 0.20710121095180511,
+        "pair1_lesion": 0.45109066367149353,
+        "pair1_background": 0.21903906762599945,
+        "pair2_lesion": 0.5144197940826416,
+        "pair2_background": 0.05122913420200348,
+        "pair3_lesion": 0.6707195043563843,
+        "pair3_background": 0.6246869564056396
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.22220487892627716,
+        "donor_relative_norm_change": 0.31400664150714874,
+        "mean_cosine_distance": 0.22249004244804382,
+        "donor_cosine_distance": 0.4371545538306236
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_032",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.02179040014743805,
+        "pair0_lesion": 0.0744786188006401,
+        "pair0_background": 0.022945545613765717,
+        "pair1_lesion": 0.04910214990377426,
+        "pair1_background": 0.017893437296152115,
+        "pair2_lesion": 0.04621021822094917,
+        "pair2_background": 0.02250048890709877,
+        "pair3_lesion": 0.05394980311393738,
+        "pair3_background": 0.049902260303497314
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.21137003600597382,
+        "donor_relative_norm_change": 0.4931844025850296,
+        "mean_cosine_distance": 0.2110387086868286,
+        "donor_cosine_distance": 0.5055788159370422
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_033",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.2898871600627899,
+        "pair0_lesion": 0.7245694994926453,
+        "pair0_background": 0.08323123306035995,
+        "pair1_lesion": 0.8699174523353577,
+        "pair1_background": 0.5768890380859375,
+        "pair2_lesion": 0.7825040817260742,
+        "pair2_background": 0.16391955316066742,
+        "pair3_lesion": 0.7988591194152832,
+        "pair3_background": 0.35706132650375366
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.10651151835918427,
+        "donor_relative_norm_change": 0.38949012756347656,
+        "mean_cosine_distance": 0.10583686828613281,
+        "donor_cosine_distance": 0.354855477809906
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_034",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.1319698989391327,
+        "pair0_lesion": 0.017293399199843407,
+        "pair0_background": 0.11228194832801819,
+        "pair1_lesion": 0.015254994854331017,
+        "pair1_background": 0.054104309529066086,
+        "pair2_lesion": 0.014874433167278767,
+        "pair2_background": 0.1493961364030838,
+        "pair3_lesion": 0.012707744725048542,
+        "pair3_background": 0.11254826188087463
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1829596608877182,
+        "donor_relative_norm_change": 0.39166394621133804,
+        "mean_cosine_distance": 0.17968516051769257,
+        "donor_cosine_distance": 0.4098781421780586
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_035",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.4036705195903778,
+        "pair0_lesion": 0.40176573395729065,
+        "pair0_background": 0.348837286233902,
+        "pair1_lesion": 0.33713051676750183,
+        "pair1_background": 0.16178852319717407,
+        "pair2_lesion": 0.3605034649372101,
+        "pair2_background": 0.33219611644744873,
+        "pair3_lesion": 0.39418458938598633,
+        "pair3_background": 0.4100951552391052
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.31563353538513184,
+        "donor_relative_norm_change": 0.28400949388742447,
+        "mean_cosine_distance": 0.3178175389766693,
+        "donor_cosine_distance": 0.5190843045711517
+      }
+    },
+    {
+      "key": "BUS-UCLM@DAPA_038",
+      "patient_id": "BUS-UCLM@DAPA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.4919882118701935,
+        "pair0_lesion": 0.6058306694030762,
+        "pair0_background": 0.5399558544158936,
+        "pair1_lesion": 0.5686646103858948,
+        "pair1_background": 0.45113077759742737,
+        "pair2_lesion": 0.5663933753967285,
+        "pair2_background": 0.5673477649688721,
+        "pair3_lesion": 0.4726649522781372,
+        "pair3_background": 0.3309817314147949
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1561535894870758,
+        "donor_relative_norm_change": 0.4665123298764229,
+        "mean_cosine_distance": 0.14967593550682068,
+        "donor_cosine_distance": 0.3436996340751648
+      }
+    },
+    {
+      "key": "BUS-UCLM@ELCO_004",
+      "patient_id": "BUS-UCLM@ELCO",
+      "label": 1,
+      "probabilities": {
+        "original": 0.30515241622924805,
+        "pair0_lesion": 0.14159716665744781,
+        "pair0_background": 0.5076175928115845,
+        "pair1_lesion": 0.12385762482881546,
+        "pair1_background": 0.10326027870178223,
+        "pair2_lesion": 0.12510524690151215,
+        "pair2_background": 0.3067644536495209,
+        "pair3_lesion": 0.14194943010807037,
+        "pair3_background": 0.3582417964935303
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.15191929042339325,
+        "donor_relative_norm_change": 0.13172303698956966,
+        "mean_cosine_distance": 0.14946885406970978,
+        "donor_cosine_distance": 0.2671162895858288
+      }
+    },
+    {
+      "key": "BUS-UCLM@ELCO_005",
+      "patient_id": "BUS-UCLM@ELCO",
+      "label": 1,
+      "probabilities": {
+        "original": 0.6576911211013794,
+        "pair0_lesion": 0.7382266521453857,
+        "pair0_background": 0.4988670349121094,
+        "pair1_lesion": 0.6709787249565125,
+        "pair1_background": 0.8970571160316467,
+        "pair2_lesion": 0.6817894577980042,
+        "pair2_background": 0.6328275203704834,
+        "pair3_lesion": 0.6837847232818604,
+        "pair3_background": 0.4970351755619049
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.122772216796875,
+        "donor_relative_norm_change": 0.20402444526553154,
+        "mean_cosine_distance": 0.11184675246477127,
+        "donor_cosine_distance": 0.2815321087837219
+      }
+    },
+    {
+      "key": "BUS-UCLM@ELCO_006",
+      "patient_id": "BUS-UCLM@ELCO",
+      "label": 1,
+      "probabilities": {
+        "original": 0.025938846170902252,
+        "pair0_lesion": 0.019466448575258255,
+        "pair0_background": 0.04130503907799721,
+        "pair1_lesion": 0.015288720838725567,
+        "pair1_background": 0.028165632858872414,
+        "pair2_lesion": 0.01808961108326912,
+        "pair2_background": 0.03464587777853012,
+        "pair3_lesion": 0.022469868883490562,
+        "pair3_background": 0.08652294427156448
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.11606550216674805,
+        "donor_relative_norm_change": 0.2548433095216751,
+        "mean_cosine_distance": 0.10588420927524567,
+        "donor_cosine_distance": 0.3027747571468353
+      }
+    },
+    {
+      "key": "BUS-UCLM@ELCO_007",
+      "patient_id": "BUS-UCLM@ELCO",
+      "label": 1,
+      "probabilities": {
+        "original": 0.013356474228203297,
+        "pair0_lesion": 0.016412220895290375,
+        "pair0_background": 0.021615229547023773,
+        "pair1_lesion": 0.019600052386522293,
+        "pair1_background": 0.023136328905820847,
+        "pair2_lesion": 0.020827744156122208,
+        "pair2_background": 0.019915133714675903,
+        "pair3_lesion": 0.021180782467126846,
+        "pair3_background": 0.017136409878730774
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2685464918613434,
+        "donor_relative_norm_change": 0.2767016887664795,
+        "mean_cosine_distance": 0.2720034718513489,
+        "donor_cosine_distance": 0.49266066402196884
+      }
+    },
+    {
+      "key": "BUS-UCLM@ELCO_008",
+      "patient_id": "BUS-UCLM@ELCO",
+      "label": 1,
+      "probabilities": {
+        "original": 0.21700188517570496,
+        "pair0_lesion": 0.09621810913085938,
+        "pair0_background": 0.15584219992160797,
+        "pair1_lesion": 0.1271902471780777,
+        "pair1_background": 0.3147883713245392,
+        "pair2_lesion": 0.10651944577693939,
+        "pair2_background": 0.20345965027809143,
+        "pair3_lesion": 0.18615752458572388,
+        "pair3_background": 0.3092251420021057
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.22677212953567505,
+        "donor_relative_norm_change": 0.417462058365345,
+        "mean_cosine_distance": 0.23317532241344452,
+        "donor_cosine_distance": 0.5202649906277657
+      }
+    },
+    {
+      "key": "BUS-UCLM@FLBA_004",
+      "patient_id": "BUS-UCLM@FLBA",
+      "label": 1,
+      "probabilities": {
+        "original": 0.6796894669532776,
+        "pair0_lesion": 0.4922223687171936,
+        "pair0_background": 0.9339393973350525,
+        "pair1_lesion": 0.5970944762229919,
+        "pair1_background": 0.811465322971344,
+        "pair2_lesion": 0.6205847859382629,
+        "pair2_background": 0.698805570602417,
+        "pair3_lesion": 0.4925961494445801,
+        "pair3_background": 0.6057307720184326
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.12254796177148819,
+        "donor_relative_norm_change": 0.17768855020403862,
+        "mean_cosine_distance": 0.11250950396060944,
+        "donor_cosine_distance": 0.30204634368419647
+      }
+    },
+    {
+      "key": "BUS-UCLM@FLBA_005",
+      "patient_id": "BUS-UCLM@FLBA",
+      "label": 1,
+      "probabilities": {
+        "original": 0.11142171174287796,
+        "pair0_lesion": 0.10024647414684296,
+        "pair0_background": 0.09219799935817719,
+        "pair1_lesion": 0.13011503219604492,
+        "pair1_background": 0.3606198728084564,
+        "pair2_lesion": 0.15499690175056458,
+        "pair2_background": 0.2095687836408615,
+        "pair3_lesion": 0.0969168096780777,
+        "pair3_background": 0.17410773038864136
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.0902191773056984,
+        "donor_relative_norm_change": 0.2393479384481907,
+        "mean_cosine_distance": 0.07592697441577911,
+        "donor_cosine_distance": 0.27532903477549553
+      }
+    },
+    {
+      "key": "BUS-UCLM@FLBA_017",
+      "patient_id": "BUS-UCLM@FLBA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7475416660308838,
+        "pair0_lesion": 0.5689627528190613,
+        "pair0_background": 0.7649446129798889,
+        "pair1_lesion": 0.62184739112854,
+        "pair1_background": 0.7957902550697327,
+        "pair2_lesion": 0.5294941067695618,
+        "pair2_background": 0.14113754034042358,
+        "pair3_lesion": 0.5692009329795837,
+        "pair3_background": 0.6757984757423401
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.23278994858264923,
+        "donor_relative_norm_change": 0.20186548307538033,
+        "mean_cosine_distance": 0.2340393215417862,
+        "donor_cosine_distance": 0.4686065837740898
+      }
+    },
+    {
+      "key": "BUS-UCLM@FLBA_019",
+      "patient_id": "BUS-UCLM@FLBA",
+      "label": 1,
+      "probabilities": {
+        "original": 0.561527669429779,
+        "pair0_lesion": 0.4454871416091919,
+        "pair0_background": 0.539786159992218,
+        "pair1_lesion": 0.32621055841445923,
+        "pair1_background": 0.339836061000824,
+        "pair2_lesion": 0.4705312252044678,
+        "pair2_background": 0.5033159255981445,
+        "pair3_lesion": 0.46225103735923767,
+        "pair3_background": 0.7677298188209534
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.31839829683303833,
+        "donor_relative_norm_change": 0.3404444456100464,
+        "mean_cosine_distance": 0.31680089235305786,
+        "donor_cosine_distance": 0.5690487921237946
+      }
+    },
+    {
+      "key": "BUS-UCLM@FLKA_002",
+      "patient_id": "BUS-UCLM@FLKA",
+      "label": 1,
+      "probabilities": {
+        "original": 0.6205542683601379,
+        "pair0_lesion": 0.4770166277885437,
+        "pair0_background": 0.7064377665519714,
+        "pair1_lesion": 0.4574923813343048,
+        "pair1_background": 0.7851611971855164,
+        "pair2_lesion": 0.6233636140823364,
+        "pair2_background": 0.9307344555854797,
+        "pair3_lesion": 0.4645233750343323,
+        "pair3_background": 0.46579691767692566
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.11869655549526215,
+        "donor_relative_norm_change": 0.23698408156633377,
+        "mean_cosine_distance": 0.10813077539205551,
+        "donor_cosine_distance": 0.291836179792881
+      }
+    },
+    {
+      "key": "BUS-UCLM@FLKA_003",
+      "patient_id": "BUS-UCLM@FLKA",
+      "label": 1,
+      "probabilities": {
+        "original": 0.8826560974121094,
+        "pair0_lesion": 0.8297552466392517,
+        "pair0_background": 0.9708394408226013,
+        "pair1_lesion": 0.6620593070983887,
+        "pair1_background": 0.9100826978683472,
+        "pair2_lesion": 0.7168816924095154,
+        "pair2_background": 0.7958340048789978,
+        "pair3_lesion": 0.8424056172370911,
+        "pair3_background": 0.910286545753479
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1420094221830368,
+        "donor_relative_norm_change": 0.16708314046263695,
+        "mean_cosine_distance": 0.1317358911037445,
+        "donor_cosine_distance": 0.283198706805706
+      }
+    },
+    {
+      "key": "BUS-UCLM@FLKA_004",
+      "patient_id": "BUS-UCLM@FLKA",
+      "label": 1,
+      "probabilities": {
+        "original": 0.7649571299552917,
+        "pair0_lesion": 0.6022363305091858,
+        "pair0_background": 0.9584985971450806,
+        "pair1_lesion": 0.6149405837059021,
+        "pair1_background": 0.8174726963043213,
+        "pair2_lesion": 0.5632391571998596,
+        "pair2_background": 0.6124190092086792,
+        "pair3_lesion": 0.6141794323921204,
+        "pair3_background": 0.6979166865348816
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.10965760052204132,
+        "donor_relative_norm_change": 0.21849768608808517,
+        "mean_cosine_distance": 0.09735851734876633,
+        "donor_cosine_distance": 0.28747468441724777
+      }
+    },
+    {
+      "key": "BUS-UCLM@FLKA_005",
+      "patient_id": "BUS-UCLM@FLKA",
+      "label": 1,
+      "probabilities": {
+        "original": 0.6750112175941467,
+        "pair0_lesion": 0.2725733518600464,
+        "pair0_background": 0.7524063587188721,
+        "pair1_lesion": 0.3520051836967468,
+        "pair1_background": 0.8103244304656982,
+        "pair2_lesion": 0.3352995812892914,
+        "pair2_background": 0.5834352970123291,
+        "pair3_lesion": 0.15014295279979706,
+        "pair3_background": 0.7157264947891235
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.19643303751945496,
+        "donor_relative_norm_change": 0.22496067732572556,
+        "mean_cosine_distance": 0.19229692220687866,
+        "donor_cosine_distance": 0.3997221291065216
+      }
+    },
+    {
+      "key": "BUS-UCLM@FUHI_006",
+      "patient_id": "BUS-UCLM@FUHI",
+      "label": 1,
+      "probabilities": {
+        "original": 0.6550021767616272,
+        "pair0_lesion": 0.5259659886360168,
+        "pair0_background": 0.3625648021697998,
+        "pair1_lesion": 0.6139938235282898,
+        "pair1_background": 0.6142174005508423,
+        "pair2_lesion": 0.6409705281257629,
+        "pair2_background": 0.6869898438453674,
+        "pair3_lesion": 0.63597571849823,
+        "pair3_background": 0.6073698401451111
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2653924226760864,
+        "donor_relative_norm_change": 0.38642483949661255,
+        "mean_cosine_distance": 0.27366095781326294,
+        "donor_cosine_distance": 0.5123208984732628
+      }
+    },
+    {
+      "key": "BUS-UCLM@FUHI_007",
+      "patient_id": "BUS-UCLM@FUHI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.22999636828899384,
+        "pair0_lesion": 0.7321503758430481,
+        "pair0_background": 0.21699686348438263,
+        "pair1_lesion": 0.749688446521759,
+        "pair1_background": 0.3132060766220093,
+        "pair2_lesion": 0.7366246581077576,
+        "pair2_background": 0.3225291073322296,
+        "pair3_lesion": 0.7359956502914429,
+        "pair3_background": 0.22074037790298462
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.21685399115085602,
+        "donor_relative_norm_change": 0.5068914368748665,
+        "mean_cosine_distance": 0.22175374627113342,
+        "donor_cosine_distance": 0.4583658427000046
+      }
+    },
+    {
+      "key": "BUS-UCLM@FUHI_009",
+      "patient_id": "BUS-UCLM@FUHI",
+      "label": 1,
+      "probabilities": {
+        "original": 0.23138953745365143,
+        "pair0_lesion": 0.23902766406536102,
+        "pair0_background": 0.22967810928821564,
+        "pair1_lesion": 0.22520916163921356,
+        "pair1_background": 0.33062905073165894,
+        "pair2_lesion": 0.18106815218925476,
+        "pair2_background": 0.23147717118263245,
+        "pair3_lesion": 0.22219930589199066,
+        "pair3_background": 0.1997949630022049
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2918476462364197,
+        "donor_relative_norm_change": 0.2669752389192581,
+        "mean_cosine_distance": 0.30565086007118225,
+        "donor_cosine_distance": 0.5771289318799973
+      }
+    },
+    {
+      "key": "BUS-UCLM@HESN_002",
+      "patient_id": "BUS-UCLM@HESN",
+      "label": 0,
+      "probabilities": {
+        "original": 0.0918254554271698,
+        "pair0_lesion": 0.13568177819252014,
+        "pair0_background": 0.09215068072080612,
+        "pair1_lesion": 0.136759415268898,
+        "pair1_background": 0.08024962991476059,
+        "pair2_lesion": 0.14849179983139038,
+        "pair2_background": 0.11877068877220154,
+        "pair3_lesion": 0.11713920533657074,
+        "pair3_background": 0.0705721378326416
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3287864625453949,
+        "donor_relative_norm_change": 0.17059297114610672,
+        "mean_cosine_distance": 0.3379004895687103,
+        "donor_cosine_distance": 0.5344690009951591
+      }
+    },
+    {
+      "key": "BUS-UCLM@HESN_003",
+      "patient_id": "BUS-UCLM@HESN",
+      "label": 0,
+      "probabilities": {
+        "original": 0.8319666385650635,
+        "pair0_lesion": 0.8550592064857483,
+        "pair0_background": 0.8843321800231934,
+        "pair1_lesion": 0.8701801300048828,
+        "pair1_background": 0.835504412651062,
+        "pair2_lesion": 0.8317596316337585,
+        "pair2_background": 0.8899195790290833,
+        "pair3_lesion": 0.8544516563415527,
+        "pair3_background": 0.9269793629646301
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.25271841883659363,
+        "donor_relative_norm_change": 0.1588670089840889,
+        "mean_cosine_distance": 0.25562483072280884,
+        "donor_cosine_distance": 0.39595527946949005
+      }
+    },
+    {
+      "key": "BUS-UCLM@HESN_004",
+      "patient_id": "BUS-UCLM@HESN",
+      "label": 0,
+      "probabilities": {
+        "original": 0.05291678383946419,
+        "pair0_lesion": 0.04508087411522865,
+        "pair0_background": 0.05149094760417938,
+        "pair1_lesion": 0.06265506893396378,
+        "pair1_background": 0.07422450184822083,
+        "pair2_lesion": 0.04107791185379028,
+        "pair2_background": 0.039258748292922974,
+        "pair3_lesion": 0.04403935372829437,
+        "pair3_background": 0.13291096687316895
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.27873846888542175,
+        "donor_relative_norm_change": 0.15065445564687252,
+        "mean_cosine_distance": 0.281035840511322,
+        "donor_cosine_distance": 0.42976831644773483
+      }
+    },
+    {
+      "key": "BUS-UCLM@HESN_005",
+      "patient_id": "BUS-UCLM@HESN",
+      "label": 0,
+      "probabilities": {
+        "original": 0.021082863211631775,
+        "pair0_lesion": 0.018559087067842484,
+        "pair0_background": 0.2171311229467392,
+        "pair1_lesion": 0.01633950136601925,
+        "pair1_background": 0.021718962118029594,
+        "pair2_lesion": 0.013325787149369717,
+        "pair2_background": 0.022620314732193947,
+        "pair3_lesion": 0.015090110711753368,
+        "pair3_background": 0.018925286829471588
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.23926301300525665,
+        "donor_relative_norm_change": 0.1832563616335392,
+        "mean_cosine_distance": 0.24184568226337433,
+        "donor_cosine_distance": 0.4158404543995857
+      }
+    },
+    {
+      "key": "BUS-UCLM@HUBL_003",
+      "patient_id": "BUS-UCLM@HUBL",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9074496626853943,
+        "pair0_lesion": 0.584014892578125,
+        "pair0_background": 0.8911393880844116,
+        "pair1_lesion": 0.7131520509719849,
+        "pair1_background": 0.9353041052818298,
+        "pair2_lesion": 0.6461493372917175,
+        "pair2_background": 0.9411411881446838,
+        "pair3_lesion": 0.5480881333351135,
+        "pair3_background": 0.8970962762832642
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2080337405204773,
+        "donor_relative_norm_change": 0.13797900639474392,
+        "mean_cosine_distance": 0.20103244483470917,
+        "donor_cosine_distance": 0.3356452211737633
+      }
+    },
+    {
+      "key": "BUS-UCLM@HUBL_004",
+      "patient_id": "BUS-UCLM@HUBL",
+      "label": 1,
+      "probabilities": {
+        "original": 0.5442569255828857,
+        "pair0_lesion": 0.09169786423444748,
+        "pair0_background": 0.6822147369384766,
+        "pair1_lesion": 0.1448478102684021,
+        "pair1_background": 0.6366860270500183,
+        "pair2_lesion": 0.10581100732088089,
+        "pair2_background": 0.7455915212631226,
+        "pair3_lesion": 0.11043539643287659,
+        "pair3_background": 0.7053039073944092
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1859058141708374,
+        "donor_relative_norm_change": 0.31948361173272133,
+        "mean_cosine_distance": 0.18750356137752533,
+        "donor_cosine_distance": 0.4241108074784279
+      }
+    },
+    {
+      "key": "BUS-UCLM@HUBL_005",
+      "patient_id": "BUS-UCLM@HUBL",
+      "label": 1,
+      "probabilities": {
+        "original": 0.542271614074707,
+        "pair0_lesion": 0.2091098576784134,
+        "pair0_background": 0.40848085284233093,
+        "pair1_lesion": 0.12689712643623352,
+        "pair1_background": 0.3329761028289795,
+        "pair2_lesion": 0.10775261372327805,
+        "pair2_background": 0.15541498363018036,
+        "pair3_lesion": 0.1426665335893631,
+        "pair3_background": 0.730815052986145
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.21402812004089355,
+        "donor_relative_norm_change": 0.2992587089538574,
+        "mean_cosine_distance": 0.21972768008708954,
+        "donor_cosine_distance": 0.440393902361393
+      }
+    },
+    {
+      "key": "BUS-UCLM@HUBL_006",
+      "patient_id": "BUS-UCLM@HUBL",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9132270812988281,
+        "pair0_lesion": 0.48344290256500244,
+        "pair0_background": 0.8821570873260498,
+        "pair1_lesion": 0.3480868339538574,
+        "pair1_background": 0.9171110987663269,
+        "pair2_lesion": 0.3100387752056122,
+        "pair2_background": 0.9047877788543701,
+        "pair3_lesion": 0.41935640573501587,
+        "pair3_background": 0.9648606181144714
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.18187063932418823,
+        "donor_relative_norm_change": 0.3126067668199539,
+        "mean_cosine_distance": 0.18016688525676727,
+        "donor_cosine_distance": 0.43199989199638367
+      }
+    },
+    {
+      "key": "BUS-UCLM@HUBL_007",
+      "patient_id": "BUS-UCLM@HUBL",
+      "label": 1,
+      "probabilities": {
+        "original": 0.7169306874275208,
+        "pair0_lesion": 0.12597903609275818,
+        "pair0_background": 0.6178720593452454,
+        "pair1_lesion": 0.07026969641447067,
+        "pair1_background": 0.7920573353767395,
+        "pair2_lesion": 0.037980884313583374,
+        "pair2_background": 0.7827669382095337,
+        "pair3_lesion": 0.06542182713747025,
+        "pair3_background": 0.5732342600822449
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.16528934240341187,
+        "donor_relative_norm_change": 0.3033282645046711,
+        "mean_cosine_distance": 0.1646805852651596,
+        "donor_cosine_distance": 0.4055272564291954
+      }
+    },
+    {
+      "key": "BUS-UCLM@HUBL_008",
+      "patient_id": "BUS-UCLM@HUBL",
+      "label": 1,
+      "probabilities": {
+        "original": 0.6989514827728271,
+        "pair0_lesion": 0.2842836081981659,
+        "pair0_background": 0.6864234805107117,
+        "pair1_lesion": 0.2524552345275879,
+        "pair1_background": 0.848365306854248,
+        "pair2_lesion": 0.44729724526405334,
+        "pair2_background": 0.6937917470932007,
+        "pair3_lesion": 0.4863148033618927,
+        "pair3_background": 0.8714720606803894
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.16412943601608276,
+        "donor_relative_norm_change": 0.34775368496775627,
+        "mean_cosine_distance": 0.16506238281726837,
+        "donor_cosine_distance": 0.3943484202027321
+      }
+    },
+    {
+      "key": "BUS-UCLM@HUBL_015",
+      "patient_id": "BUS-UCLM@HUBL",
+      "label": 0,
+      "probabilities": {
+        "original": 0.16340938210487366,
+        "pair0_lesion": 0.2236422300338745,
+        "pair0_background": 0.193976029753685,
+        "pair1_lesion": 0.2557012140750885,
+        "pair1_background": 0.0978943407535553,
+        "pair2_lesion": 0.22637449204921722,
+        "pair2_background": 0.16603991389274597,
+        "pair3_lesion": 0.21057915687561035,
+        "pair3_background": 0.1855563223361969
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.49203285574913025,
+        "donor_relative_norm_change": 0.30260104686021805,
+        "mean_cosine_distance": 0.4961363673210144,
+        "donor_cosine_distance": 0.685222789645195
+      }
+    },
+    {
+      "key": "BUS-UCLM@HUBL_019",
+      "patient_id": "BUS-UCLM@HUBL",
+      "label": 1,
+      "probabilities": {
+        "original": 0.7358744144439697,
+        "pair0_lesion": 0.7375227808952332,
+        "pair0_background": 0.7413013577461243,
+        "pair1_lesion": 0.71705561876297,
+        "pair1_background": 0.6453680992126465,
+        "pair2_lesion": 0.7299486994743347,
+        "pair2_background": 0.6379746794700623,
+        "pair3_lesion": 0.7258645296096802,
+        "pair3_background": 0.6954083442687988
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.16604456305503845,
+        "donor_relative_norm_change": 0.6091426722705364,
+        "mean_cosine_distance": 0.17068111896514893,
+        "donor_cosine_distance": 0.504879966378212
+      }
+    },
+    {
+      "key": "BUS-UCLM@KIFO_004",
+      "patient_id": "BUS-UCLM@KIFO",
+      "label": 0,
+      "probabilities": {
+        "original": 0.30708572268486023,
+        "pair0_lesion": 0.47000718116760254,
+        "pair0_background": 0.25827136635780334,
+        "pair1_lesion": 0.4609987139701843,
+        "pair1_background": 0.3297975957393646,
+        "pair2_lesion": 0.4834156632423401,
+        "pair2_background": 0.2183772474527359,
+        "pair3_lesion": 0.468847393989563,
+        "pair3_background": 0.2231990247964859
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.5550786256790161,
+        "donor_relative_norm_change": 0.3953015170991421,
+        "mean_cosine_distance": 0.5581016540527344,
+        "donor_cosine_distance": 0.6672271937131882
+      }
+    },
+    {
+      "key": "BUS-UCLM@LOTI_001",
+      "patient_id": "BUS-UCLM@LOTI",
+      "label": 1,
+      "probabilities": {
+        "original": 0.22721098363399506,
+        "pair0_lesion": 0.1634492129087448,
+        "pair0_background": 0.10418946295976639,
+        "pair1_lesion": 0.22470152378082275,
+        "pair1_background": 0.29041430354118347,
+        "pair2_lesion": 0.3398436903953552,
+        "pair2_background": 0.3664398789405823,
+        "pair3_lesion": 0.1283874809741974,
+        "pair3_background": 0.15720994770526886
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.13805125653743744,
+        "donor_relative_norm_change": 0.33545809239149094,
+        "mean_cosine_distance": 0.1474808305501938,
+        "donor_cosine_distance": 0.3759344071149826
+      }
+    },
+    {
+      "key": "BUS-UCLM@LOTI_002",
+      "patient_id": "BUS-UCLM@LOTI",
+      "label": 1,
+      "probabilities": {
+        "original": 0.6127738356590271,
+        "pair0_lesion": 0.4617093503475189,
+        "pair0_background": 0.5640971064567566,
+        "pair1_lesion": 0.42507076263427734,
+        "pair1_background": 0.47584858536720276,
+        "pair2_lesion": 0.5785104036331177,
+        "pair2_background": 0.7466685771942139,
+        "pair3_lesion": 0.5626441836357117,
+        "pair3_background": 0.46905753016471863
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.12227016687393188,
+        "donor_relative_norm_change": 0.38354912027716637,
+        "mean_cosine_distance": 0.12180779874324799,
+        "donor_cosine_distance": 0.3694238141179085
+      }
+    },
+    {
+      "key": "BUS-UCLM@LOTI_003",
+      "patient_id": "BUS-UCLM@LOTI",
+      "label": 1,
+      "probabilities": {
+        "original": 0.8678120374679565,
+        "pair0_lesion": 0.5150395035743713,
+        "pair0_background": 0.5965057611465454,
+        "pair1_lesion": 0.8362051844596863,
+        "pair1_background": 0.7446436285972595,
+        "pair2_lesion": 0.867545485496521,
+        "pair2_background": 0.9544790387153625,
+        "pair3_lesion": 0.8643772006034851,
+        "pair3_background": 0.8790683150291443
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.07126101106405258,
+        "donor_relative_norm_change": 0.35417668521404266,
+        "mean_cosine_distance": 0.0630364865064621,
+        "donor_cosine_distance": 0.30192626267671585
+      }
+    },
+    {
+      "key": "BUS-UCLM@LOTI_007",
+      "patient_id": "BUS-UCLM@LOTI",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9511752724647522,
+        "pair0_lesion": 0.7892913222312927,
+        "pair0_background": 0.9452155232429504,
+        "pair1_lesion": 0.7938887476921082,
+        "pair1_background": 0.9676525592803955,
+        "pair2_lesion": 0.691472589969635,
+        "pair2_background": 0.9200911521911621,
+        "pair3_lesion": 0.7467880845069885,
+        "pair3_background": 0.9435742497444153
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.202530175447464,
+        "donor_relative_norm_change": 0.27552876621484756,
+        "mean_cosine_distance": 0.2038961946964264,
+        "donor_cosine_distance": 0.38834695518016815
+      }
+    },
+    {
+      "key": "BUS-UCLM@LOTI_008",
+      "patient_id": "BUS-UCLM@LOTI",
+      "label": 1,
+      "probabilities": {
+        "original": 0.8496120572090149,
+        "pair0_lesion": 0.4967738687992096,
+        "pair0_background": 0.8916343450546265,
+        "pair1_lesion": 0.45026689767837524,
+        "pair1_background": 0.8882641196250916,
+        "pair2_lesion": 0.41553550958633423,
+        "pair2_background": 0.6380681395530701,
+        "pair3_lesion": 0.575581431388855,
+        "pair3_background": 0.801270604133606
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.19598448276519775,
+        "donor_relative_norm_change": 0.21106400340795517,
+        "mean_cosine_distance": 0.19772523641586304,
+        "donor_cosine_distance": 0.3391653969883919
+      }
+    },
+    {
+      "key": "BUS-UCLM@MENE_000",
+      "patient_id": "BUS-UCLM@MENE",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9445635080337524,
+        "pair0_lesion": 0.6695112586021423,
+        "pair0_background": 0.9639339447021484,
+        "pair1_lesion": 0.4127292335033417,
+        "pair1_background": 0.951834499835968,
+        "pair2_lesion": 0.5899581909179688,
+        "pair2_background": 0.9496709704399109,
+        "pair3_lesion": 0.47850847244262695,
+        "pair3_background": 0.9664602279663086
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.16417217254638672,
+        "donor_relative_norm_change": 0.39509980753064156,
+        "mean_cosine_distance": 0.16215117275714874,
+        "donor_cosine_distance": 0.3884969726204872
+      }
+    },
+    {
+      "key": "BUS-UCLM@MENE_001",
+      "patient_id": "BUS-UCLM@MENE",
+      "label": 1,
+      "probabilities": {
+        "original": 0.8040977120399475,
+        "pair0_lesion": 0.33648812770843506,
+        "pair0_background": 0.8620481491088867,
+        "pair1_lesion": 0.3904726803302765,
+        "pair1_background": 0.7848215699195862,
+        "pair2_lesion": 0.42556509375572205,
+        "pair2_background": 0.8921419978141785,
+        "pair3_lesion": 0.4140702486038208,
+        "pair3_background": 0.7153540849685669
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1704052984714508,
+        "donor_relative_norm_change": 0.34137747436761856,
+        "mean_cosine_distance": 0.1629646271467209,
+        "donor_cosine_distance": 0.40732064843177795
+      }
+    },
+    {
+      "key": "BUS-UCLM@MENE_002",
+      "patient_id": "BUS-UCLM@MENE",
+      "label": 1,
+      "probabilities": {
+        "original": 0.5030055046081543,
+        "pair0_lesion": 0.18169359862804413,
+        "pair0_background": 0.7917279601097107,
+        "pair1_lesion": 0.21804794669151306,
+        "pair1_background": 0.46599817276000977,
+        "pair2_lesion": 0.23131996393203735,
+        "pair2_background": 0.747493326663971,
+        "pair3_lesion": 0.2020622342824936,
+        "pair3_background": 0.6012529730796814
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.12298725545406342,
+        "donor_relative_norm_change": 0.2698412425816059,
+        "mean_cosine_distance": 0.12083431333303452,
+        "donor_cosine_distance": 0.3364040404558182
+      }
+    },
+    {
+      "key": "BUS-UCLM@MENE_003",
+      "patient_id": "BUS-UCLM@MENE",
+      "label": 1,
+      "probabilities": {
+        "original": 0.12205159664154053,
+        "pair0_lesion": 0.08164296299219131,
+        "pair0_background": 0.16696807742118835,
+        "pair1_lesion": 0.08999580889940262,
+        "pair1_background": 0.0634186714887619,
+        "pair2_lesion": 0.09441184252500534,
+        "pair2_background": 0.09056677669286728,
+        "pair3_lesion": 0.07660610228776932,
+        "pair3_background": 0.1342029869556427
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.41737598180770874,
+        "donor_relative_norm_change": 0.42558450996875763,
+        "mean_cosine_distance": 0.4166857898235321,
+        "donor_cosine_distance": 0.6162913292646408
+      }
+    },
+    {
+      "key": "BUS-UCLM@MENE_004",
+      "patient_id": "BUS-UCLM@MENE",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9968857169151306,
+        "pair0_lesion": 0.8352369666099548,
+        "pair0_background": 0.9969688057899475,
+        "pair1_lesion": 0.7901067733764648,
+        "pair1_background": 0.9966283440589905,
+        "pair2_lesion": 0.8007352352142334,
+        "pair2_background": 0.9818387031555176,
+        "pair3_lesion": 0.8685603737831116,
+        "pair3_background": 0.998819887638092
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.15558424592018127,
+        "donor_relative_norm_change": 0.3817080482840538,
+        "mean_cosine_distance": 0.15400978922843933,
+        "donor_cosine_distance": 0.3939788043498993
+      }
+    },
+    {
+      "key": "BUS-UCLM@MENE_005",
+      "patient_id": "BUS-UCLM@MENE",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9965420365333557,
+        "pair0_lesion": 0.8517052531242371,
+        "pair0_background": 0.9977587461471558,
+        "pair1_lesion": 0.8277990818023682,
+        "pair1_background": 0.9974719882011414,
+        "pair2_lesion": 0.8659909963607788,
+        "pair2_background": 0.9972448348999023,
+        "pair3_lesion": 0.7671321034431458,
+        "pair3_background": 0.9981352090835571
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.20533351600170135,
+        "donor_relative_norm_change": 0.5793576464056969,
+        "mean_cosine_distance": 0.20592819154262543,
+        "donor_cosine_distance": 0.48458370566368103
+      }
+    },
+    {
+      "key": "BUS-UCLM@MENE_017",
+      "patient_id": "BUS-UCLM@MENE",
+      "label": 0,
+      "probabilities": {
+        "original": 0.6148889064788818,
+        "pair0_lesion": 0.6468502879142761,
+        "pair0_background": 0.6064199805259705,
+        "pair1_lesion": 0.5700249075889587,
+        "pair1_background": 0.528730571269989,
+        "pair2_lesion": 0.6429339051246643,
+        "pair2_background": 0.38312235474586487,
+        "pair3_lesion": 0.6169719696044922,
+        "pair3_background": 0.9191105365753174
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.5612302422523499,
+        "donor_relative_norm_change": 0.339630626142025,
+        "mean_cosine_distance": 0.5654368996620178,
+        "donor_cosine_distance": 0.722253143787384
+      }
+    },
+    {
+      "key": "BUS-UCLM@MENE_018",
+      "patient_id": "BUS-UCLM@MENE",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9414050579071045,
+        "pair0_lesion": 0.6645970940589905,
+        "pair0_background": 0.8945062160491943,
+        "pair1_lesion": 0.7216514945030212,
+        "pair1_background": 0.9657943844795227,
+        "pair2_lesion": 0.7186330556869507,
+        "pair2_background": 0.9704745411872864,
+        "pair3_lesion": 0.6622732281684875,
+        "pair3_background": 0.9267392158508301
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.15604546666145325,
+        "donor_relative_norm_change": 0.3207668960094452,
+        "mean_cosine_distance": 0.1518307626247406,
+        "donor_cosine_distance": 0.37358128279447556
+      }
+    },
+    {
+      "key": "BUS-UCLM@NIRO_000",
+      "patient_id": "BUS-UCLM@NIRO",
+      "label": 0,
+      "probabilities": {
+        "original": 0.6780674457550049,
+        "pair0_lesion": 0.775058388710022,
+        "pair0_background": 0.698052167892456,
+        "pair1_lesion": 0.7313185334205627,
+        "pair1_background": 0.5969624519348145,
+        "pair2_lesion": 0.7358680963516235,
+        "pair2_background": 0.6525648832321167,
+        "pair3_lesion": 0.7244219183921814,
+        "pair3_background": 0.6747634410858154
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2806380093097687,
+        "donor_relative_norm_change": 0.3463920019567013,
+        "mean_cosine_distance": 0.2829325795173645,
+        "donor_cosine_distance": 0.4512726068496704
+      }
+    },
+    {
+      "key": "BUS-UCLM@ORPE_001",
+      "patient_id": "BUS-UCLM@ORPE",
+      "label": 0,
+      "probabilities": {
+        "original": 0.19550982117652893,
+        "pair0_lesion": 0.16927582025527954,
+        "pair0_background": 0.19170260429382324,
+        "pair1_lesion": 0.19127538800239563,
+        "pair1_background": 0.2653038799762726,
+        "pair2_lesion": 0.1818121373653412,
+        "pair2_background": 0.18906797468662262,
+        "pair3_lesion": 0.16582612693309784,
+        "pair3_background": 0.18628400564193726
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.24685965478420258,
+        "donor_relative_norm_change": 0.4023892432451248,
+        "mean_cosine_distance": 0.24999766051769257,
+        "donor_cosine_distance": 0.5419244542717934
+      }
+    },
+    {
+      "key": "BUS-UCLM@ORPE_011",
+      "patient_id": "BUS-UCLM@ORPE",
+      "label": 0,
+      "probabilities": {
+        "original": 0.14587290585041046,
+        "pair0_lesion": 0.2315610945224762,
+        "pair0_background": 0.1567162126302719,
+        "pair1_lesion": 0.19284284114837646,
+        "pair1_background": 0.19450610876083374,
+        "pair2_lesion": 0.214381143450737,
+        "pair2_background": 0.28585830330848694,
+        "pair3_lesion": 0.19559761881828308,
+        "pair3_background": 0.25809067487716675
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3359018564224243,
+        "donor_relative_norm_change": 0.30919574573636055,
+        "mean_cosine_distance": 0.34040170907974243,
+        "donor_cosine_distance": 0.5089807510375977
+      }
+    },
+    {
+      "key": "BUS-UCLM@ORPE_014",
+      "patient_id": "BUS-UCLM@ORPE",
+      "label": 0,
+      "probabilities": {
+        "original": 0.8607461452484131,
+        "pair0_lesion": 0.75548255443573,
+        "pair0_background": 0.7979574799537659,
+        "pair1_lesion": 0.8080008029937744,
+        "pair1_background": 0.925585150718689,
+        "pair2_lesion": 0.7757645845413208,
+        "pair2_background": 0.7649946808815002,
+        "pair3_lesion": 0.817587673664093,
+        "pair3_background": 0.9440687894821167
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2244095355272293,
+        "donor_relative_norm_change": 0.18973175436258316,
+        "mean_cosine_distance": 0.22189907729625702,
+        "donor_cosine_distance": 0.36389582604169846
+      }
+    },
+    {
+      "key": "BUS-UCLM@ORPE_015",
+      "patient_id": "BUS-UCLM@ORPE",
+      "label": 0,
+      "probabilities": {
+        "original": 0.25555384159088135,
+        "pair0_lesion": 0.1663181483745575,
+        "pair0_background": 0.24419410526752472,
+        "pair1_lesion": 0.16813291609287262,
+        "pair1_background": 0.3219795227050781,
+        "pair2_lesion": 0.1521262526512146,
+        "pair2_background": 0.17474552989006042,
+        "pair3_lesion": 0.14722108840942383,
+        "pair3_background": 0.22879642248153687
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.29013681411743164,
+        "donor_relative_norm_change": 0.18175947666168213,
+        "mean_cosine_distance": 0.2933841645717621,
+        "donor_cosine_distance": 0.4253758266568184
+      }
+    },
+    {
+      "key": "BUS-UCLM@ORPE_017",
+      "patient_id": "BUS-UCLM@ORPE",
+      "label": 0,
+      "probabilities": {
+        "original": 0.020539138466119766,
+        "pair0_lesion": 0.04249256104230881,
+        "pair0_background": 0.01709746941924095,
+        "pair1_lesion": 0.04199682176113129,
+        "pair1_background": 0.011717015877366066,
+        "pair2_lesion": 0.04235564172267914,
+        "pair2_background": 0.020677994936704636,
+        "pair3_lesion": 0.041541069746017456,
+        "pair3_background": 0.02136068232357502
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.6172682046890259,
+        "donor_relative_norm_change": 0.5346474125981331,
+        "mean_cosine_distance": 0.6421495079994202,
+        "donor_cosine_distance": 0.7148897051811218
+      }
+    },
+    {
+      "key": "BUS-UCLM@ORPE_019",
+      "patient_id": "BUS-UCLM@ORPE",
+      "label": 0,
+      "probabilities": {
+        "original": 0.598673403263092,
+        "pair0_lesion": 0.6912155747413635,
+        "pair0_background": 0.5674063563346863,
+        "pair1_lesion": 0.6455313563346863,
+        "pair1_background": 0.5474903583526611,
+        "pair2_lesion": 0.6718038320541382,
+        "pair2_background": 0.32076185941696167,
+        "pair3_lesion": 0.7205565571784973,
+        "pair3_background": 0.7503098845481873
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2737644612789154,
+        "donor_relative_norm_change": 0.3115817829966545,
+        "mean_cosine_distance": 0.2751864194869995,
+        "donor_cosine_distance": 0.4510893076658249
+      }
+    },
+    {
+      "key": "BUS-UCLM@ORPE_020",
+      "patient_id": "BUS-UCLM@ORPE",
+      "label": 0,
+      "probabilities": {
+        "original": 0.08287150412797928,
+        "pair0_lesion": 0.43278852105140686,
+        "pair0_background": 0.07063973695039749,
+        "pair1_lesion": 0.447195827960968,
+        "pair1_background": 0.057440537959337234,
+        "pair2_lesion": 0.41891592741012573,
+        "pair2_background": 0.061442501842975616,
+        "pair3_lesion": 0.4561997950077057,
+        "pair3_background": 0.09112808108329773
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.23224161565303802,
+        "donor_relative_norm_change": 0.28667647019028664,
+        "mean_cosine_distance": 0.24844713509082794,
+        "donor_cosine_distance": 0.4548381641507149
+      }
+    },
+    {
+      "key": "BUS-UCLM@ORPE_021",
+      "patient_id": "BUS-UCLM@ORPE",
+      "label": 0,
+      "probabilities": {
+        "original": 0.04200907051563263,
+        "pair0_lesion": 0.6475517153739929,
+        "pair0_background": 0.031864602118730545,
+        "pair1_lesion": 0.6135240197181702,
+        "pair1_background": 0.044107988476753235,
+        "pair2_lesion": 0.6750761270523071,
+        "pair2_background": 0.009215991012752056,
+        "pair3_lesion": 0.6283804178237915,
+        "pair3_background": 0.046125855296850204
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.08172953128814697,
+        "donor_relative_norm_change": 0.3827497363090515,
+        "mean_cosine_distance": 0.06137825921177864,
+        "donor_cosine_distance": 0.3350796401500702
+      }
+    },
+    {
+      "key": "BUS-UCLM@ORPE_022",
+      "patient_id": "BUS-UCLM@ORPE",
+      "label": 0,
+      "probabilities": {
+        "original": 0.5764076113700867,
+        "pair0_lesion": 0.565467894077301,
+        "pair0_background": 0.4391171634197235,
+        "pair1_lesion": 0.542573869228363,
+        "pair1_background": 0.6492037773132324,
+        "pair2_lesion": 0.5566269159317017,
+        "pair2_background": 0.2483861744403839,
+        "pair3_lesion": 0.540597677230835,
+        "pair3_background": 0.796441912651062
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1915455162525177,
+        "donor_relative_norm_change": 0.2049882523715496,
+        "mean_cosine_distance": 0.1963350921869278,
+        "donor_cosine_distance": 0.37843868136405945
+      }
+    },
+    {
+      "key": "BUS-UCLM@ORPE_023",
+      "patient_id": "BUS-UCLM@ORPE",
+      "label": 0,
+      "probabilities": {
+        "original": 0.07056261599063873,
+        "pair0_lesion": 0.06556091457605362,
+        "pair0_background": 0.08464925736188889,
+        "pair1_lesion": 0.08847452700138092,
+        "pair1_background": 0.07931933552026749,
+        "pair2_lesion": 0.07911206036806107,
+        "pair2_background": 0.06688232719898224,
+        "pair3_lesion": 0.07499982416629791,
+        "pair3_background": 0.07984862476587296
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.18488483130931854,
+        "donor_relative_norm_change": 0.23994212970137596,
+        "mean_cosine_distance": 0.18930725753307343,
+        "donor_cosine_distance": 0.3857877068221569
+      }
+    },
+    {
+      "key": "BUS-UCLM@OSCU_012",
+      "patient_id": "BUS-UCLM@OSCU",
+      "label": 0,
+      "probabilities": {
+        "original": 0.21762873232364655,
+        "pair0_lesion": 0.13421300053596497,
+        "pair0_background": 0.1603759527206421,
+        "pair1_lesion": 0.1081952378153801,
+        "pair1_background": 0.1772308647632599,
+        "pair2_lesion": 0.11754751205444336,
+        "pair2_background": 0.18716846406459808,
+        "pair3_lesion": 0.10629947483539581,
+        "pair3_background": 0.2285689413547516
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3204180598258972,
+        "donor_relative_norm_change": 0.22767356038093567,
+        "mean_cosine_distance": 0.31249770522117615,
+        "donor_cosine_distance": 0.4818795546889305
+      }
+    },
+    {
+      "key": "BUS-UCLM@OSCU_013",
+      "patient_id": "BUS-UCLM@OSCU",
+      "label": 0,
+      "probabilities": {
+        "original": 0.3012349307537079,
+        "pair0_lesion": 0.15148577094078064,
+        "pair0_background": 0.46309199929237366,
+        "pair1_lesion": 0.10401759296655655,
+        "pair1_background": 0.5346130728721619,
+        "pair2_lesion": 0.07910776883363724,
+        "pair2_background": 0.37075838446617126,
+        "pair3_lesion": 0.09882546216249466,
+        "pair3_background": 0.5125259757041931
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2714141309261322,
+        "donor_relative_norm_change": 0.20158003643155098,
+        "mean_cosine_distance": 0.2577657103538513,
+        "donor_cosine_distance": 0.3908703923225403
+      }
+    },
+    {
+      "key": "BUS-UCLM@OSCU_014",
+      "patient_id": "BUS-UCLM@OSCU",
+      "label": 0,
+      "probabilities": {
+        "original": 0.0992136299610138,
+        "pair0_lesion": 0.05766557902097702,
+        "pair0_background": 0.08317763358354568,
+        "pair1_lesion": 0.05852696672081947,
+        "pair1_background": 0.17762690782546997,
+        "pair2_lesion": 0.05950732156634331,
+        "pair2_background": 0.058652039617300034,
+        "pair3_lesion": 0.03774791955947876,
+        "pair3_background": 0.18204809725284576
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.20695514976978302,
+        "donor_relative_norm_change": 0.2544911839067936,
+        "mean_cosine_distance": 0.19316016137599945,
+        "donor_cosine_distance": 0.3527858108282089
+      }
+    },
+    {
+      "key": "BUS-UCLM@OSCU_015",
+      "patient_id": "BUS-UCLM@OSCU",
+      "label": 0,
+      "probabilities": {
+        "original": 0.05561457946896553,
+        "pair0_lesion": 0.050711940973997116,
+        "pair0_background": 0.03565013408660889,
+        "pair1_lesion": 0.08188707381486893,
+        "pair1_background": 0.03293555974960327,
+        "pair2_lesion": 0.06194879114627838,
+        "pair2_background": 0.019578009843826294,
+        "pair3_lesion": 0.08996541053056717,
+        "pair3_background": 0.11588039994239807
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.20533916354179382,
+        "donor_relative_norm_change": 0.1977927628904581,
+        "mean_cosine_distance": 0.19466647505760193,
+        "donor_cosine_distance": 0.3272363170981407
+      }
+    },
+    {
+      "key": "BUS-UCLM@OSCU_016",
+      "patient_id": "BUS-UCLM@OSCU",
+      "label": 0,
+      "probabilities": {
+        "original": 0.4041390120983124,
+        "pair0_lesion": 0.12225610017776489,
+        "pair0_background": 0.345551073551178,
+        "pair1_lesion": 0.13129371404647827,
+        "pair1_background": 0.4276488423347473,
+        "pair2_lesion": 0.13097506761550903,
+        "pair2_background": 0.3377220928668976,
+        "pair3_lesion": 0.21443192660808563,
+        "pair3_background": 0.732826828956604
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2179265022277832,
+        "donor_relative_norm_change": 0.18744324520230293,
+        "mean_cosine_distance": 0.2080647349357605,
+        "donor_cosine_distance": 0.3536548316478729
+      }
+    },
+    {
+      "key": "BUS-UCLM@OSCU_017",
+      "patient_id": "BUS-UCLM@OSCU",
+      "label": 0,
+      "probabilities": {
+        "original": 0.033556368201971054,
+        "pair0_lesion": 0.02079661749303341,
+        "pair0_background": 0.033464979380369186,
+        "pair1_lesion": 0.018989084288477898,
+        "pair1_background": 0.024575887247920036,
+        "pair2_lesion": 0.017762288451194763,
+        "pair2_background": 0.015285770408809185,
+        "pair3_lesion": 0.03079889714717865,
+        "pair3_background": 0.040490951389074326
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.20058287680149078,
+        "donor_relative_norm_change": 0.19016574695706367,
+        "mean_cosine_distance": 0.19896996021270752,
+        "donor_cosine_distance": 0.3259323686361313
+      }
+    },
+    {
+      "key": "BUS-UCLM@OSCU_019",
+      "patient_id": "BUS-UCLM@OSCU",
+      "label": 0,
+      "probabilities": {
+        "original": 0.895375669002533,
+        "pair0_lesion": 0.784380316734314,
+        "pair0_background": 0.7204708456993103,
+        "pair1_lesion": 0.7683550119400024,
+        "pair1_background": 0.7805896401405334,
+        "pair2_lesion": 0.821320652961731,
+        "pair2_background": 0.6261293292045593,
+        "pair3_lesion": 0.8046787977218628,
+        "pair3_background": 0.9609813690185547
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.23395128548145294,
+        "donor_relative_norm_change": 0.20166059583425522,
+        "mean_cosine_distance": 0.22463229298591614,
+        "donor_cosine_distance": 0.35448215901851654
+      }
+    },
+    {
+      "key": "BUS-UCLM@OSCU_020",
+      "patient_id": "BUS-UCLM@OSCU",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7366601824760437,
+        "pair0_lesion": 0.3330185115337372,
+        "pair0_background": 0.8030762672424316,
+        "pair1_lesion": 0.25993436574935913,
+        "pair1_background": 0.7671767473220825,
+        "pair2_lesion": 0.27801811695098877,
+        "pair2_background": 0.21852074563503265,
+        "pair3_lesion": 0.38474035263061523,
+        "pair3_background": 0.8653584122657776
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2160435914993286,
+        "donor_relative_norm_change": 0.21460289508104324,
+        "mean_cosine_distance": 0.2045009583234787,
+        "donor_cosine_distance": 0.3726218715310097
+      }
+    },
+    {
+      "key": "BUS-UCLM@OSCU_021",
+      "patient_id": "BUS-UCLM@OSCU",
+      "label": 0,
+      "probabilities": {
+        "original": 0.528411865234375,
+        "pair0_lesion": 0.9411150217056274,
+        "pair0_background": 0.4956738352775574,
+        "pair1_lesion": 0.9640569090843201,
+        "pair1_background": 0.5308106541633606,
+        "pair2_lesion": 0.9451466798782349,
+        "pair2_background": 0.2485790252685547,
+        "pair3_lesion": 0.9270443916320801,
+        "pair3_background": 0.44735440611839294
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.20007315278053284,
+        "donor_relative_norm_change": 0.24981144443154335,
+        "mean_cosine_distance": 0.190141499042511,
+        "donor_cosine_distance": 0.37856917828321457
+      }
+    },
+    {
+      "key": "BUS-UCLM@OSCU_022",
+      "patient_id": "BUS-UCLM@OSCU",
+      "label": 0,
+      "probabilities": {
+        "original": 0.6537878513336182,
+        "pair0_lesion": 0.53626948595047,
+        "pair0_background": 0.6972082853317261,
+        "pair1_lesion": 0.6101914048194885,
+        "pair1_background": 0.7103443145751953,
+        "pair2_lesion": 0.5756938457489014,
+        "pair2_background": 0.4299023449420929,
+        "pair3_lesion": 0.6535181999206543,
+        "pair3_background": 0.643513023853302
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.17080998420715332,
+        "donor_relative_norm_change": 0.11483404040336609,
+        "mean_cosine_distance": 0.15879158675670624,
+        "donor_cosine_distance": 0.29506244510412216
+      }
+    },
+    {
+      "key": "BUS-UCLM@OSCU_023",
+      "patient_id": "BUS-UCLM@OSCU",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9087644219398499,
+        "pair0_lesion": 0.29860368371009827,
+        "pair0_background": 0.8480446934700012,
+        "pair1_lesion": 0.3999478816986084,
+        "pair1_background": 0.8202200531959534,
+        "pair2_lesion": 0.3458906412124634,
+        "pair2_background": 0.6934576034545898,
+        "pair3_lesion": 0.4985823333263397,
+        "pair3_background": 0.8798521161079407
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.21742701530456543,
+        "donor_relative_norm_change": 0.26073288917541504,
+        "mean_cosine_distance": 0.20686517655849457,
+        "donor_cosine_distance": 0.38807472586631775
+      }
+    },
+    {
+      "key": "BUS-UCLM@PAGY_001",
+      "patient_id": "BUS-UCLM@PAGY",
+      "label": 1,
+      "probabilities": {
+        "original": 0.7418197989463806,
+        "pair0_lesion": 0.5864070653915405,
+        "pair0_background": 0.8549360632896423,
+        "pair1_lesion": 0.593632698059082,
+        "pair1_background": 0.8580417037010193,
+        "pair2_lesion": 0.539606511592865,
+        "pair2_background": 0.7702439427375793,
+        "pair3_lesion": 0.5971701145172119,
+        "pair3_background": 0.8392167687416077
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.14477825164794922,
+        "donor_relative_norm_change": 0.31848452240228653,
+        "mean_cosine_distance": 0.14199918508529663,
+        "donor_cosine_distance": 0.39435844123363495
+      }
+    },
+    {
+      "key": "BUS-UCLM@PAGY_003",
+      "patient_id": "BUS-UCLM@PAGY",
+      "label": 1,
+      "probabilities": {
+        "original": 0.5670399069786072,
+        "pair0_lesion": 0.6748504638671875,
+        "pair0_background": 0.8614977598190308,
+        "pair1_lesion": 0.44733357429504395,
+        "pair1_background": 0.7326297163963318,
+        "pair2_lesion": 0.4257948398590088,
+        "pair2_background": 0.8060595989227295,
+        "pair3_lesion": 0.35930633544921875,
+        "pair3_background": 0.28612256050109863
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.14599281549453735,
+        "donor_relative_norm_change": 0.2787056379020214,
+        "mean_cosine_distance": 0.138081356883049,
+        "donor_cosine_distance": 0.32889966666698456
+      }
+    },
+    {
+      "key": "BUS-UCLM@PAGY_004",
+      "patient_id": "BUS-UCLM@PAGY",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9766826629638672,
+        "pair0_lesion": 0.8165046572685242,
+        "pair0_background": 0.9835211038589478,
+        "pair1_lesion": 0.8289161920547485,
+        "pair1_background": 0.9522309303283691,
+        "pair2_lesion": 0.8092092871665955,
+        "pair2_background": 0.9356293678283691,
+        "pair3_lesion": 0.8308372497558594,
+        "pair3_background": 0.9642434120178223
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.12361017614603043,
+        "donor_relative_norm_change": 0.27580247819423676,
+        "mean_cosine_distance": 0.11037863045930862,
+        "donor_cosine_distance": 0.3309130072593689
+      }
+    },
+    {
+      "key": "BUS-UCLM@PAGY_011",
+      "patient_id": "BUS-UCLM@PAGY",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9447455406188965,
+        "pair0_lesion": 0.9068496823310852,
+        "pair0_background": 0.835100531578064,
+        "pair1_lesion": 0.9070503115653992,
+        "pair1_background": 0.855771005153656,
+        "pair2_lesion": 0.9097458124160767,
+        "pair2_background": 0.8957427144050598,
+        "pair3_lesion": 0.9369080662727356,
+        "pair3_background": 0.9357857704162598
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1364547163248062,
+        "donor_relative_norm_change": 0.37767764180898666,
+        "mean_cosine_distance": 0.13301639258861542,
+        "donor_cosine_distance": 0.3546511381864548
+      }
+    },
+    {
+      "key": "BUS-UCLM@PLBA_002",
+      "patient_id": "BUS-UCLM@PLBA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9288722276687622,
+        "pair0_lesion": 0.8042370080947876,
+        "pair0_background": 0.7628223896026611,
+        "pair1_lesion": 0.830654501914978,
+        "pair1_background": 0.8550616502761841,
+        "pair2_lesion": 0.8034232258796692,
+        "pair2_background": 0.8974736332893372,
+        "pair3_lesion": 0.7702109813690186,
+        "pair3_background": 0.7676705718040466
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.16316084563732147,
+        "donor_relative_norm_change": 0.42364364117383957,
+        "mean_cosine_distance": 0.1606055498123169,
+        "donor_cosine_distance": 0.3757651746273041
+      }
+    },
+    {
+      "key": "BUS-UCLM@PLBA_003",
+      "patient_id": "BUS-UCLM@PLBA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7245067358016968,
+        "pair0_lesion": 0.22312192618846893,
+        "pair0_background": 0.7601181864738464,
+        "pair1_lesion": 0.17166481912136078,
+        "pair1_background": 0.7464830875396729,
+        "pair2_lesion": 0.23093563318252563,
+        "pair2_background": 0.7907959818840027,
+        "pair3_lesion": 0.13513429462909698,
+        "pair3_background": 0.6136474013328552
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.14536745846271515,
+        "donor_relative_norm_change": 0.4119228795170784,
+        "mean_cosine_distance": 0.14332334697246552,
+        "donor_cosine_distance": 0.37405167520046234
+      }
+    },
+    {
+      "key": "BUS-UCLM@PLBA_008",
+      "patient_id": "BUS-UCLM@PLBA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.03954365849494934,
+        "pair0_lesion": 0.35454580187797546,
+        "pair0_background": 0.04400777444243431,
+        "pair1_lesion": 0.3567788898944855,
+        "pair1_background": 0.055623479187488556,
+        "pair2_lesion": 0.3670613169670105,
+        "pair2_background": 0.007441797759383917,
+        "pair3_lesion": 0.37704214453697205,
+        "pair3_background": 0.08769048750400543
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.08769911527633667,
+        "donor_relative_norm_change": 0.08815630711615086,
+        "mean_cosine_distance": 0.073143869638443,
+        "donor_cosine_distance": 0.18303930014371872
+      }
+    },
+    {
+      "key": "BUS-UCLM@PLBA_010",
+      "patient_id": "BUS-UCLM@PLBA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.2502304017543793,
+        "pair0_lesion": 0.9301981925964355,
+        "pair0_background": 0.1226787269115448,
+        "pair1_lesion": 0.9285553693771362,
+        "pair1_background": 0.2610478401184082,
+        "pair2_lesion": 0.9375050663948059,
+        "pair2_background": 0.3718867301940918,
+        "pair3_lesion": 0.9192138910293579,
+        "pair3_background": 0.22993634641170502
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1563316434621811,
+        "donor_relative_norm_change": 0.1499199327081442,
+        "mean_cosine_distance": 0.14881546795368195,
+        "donor_cosine_distance": 0.2582149803638458
+      }
+    },
+    {
+      "key": "BUS-UCLM@PLBA_013",
+      "patient_id": "BUS-UCLM@PLBA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.33861881494522095,
+        "pair0_lesion": 0.5831845998764038,
+        "pair0_background": 0.2406642585992813,
+        "pair1_lesion": 0.7175667881965637,
+        "pair1_background": 0.6527135968208313,
+        "pair2_lesion": 0.5102753639221191,
+        "pair2_background": 0.2466917186975479,
+        "pair3_lesion": 0.5419595241546631,
+        "pair3_background": 0.23046669363975525
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.06568273156881332,
+        "donor_relative_norm_change": 0.2452363334596157,
+        "mean_cosine_distance": 0.06401149928569794,
+        "donor_cosine_distance": 0.24609525874257088
+      }
+    },
+    {
+      "key": "BUS-UCLM@PLBA_014",
+      "patient_id": "BUS-UCLM@PLBA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.41647928953170776,
+        "pair0_lesion": 0.45230498909950256,
+        "pair0_background": 0.5174039006233215,
+        "pair1_lesion": 0.4252719283103943,
+        "pair1_background": 0.16176071763038635,
+        "pair2_lesion": 0.43775200843811035,
+        "pair2_background": 0.4065846800804138,
+        "pair3_lesion": 0.40863168239593506,
+        "pair3_background": 0.3743131160736084
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1883656233549118,
+        "donor_relative_norm_change": 0.1658997107297182,
+        "mean_cosine_distance": 0.18316519260406494,
+        "donor_cosine_distance": 0.38412322103977203
+      }
+    },
+    {
+      "key": "BUS-UCLM@PLBA_018",
+      "patient_id": "BUS-UCLM@PLBA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.002786752302199602,
+        "pair0_lesion": 0.05459318310022354,
+        "pair0_background": 0.000923810584936291,
+        "pair1_lesion": 0.0676843598484993,
+        "pair1_background": 0.005373820196837187,
+        "pair2_lesion": 0.0833067074418068,
+        "pair2_background": 0.005105933640152216,
+        "pair3_lesion": 0.037403736263513565,
+        "pair3_background": 0.003254840150475502
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.25414106249809265,
+        "donor_relative_norm_change": 0.32292889803647995,
+        "mean_cosine_distance": 0.25754550099372864,
+        "donor_cosine_distance": 0.45400485396385193
+      }
+    },
+    {
+      "key": "BUS-UCLM@PLBA_019",
+      "patient_id": "BUS-UCLM@PLBA",
+      "label": 0,
+      "probabilities": {
+        "original": 0.32081687450408936,
+        "pair0_lesion": 0.5442132949829102,
+        "pair0_background": 0.19468188285827637,
+        "pair1_lesion": 0.5579519867897034,
+        "pair1_background": 0.38709431886672974,
+        "pair2_lesion": 0.43412500619888306,
+        "pair2_background": 0.14235886931419373,
+        "pair3_lesion": 0.5031815767288208,
+        "pair3_background": 0.41562947630882263
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.08603546768426895,
+        "donor_relative_norm_change": 0.4562048316001892,
+        "mean_cosine_distance": 0.08067645877599716,
+        "donor_cosine_distance": 0.3257968872785568
+      }
+    },
+    {
+      "key": "BUS-UCLM@POFR_011",
+      "patient_id": "BUS-UCLM@POFR",
+      "label": 0,
+      "probabilities": {
+        "original": 0.6529155373573303,
+        "pair0_lesion": 0.8679900169372559,
+        "pair0_background": 0.5509700179100037,
+        "pair1_lesion": 0.7063671350479126,
+        "pair1_background": 0.3708397150039673,
+        "pair2_lesion": 0.8821557760238647,
+        "pair2_background": 0.5020668506622314,
+        "pair3_lesion": 0.8702781200408936,
+        "pair3_background": 0.8115283846855164
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.18515866994857788,
+        "donor_relative_norm_change": 0.39743105322122574,
+        "mean_cosine_distance": 0.17847658693790436,
+        "donor_cosine_distance": 0.4143211767077446
+      }
+    },
+    {
+      "key": "BUS-UCLM@POFR_012",
+      "patient_id": "BUS-UCLM@POFR",
+      "label": 0,
+      "probabilities": {
+        "original": 0.6768777966499329,
+        "pair0_lesion": 0.707414448261261,
+        "pair0_background": 0.5196370482444763,
+        "pair1_lesion": 0.7723057866096497,
+        "pair1_background": 0.6124456524848938,
+        "pair2_lesion": 0.7823964357376099,
+        "pair2_background": 0.2723383605480194,
+        "pair3_lesion": 0.7548984289169312,
+        "pair3_background": 0.5164744257926941
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2352800816297531,
+        "donor_relative_norm_change": 0.2896622344851494,
+        "mean_cosine_distance": 0.2357327938079834,
+        "donor_cosine_distance": 0.45792563259601593
+      }
+    },
+    {
+      "key": "BUS-UCLM@POFR_013",
+      "patient_id": "BUS-UCLM@POFR",
+      "label": 0,
+      "probabilities": {
+        "original": 0.817636251449585,
+        "pair0_lesion": 0.5765283107757568,
+        "pair0_background": 0.854580283164978,
+        "pair1_lesion": 0.49368900060653687,
+        "pair1_background": 0.6761355400085449,
+        "pair2_lesion": 0.5591397285461426,
+        "pair2_background": 0.6288778781890869,
+        "pair3_lesion": 0.6423149108886719,
+        "pair3_background": 0.8960102796554565
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.17878253757953644,
+        "donor_relative_norm_change": 0.5155390501022339,
+        "mean_cosine_distance": 0.17376406490802765,
+        "donor_cosine_distance": 0.46739472448825836
+      }
+    },
+    {
+      "key": "BUS-UCLM@POFR_017",
+      "patient_id": "BUS-UCLM@POFR",
+      "label": 0,
+      "probabilities": {
+        "original": 0.9221124053001404,
+        "pair0_lesion": 0.8992636203765869,
+        "pair0_background": 0.9565901756286621,
+        "pair1_lesion": 0.9099089503288269,
+        "pair1_background": 0.7922177314758301,
+        "pair2_lesion": 0.8903242945671082,
+        "pair2_background": 0.9253147840499878,
+        "pair3_lesion": 0.8552119135856628,
+        "pair3_background": 0.90401291847229
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1991700381040573,
+        "donor_relative_norm_change": 0.32674550265073776,
+        "mean_cosine_distance": 0.20226240158081055,
+        "donor_cosine_distance": 0.40253233909606934
+      }
+    },
+    {
+      "key": "BUS-UCLM@POFR_022",
+      "patient_id": "BUS-UCLM@POFR",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7257563471794128,
+        "pair0_lesion": 0.6197245121002197,
+        "pair0_background": 0.6595397591590881,
+        "pair1_lesion": 0.5889730453491211,
+        "pair1_background": 0.7665003538131714,
+        "pair2_lesion": 0.6278696656227112,
+        "pair2_background": 0.7796247601509094,
+        "pair3_lesion": 0.6235884428024292,
+        "pair3_background": 0.7266449928283691
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.09209556132555008,
+        "donor_relative_norm_change": 0.4447820335626602,
+        "mean_cosine_distance": 0.08644776046276093,
+        "donor_cosine_distance": 0.3335620164871216
+      }
+    },
+    {
+      "key": "BUS-UCLM@RARE_000",
+      "patient_id": "BUS-UCLM@RARE",
+      "label": 0,
+      "probabilities": {
+        "original": 0.6052430272102356,
+        "pair0_lesion": 0.871343195438385,
+        "pair0_background": 0.5458840727806091,
+        "pair1_lesion": 0.7377118468284607,
+        "pair1_background": 0.4408455491065979,
+        "pair2_lesion": 0.7882096767425537,
+        "pair2_background": 0.46849513053894043,
+        "pair3_lesion": 0.769943356513977,
+        "pair3_background": 0.6522494554519653
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2563106417655945,
+        "donor_relative_norm_change": 0.2845563255250454,
+        "mean_cosine_distance": 0.2691382169723511,
+        "donor_cosine_distance": 0.4511347934603691
+      }
+    },
+    {
+      "key": "BUS-UCLM@RARE_001",
+      "patient_id": "BUS-UCLM@RARE",
+      "label": 0,
+      "probabilities": {
+        "original": 0.8292502760887146,
+        "pair0_lesion": 0.835145890712738,
+        "pair0_background": 0.8667994737625122,
+        "pair1_lesion": 0.8314359784126282,
+        "pair1_background": 0.7419863343238831,
+        "pair2_lesion": 0.8886827826499939,
+        "pair2_background": 0.6066867113113403,
+        "pair3_lesion": 0.837576150894165,
+        "pair3_background": 0.8829836845397949
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3267679810523987,
+        "donor_relative_norm_change": 0.3035230413079262,
+        "mean_cosine_distance": 0.3371959328651428,
+        "donor_cosine_distance": 0.5479912310838699
+      }
+    },
+    {
+      "key": "BUS-UCLM@RARE_002",
+      "patient_id": "BUS-UCLM@RARE",
+      "label": 0,
+      "probabilities": {
+        "original": 0.5431696772575378,
+        "pair0_lesion": 0.8046724200248718,
+        "pair0_background": 0.5590091943740845,
+        "pair1_lesion": 0.8033339977264404,
+        "pair1_background": 0.44181010127067566,
+        "pair2_lesion": 0.7569342255592346,
+        "pair2_background": 0.4031303822994232,
+        "pair3_lesion": 0.7774925231933594,
+        "pair3_background": 0.5924906134605408
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.31436288356781006,
+        "donor_relative_norm_change": 0.35785315930843353,
+        "mean_cosine_distance": 0.33186542987823486,
+        "donor_cosine_distance": 0.564564436674118
+      }
+    },
+    {
+      "key": "BUS-UCLM@RARE_003",
+      "patient_id": "BUS-UCLM@RARE",
+      "label": 0,
+      "probabilities": {
+        "original": 0.36399486660957336,
+        "pair0_lesion": 0.6454476118087769,
+        "pair0_background": 0.407167911529541,
+        "pair1_lesion": 0.5414092540740967,
+        "pair1_background": 0.23069918155670166,
+        "pair2_lesion": 0.5514047145843506,
+        "pair2_background": 0.3444801867008209,
+        "pair3_lesion": 0.7202155590057373,
+        "pair3_background": 0.5053386092185974
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.32598793506622314,
+        "donor_relative_norm_change": 0.3176206983625889,
+        "mean_cosine_distance": 0.3402847349643707,
+        "donor_cosine_distance": 0.5503746569156647
+      }
+    },
+    {
+      "key": "BUS-UCLM@RARE_004",
+      "patient_id": "BUS-UCLM@RARE",
+      "label": 0,
+      "probabilities": {
+        "original": 0.8931308388710022,
+        "pair0_lesion": 0.9546124339103699,
+        "pair0_background": 0.9226881265640259,
+        "pair1_lesion": 0.9002326130867004,
+        "pair1_background": 0.7047021389007568,
+        "pair2_lesion": 0.8811533451080322,
+        "pair2_background": 0.8218135833740234,
+        "pair3_lesion": 0.8314083814620972,
+        "pair3_background": 0.7760595679283142
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.31448352336883545,
+        "donor_relative_norm_change": 0.32718560844659805,
+        "mean_cosine_distance": 0.32967206835746765,
+        "donor_cosine_distance": 0.5339159369468689
+      }
+    },
+    {
+      "key": "BUS-UCLM@SECH_008",
+      "patient_id": "BUS-UCLM@SECH",
+      "label": 0,
+      "probabilities": {
+        "original": 0.8155648708343506,
+        "pair0_lesion": 0.9426240921020508,
+        "pair0_background": 0.8505204916000366,
+        "pair1_lesion": 0.960091233253479,
+        "pair1_background": 0.868138313293457,
+        "pair2_lesion": 0.952529788017273,
+        "pair2_background": 0.46446356177330017,
+        "pair3_lesion": 0.9693936109542847,
+        "pair3_background": 0.8694989681243896
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2749229967594147,
+        "donor_relative_norm_change": 0.4071682468056679,
+        "mean_cosine_distance": 0.2714017927646637,
+        "donor_cosine_distance": 0.47416093945503235
+      }
+    },
+    {
+      "key": "BUS-UCLM@SECH_009",
+      "patient_id": "BUS-UCLM@SECH",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7952761650085449,
+        "pair0_lesion": 0.8434236645698547,
+        "pair0_background": 0.712030291557312,
+        "pair1_lesion": 0.8431332111358643,
+        "pair1_background": 0.8231945633888245,
+        "pair2_lesion": 0.8050800561904907,
+        "pair2_background": 0.1061306968331337,
+        "pair3_lesion": 0.8718412518501282,
+        "pair3_background": 0.8870028853416443
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1596381664276123,
+        "donor_relative_norm_change": 0.4934519827365875,
+        "mean_cosine_distance": 0.16015686094760895,
+        "donor_cosine_distance": 0.4219505712389946
+      }
+    },
+    {
+      "key": "BUS-UCLM@SECH_010",
+      "patient_id": "BUS-UCLM@SECH",
+      "label": 0,
+      "probabilities": {
+        "original": 0.8018631339073181,
+        "pair0_lesion": 0.4895326793193817,
+        "pair0_background": 0.8326169848442078,
+        "pair1_lesion": 0.3469659090042114,
+        "pair1_background": 0.7542538046836853,
+        "pair2_lesion": 0.3369976878166199,
+        "pair2_background": 0.5599931478500366,
+        "pair3_lesion": 0.44357332587242126,
+        "pair3_background": 0.6879773139953613
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.274351567029953,
+        "donor_relative_norm_change": 0.3644575923681259,
+        "mean_cosine_distance": 0.27135178446769714,
+        "donor_cosine_distance": 0.4987199380993843
+      }
+    },
+    {
+      "key": "BUS-UCLM@SECH_011",
+      "patient_id": "BUS-UCLM@SECH",
+      "label": 0,
+      "probabilities": {
+        "original": 0.6358495354652405,
+        "pair0_lesion": 0.9216599464416504,
+        "pair0_background": 0.6796040534973145,
+        "pair1_lesion": 0.9018315672874451,
+        "pair1_background": 0.6647866368293762,
+        "pair2_lesion": 0.88742995262146,
+        "pair2_background": 0.6657654047012329,
+        "pair3_lesion": 0.9361534714698792,
+        "pair3_background": 0.7840198874473572
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.23945297300815582,
+        "donor_relative_norm_change": 0.4138594716787338,
+        "mean_cosine_distance": 0.24179644882678986,
+        "donor_cosine_distance": 0.49888376891613007
+      }
+    },
+    {
+      "key": "BUS-UCLM@SECH_012",
+      "patient_id": "BUS-UCLM@SECH",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7593330144882202,
+        "pair0_lesion": 0.8875612020492554,
+        "pair0_background": 0.7398070693016052,
+        "pair1_lesion": 0.8930142521858215,
+        "pair1_background": 0.789089024066925,
+        "pair2_lesion": 0.8853779435157776,
+        "pair2_background": 0.5420225262641907,
+        "pair3_lesion": 0.8979213833808899,
+        "pair3_background": 0.7804027795791626
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2153611183166504,
+        "donor_relative_norm_change": 0.48793091624975204,
+        "mean_cosine_distance": 0.20506799221038818,
+        "donor_cosine_distance": 0.5300047025084496
+      }
+    },
+    {
+      "key": "BUS-UCLM@SIBA_000",
+      "patient_id": "BUS-UCLM@SIBA",
+      "label": 1,
+      "probabilities": {
+        "original": 0.7230151295661926,
+        "pair0_lesion": 0.5883172750473022,
+        "pair0_background": 0.7699403762817383,
+        "pair1_lesion": 0.5880071520805359,
+        "pair1_background": 0.7130650281906128,
+        "pair2_lesion": 0.570712685585022,
+        "pair2_background": 0.6428033113479614,
+        "pair3_lesion": 0.6429457664489746,
+        "pair3_background": 0.7747964262962341
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.12049981951713562,
+        "donor_relative_norm_change": 0.5358213819563389,
+        "mean_cosine_distance": 0.10692912340164185,
+        "donor_cosine_distance": 0.4333083927631378
+      }
+    },
+    {
+      "key": "BUS-UCLM@SIBA_001",
+      "patient_id": "BUS-UCLM@SIBA",
+      "label": 1,
+      "probabilities": {
+        "original": 0.29020652174949646,
+        "pair0_lesion": 0.22341859340667725,
+        "pair0_background": 0.2774006128311157,
+        "pair1_lesion": 0.23651964962482452,
+        "pair1_background": 0.3667207360267639,
+        "pair2_lesion": 0.21734550595283508,
+        "pair2_background": 0.39024755358695984,
+        "pair3_lesion": 0.23190590739250183,
+        "pair3_background": 0.28715279698371887
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.16575747728347778,
+        "donor_relative_norm_change": 0.4554012678563595,
+        "mean_cosine_distance": 0.16914653778076172,
+        "donor_cosine_distance": 0.47754933685064316
+      }
+    },
+    {
+      "key": "BUS-UCLM@SIBA_002",
+      "patient_id": "BUS-UCLM@SIBA",
+      "label": 1,
+      "probabilities": {
+        "original": 0.8733460903167725,
+        "pair0_lesion": 0.7630302906036377,
+        "pair0_background": 0.16754648089408875,
+        "pair1_lesion": 0.7435540556907654,
+        "pair1_background": 0.8591910600662231,
+        "pair2_lesion": 0.7568922638893127,
+        "pair2_background": 0.9103363156318665,
+        "pair3_lesion": 0.7579900622367859,
+        "pair3_background": 0.8619410991668701
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2747634947299957,
+        "donor_relative_norm_change": 0.2680441364645958,
+        "mean_cosine_distance": 0.2699204087257385,
+        "donor_cosine_distance": 0.4928234592080116
+      }
+    },
+    {
+      "key": "BUS-UCLM@SIBA_003",
+      "patient_id": "BUS-UCLM@SIBA",
+      "label": 1,
+      "probabilities": {
+        "original": 0.22835789620876312,
+        "pair0_lesion": 0.15954725444316864,
+        "pair0_background": 0.22268348932266235,
+        "pair1_lesion": 0.18960119783878326,
+        "pair1_background": 0.2647269368171692,
+        "pair2_lesion": 0.15867513418197632,
+        "pair2_background": 0.1318727731704712,
+        "pair3_lesion": 0.16746513545513153,
+        "pair3_background": 0.47784873843193054
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.35459646582603455,
+        "donor_relative_norm_change": 0.4209844246506691,
+        "mean_cosine_distance": 0.36966678500175476,
+        "donor_cosine_distance": 0.508827731013298
+      }
+    },
+    {
+      "key": "BUS-UCLM@SIBA_004",
+      "patient_id": "BUS-UCLM@SIBA",
+      "label": 1,
+      "probabilities": {
+        "original": 0.3510853946208954,
+        "pair0_lesion": 0.17320172488689423,
+        "pair0_background": 0.13256169855594635,
+        "pair1_lesion": 0.17140954732894897,
+        "pair1_background": 0.3945399224758148,
+        "pair2_lesion": 0.15031950175762177,
+        "pair2_background": 0.41809508204460144,
+        "pair3_lesion": 0.13560177385807037,
+        "pair3_background": 0.29033300280570984
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3788745105266571,
+        "donor_relative_norm_change": 0.4205145537853241,
+        "mean_cosine_distance": 0.3757627010345459,
+        "donor_cosine_distance": 0.6375637352466583
+      }
+    },
+    {
+      "key": "BUS-UCLM@SIBA_005",
+      "patient_id": "BUS-UCLM@SIBA",
+      "label": 1,
+      "probabilities": {
+        "original": 0.3384777009487152,
+        "pair0_lesion": 0.2050020545721054,
+        "pair0_background": 0.39466169476509094,
+        "pair1_lesion": 0.21838228404521942,
+        "pair1_background": 0.3648114502429962,
+        "pair2_lesion": 0.21554285287857056,
+        "pair2_background": 0.23976975679397583,
+        "pair3_lesion": 0.2107527256011963,
+        "pair3_background": 0.6803256273269653
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2944232225418091,
+        "donor_relative_norm_change": 0.2907697595655918,
+        "mean_cosine_distance": 0.29247698187828064,
+        "donor_cosine_distance": 0.49584102630615234
+      }
+    },
+    {
+      "key": "BUS-UCLM@SIBA_006",
+      "patient_id": "BUS-UCLM@SIBA",
+      "label": 1,
+      "probabilities": {
+        "original": 0.17274056375026703,
+        "pair0_lesion": 0.08321360498666763,
+        "pair0_background": 0.15103848278522491,
+        "pair1_lesion": 0.08022299408912659,
+        "pair1_background": 0.12301535904407501,
+        "pair2_lesion": 0.08016259968280792,
+        "pair2_background": 0.13456809520721436,
+        "pair3_lesion": 0.08477813005447388,
+        "pair3_background": 0.2637385129928589
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.27000078558921814,
+        "donor_relative_norm_change": 0.36460594832897186,
+        "mean_cosine_distance": 0.26563528180122375,
+        "donor_cosine_distance": 0.49462057650089264
+      }
+    },
+    {
+      "key": "BUS-UCLM@SIBA_007",
+      "patient_id": "BUS-UCLM@SIBA",
+      "label": 1,
+      "probabilities": {
+        "original": 0.31861916184425354,
+        "pair0_lesion": 0.29806235432624817,
+        "pair0_background": 0.40499240159988403,
+        "pair1_lesion": 0.22458352148532867,
+        "pair1_background": 0.29837408661842346,
+        "pair2_lesion": 0.3035059869289398,
+        "pair2_background": 0.27471309900283813,
+        "pair3_lesion": 0.2716556489467621,
+        "pair3_background": 0.2808397710323334
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2599344253540039,
+        "donor_relative_norm_change": 0.23954796232283115,
+        "mean_cosine_distance": 0.26838114857673645,
+        "donor_cosine_distance": 0.4783672168850899
+      }
+    },
+    {
+      "key": "BUS-UCLM@SIBA_008",
+      "patient_id": "BUS-UCLM@SIBA",
+      "label": 1,
+      "probabilities": {
+        "original": 0.3283621072769165,
+        "pair0_lesion": 0.21880297362804413,
+        "pair0_background": 0.3026522994041443,
+        "pair1_lesion": 0.22768424451351166,
+        "pair1_background": 0.32246363162994385,
+        "pair2_lesion": 0.2606653571128845,
+        "pair2_background": 0.2117188721895218,
+        "pair3_lesion": 0.2716313898563385,
+        "pair3_background": 0.7486779093742371
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3072446584701538,
+        "donor_relative_norm_change": 0.3163304552435875,
+        "mean_cosine_distance": 0.32475918531417847,
+        "donor_cosine_distance": 0.5573774576187134
+      }
+    },
+    {
+      "key": "BUS-UCLM@STSP_001",
+      "patient_id": "BUS-UCLM@STSP",
+      "label": 0,
+      "probabilities": {
+        "original": 0.35583776235580444,
+        "pair0_lesion": 0.2845155894756317,
+        "pair0_background": 0.34969615936279297,
+        "pair1_lesion": 0.33855152130126953,
+        "pair1_background": 0.36218923330307007,
+        "pair2_lesion": 0.2840382754802704,
+        "pair2_background": 0.6274589896202087,
+        "pair3_lesion": 0.29636484384536743,
+        "pair3_background": 0.36673951148986816
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3118245303630829,
+        "donor_relative_norm_change": 0.30119813606143,
+        "mean_cosine_distance": 0.30924391746520996,
+        "donor_cosine_distance": 0.48187703639268875
+      }
+    },
+    {
+      "key": "BUS-UCLM@STSP_002",
+      "patient_id": "BUS-UCLM@STSP",
+      "label": 0,
+      "probabilities": {
+        "original": 0.30527374148368835,
+        "pair0_lesion": 0.16702234745025635,
+        "pair0_background": 0.28212451934814453,
+        "pair1_lesion": 0.1778889000415802,
+        "pair1_background": 0.3766023516654968,
+        "pair2_lesion": 0.16892683506011963,
+        "pair2_background": 0.3643150329589844,
+        "pair3_lesion": 0.15758809447288513,
+        "pair3_background": 0.28070542216300964
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3215632140636444,
+        "donor_relative_norm_change": 0.4666869007050991,
+        "mean_cosine_distance": 0.3290995657444,
+        "donor_cosine_distance": 0.5593691021203995
+      }
+    },
+    {
+      "key": "BUS-UCLM@STSP_003",
+      "patient_id": "BUS-UCLM@STSP",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7201422452926636,
+        "pair0_lesion": 0.8149300813674927,
+        "pair0_background": 0.7949489951133728,
+        "pair1_lesion": 0.8217074275016785,
+        "pair1_background": 0.6892096400260925,
+        "pair2_lesion": 0.809216320514679,
+        "pair2_background": 0.5521272420883179,
+        "pair3_lesion": 0.7510371208190918,
+        "pair3_background": 0.7511104941368103
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.33287447690963745,
+        "donor_relative_norm_change": 0.31903984397649765,
+        "mean_cosine_distance": 0.3377114236354828,
+        "donor_cosine_distance": 0.48278649896383286
+      }
+    },
+    {
+      "key": "BUS-UCLM@STSP_004",
+      "patient_id": "BUS-UCLM@STSP",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7017971277236938,
+        "pair0_lesion": 0.8097930550575256,
+        "pair0_background": 0.727735698223114,
+        "pair1_lesion": 0.7405849695205688,
+        "pair1_background": 0.6812054514884949,
+        "pair2_lesion": 0.7925447225570679,
+        "pair2_background": 0.690380871295929,
+        "pair3_lesion": 0.7653547525405884,
+        "pair3_background": 0.7612967491149902
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3716052174568176,
+        "donor_relative_norm_change": 0.38409949839115143,
+        "mean_cosine_distance": 0.3769286870956421,
+        "donor_cosine_distance": 0.5475879013538361
+      }
+    },
+    {
+      "key": "BUS-UCLM@STSP_018",
+      "patient_id": "BUS-UCLM@STSP",
+      "label": 0,
+      "probabilities": {
+        "original": 0.3544470965862274,
+        "pair0_lesion": 0.17635995149612427,
+        "pair0_background": 0.42047587037086487,
+        "pair1_lesion": 0.21735157072544098,
+        "pair1_background": 0.3405047059059143,
+        "pair2_lesion": 0.24493928253650665,
+        "pair2_background": 0.4541851282119751,
+        "pair3_lesion": 0.18146324157714844,
+        "pair3_background": 0.28750473260879517
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.27732786536216736,
+        "donor_relative_norm_change": 0.3032621182501316,
+        "mean_cosine_distance": 0.27564945816993713,
+        "donor_cosine_distance": 0.4720716029405594
+      }
+    },
+    {
+      "key": "BUS-UCLM@STSP_019",
+      "patient_id": "BUS-UCLM@STSP",
+      "label": 0,
+      "probabilities": {
+        "original": 0.5467218160629272,
+        "pair0_lesion": 0.7203902006149292,
+        "pair0_background": 0.6841737627983093,
+        "pair1_lesion": 0.5247761011123657,
+        "pair1_background": 0.40198376774787903,
+        "pair2_lesion": 0.5053704380989075,
+        "pair2_background": 0.3787294924259186,
+        "pair3_lesion": 0.43318435549736023,
+        "pair3_background": 0.5450637936592102
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.30385327339172363,
+        "donor_relative_norm_change": 0.35402680933475494,
+        "mean_cosine_distance": 0.3062156140804291,
+        "donor_cosine_distance": 0.5119699314236641
+      }
+    },
+    {
+      "key": "BUS-UCLM@STSP_020",
+      "patient_id": "BUS-UCLM@STSP",
+      "label": 0,
+      "probabilities": {
+        "original": 0.5196071267127991,
+        "pair0_lesion": 0.4356846511363983,
+        "pair0_background": 0.6057769656181335,
+        "pair1_lesion": 0.27495911717414856,
+        "pair1_background": 0.24343383312225342,
+        "pair2_lesion": 0.46018415689468384,
+        "pair2_background": 0.6917109489440918,
+        "pair3_lesion": 0.45102062821388245,
+        "pair3_background": 0.673024594783783
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3160027861595154,
+        "donor_relative_norm_change": 0.2991848662495613,
+        "mean_cosine_distance": 0.31826433539390564,
+        "donor_cosine_distance": 0.5156445205211639
+      }
+    },
+    {
+      "key": "BUS-UCLM@TOCI_003",
+      "patient_id": "BUS-UCLM@TOCI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.5839062929153442,
+        "pair0_lesion": 0.5085474848747253,
+        "pair0_background": 0.7448295950889587,
+        "pair1_lesion": 0.4335736930370331,
+        "pair1_background": 0.4895640015602112,
+        "pair2_lesion": 0.4931063950061798,
+        "pair2_background": 0.6341226100921631,
+        "pair3_lesion": 0.521337628364563,
+        "pair3_background": 0.7029151916503906
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.16077768802642822,
+        "donor_relative_norm_change": 0.3203529790043831,
+        "mean_cosine_distance": 0.1519017219543457,
+        "donor_cosine_distance": 0.3594931364059448
+      }
+    },
+    {
+      "key": "BUS-UCLM@TOCI_005",
+      "patient_id": "BUS-UCLM@TOCI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.40152841806411743,
+        "pair0_lesion": 0.47226348519325256,
+        "pair0_background": 0.15734228491783142,
+        "pair1_lesion": 0.44284993410110474,
+        "pair1_background": 0.42331135272979736,
+        "pair2_lesion": 0.5337892770767212,
+        "pair2_background": 0.4211200475692749,
+        "pair3_lesion": 0.4210938811302185,
+        "pair3_background": 0.3016259968280792
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2597026228904724,
+        "donor_relative_norm_change": 0.22353577613830566,
+        "mean_cosine_distance": 0.25520259141921997,
+        "donor_cosine_distance": 0.3921411633491516
+      }
+    },
+    {
+      "key": "BUS-UCLM@TOCI_012",
+      "patient_id": "BUS-UCLM@TOCI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7321071624755859,
+        "pair0_lesion": 0.7040626406669617,
+        "pair0_background": 0.7422658801078796,
+        "pair1_lesion": 0.6745848059654236,
+        "pair1_background": 0.7214419841766357,
+        "pair2_lesion": 0.7176094055175781,
+        "pair2_background": 0.6341942548751831,
+        "pair3_lesion": 0.6811689138412476,
+        "pair3_background": 0.7213956713676453
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.37463539838790894,
+        "donor_relative_norm_change": 0.19485646858811378,
+        "mean_cosine_distance": 0.362493634223938,
+        "donor_cosine_distance": 0.6765822023153305
+      }
+    },
+    {
+      "key": "BUS-UCLM@TOCI_013",
+      "patient_id": "BUS-UCLM@TOCI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.4318363666534424,
+        "pair0_lesion": 0.3352954387664795,
+        "pair0_background": 0.4996364712715149,
+        "pair1_lesion": 0.31497690081596375,
+        "pair1_background": 0.43153560161590576,
+        "pair2_lesion": 0.3214276432991028,
+        "pair2_background": 0.2691045105457306,
+        "pair3_lesion": 0.3184354305267334,
+        "pair3_background": 0.4407256543636322
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.36994022130966187,
+        "donor_relative_norm_change": 0.29200422763824463,
+        "mean_cosine_distance": 0.36604785919189453,
+        "donor_cosine_distance": 0.47942401468753815
+      }
+    },
+    {
+      "key": "BUS-UCLM@TOCI_020",
+      "patient_id": "BUS-UCLM@TOCI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7721660137176514,
+        "pair0_lesion": 0.8106655478477478,
+        "pair0_background": 0.8291714191436768,
+        "pair1_lesion": 0.7867027521133423,
+        "pair1_background": 0.7661301493644714,
+        "pair2_lesion": 0.8062787652015686,
+        "pair2_background": 0.5693276524543762,
+        "pair3_lesion": 0.8066697716712952,
+        "pair3_background": 0.8343680500984192
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.14120879769325256,
+        "donor_relative_norm_change": 0.1706123910844326,
+        "mean_cosine_distance": 0.12703105807304382,
+        "donor_cosine_distance": 0.3015916645526886
+      }
+    },
+    {
+      "key": "BUS-UCLM@TOCI_021",
+      "patient_id": "BUS-UCLM@TOCI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.3645782768726349,
+        "pair0_lesion": 0.5218126177787781,
+        "pair0_background": 0.38999101519584656,
+        "pair1_lesion": 0.5087593197822571,
+        "pair1_background": 0.34336814284324646,
+        "pair2_lesion": 0.5300377011299133,
+        "pair2_background": 0.2436741590499878,
+        "pair3_lesion": 0.5033085942268372,
+        "pair3_background": 0.4597400724887848
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2353622317314148,
+        "donor_relative_norm_change": 0.17713220044970512,
+        "mean_cosine_distance": 0.2175084948539734,
+        "donor_cosine_distance": 0.2911859378218651
+      }
+    },
+    {
+      "key": "BUS-UCLM@TOCI_022",
+      "patient_id": "BUS-UCLM@TOCI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.1115926206111908,
+        "pair0_lesion": 0.3092546761035919,
+        "pair0_background": 0.15115787088871002,
+        "pair1_lesion": 0.26395902037620544,
+        "pair1_background": 0.09503703564405441,
+        "pair2_lesion": 0.3525841236114502,
+        "pair2_background": 0.07513105124235153,
+        "pair3_lesion": 0.30560004711151123,
+        "pair3_background": 0.28869709372520447
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.4014274477958679,
+        "donor_relative_norm_change": 0.21164872497320175,
+        "mean_cosine_distance": 0.4039764702320099,
+        "donor_cosine_distance": 0.5359706282615662
+      }
+    },
+    {
+      "key": "BUS-UCLM@TOCI_023",
+      "patient_id": "BUS-UCLM@TOCI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.39596760272979736,
+        "pair0_lesion": 0.3562811613082886,
+        "pair0_background": 0.3694572150707245,
+        "pair1_lesion": 0.34454676508903503,
+        "pair1_background": 0.479950487613678,
+        "pair2_lesion": 0.33210650086402893,
+        "pair2_background": 0.3647712469100952,
+        "pair3_lesion": 0.3360871970653534,
+        "pair3_background": 0.5168063640594482
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2551059424877167,
+        "donor_relative_norm_change": 0.2791207768023014,
+        "mean_cosine_distance": 0.24227824807167053,
+        "donor_cosine_distance": 0.4373047575354576
+      }
+    },
+    {
+      "key": "BUS-UCLM@TOCI_024",
+      "patient_id": "BUS-UCLM@TOCI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.8886047005653381,
+        "pair0_lesion": 0.8220328688621521,
+        "pair0_background": 0.9050597548484802,
+        "pair1_lesion": 0.7783975005149841,
+        "pair1_background": 0.8189815878868103,
+        "pair2_lesion": 0.865333616733551,
+        "pair2_background": 0.8775057196617126,
+        "pair3_lesion": 0.7794638872146606,
+        "pair3_background": 0.9551300406455994
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.24832674860954285,
+        "donor_relative_norm_change": 0.3049689419567585,
+        "mean_cosine_distance": 0.23295141756534576,
+        "donor_cosine_distance": 0.41039056330919266
+      }
+    },
+    {
+      "key": "BUS-UCLM@TOCI_031",
+      "patient_id": "BUS-UCLM@TOCI",
+      "label": 0,
+      "probabilities": {
+        "original": 0.8661448955535889,
+        "pair0_lesion": 0.7637214660644531,
+        "pair0_background": 0.92207270860672,
+        "pair1_lesion": 0.719590425491333,
+        "pair1_background": 0.890179455280304,
+        "pair2_lesion": 0.7180250287055969,
+        "pair2_background": 0.703449010848999,
+        "pair3_lesion": 0.7168781161308289,
+        "pair3_background": 0.949503481388092
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1960146129131317,
+        "donor_relative_norm_change": 0.19219238683581352,
+        "mean_cosine_distance": 0.18074314296245575,
+        "donor_cosine_distance": 0.33463191986083984
+      }
+    },
+    {
+      "key": "BUS-UCLM@UNCU_002",
+      "patient_id": "BUS-UCLM@UNCU",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9173076748847961,
+        "pair0_lesion": 0.7944211363792419,
+        "pair0_background": 0.9479618072509766,
+        "pair1_lesion": 0.8022071719169617,
+        "pair1_background": 0.8158454895019531,
+        "pair2_lesion": 0.859465479850769,
+        "pair2_background": 0.9472302794456482,
+        "pair3_lesion": 0.8348936438560486,
+        "pair3_background": 0.91446453332901
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.15353098511695862,
+        "donor_relative_norm_change": 0.3404776528477669,
+        "mean_cosine_distance": 0.1514860987663269,
+        "donor_cosine_distance": 0.3795716390013695
+      }
+    },
+    {
+      "key": "BUS-UCLM@UNCU_003",
+      "patient_id": "BUS-UCLM@UNCU",
+      "label": 1,
+      "probabilities": {
+        "original": 0.4055851399898529,
+        "pair0_lesion": 0.2760002315044403,
+        "pair0_background": 0.45995938777923584,
+        "pair1_lesion": 0.27475523948669434,
+        "pair1_background": 0.21111419796943665,
+        "pair2_lesion": 0.26867416501045227,
+        "pair2_background": 0.43027132749557495,
+        "pair3_lesion": 0.3490390181541443,
+        "pair3_background": 0.3563947081565857
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.20388829708099365,
+        "donor_relative_norm_change": 0.2570239156484604,
+        "mean_cosine_distance": 0.20624606311321259,
+        "donor_cosine_distance": 0.42335884273052216
+      }
+    },
+    {
+      "key": "BUS-UCLM@UNCU_004",
+      "patient_id": "BUS-UCLM@UNCU",
+      "label": 1,
+      "probabilities": {
+        "original": 0.15510393679141998,
+        "pair0_lesion": 0.22722791135311127,
+        "pair0_background": 0.4262498915195465,
+        "pair1_lesion": 0.24424207210540771,
+        "pair1_background": 0.14362528920173645,
+        "pair2_lesion": 0.192460834980011,
+        "pair2_background": 0.19921427965164185,
+        "pair3_lesion": 0.32063114643096924,
+        "pair3_background": 0.11686250567436218
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.22335213422775269,
+        "donor_relative_norm_change": 0.3789919912815094,
+        "mean_cosine_distance": 0.22883187234401703,
+        "donor_cosine_distance": 0.4954022988677025
+      }
+    },
+    {
+      "key": "BUS-UCLM@UNCU_005",
+      "patient_id": "BUS-UCLM@UNCU",
+      "label": 1,
+      "probabilities": {
+        "original": 0.8798335790634155,
+        "pair0_lesion": 0.8470388650894165,
+        "pair0_background": 0.8478270769119263,
+        "pair1_lesion": 0.8302875757217407,
+        "pair1_background": 0.8857530355453491,
+        "pair2_lesion": 0.8289499282836914,
+        "pair2_background": 0.8489978909492493,
+        "pair3_lesion": 0.848619818687439,
+        "pair3_background": 0.8960263729095459
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.1684107482433319,
+        "donor_relative_norm_change": 0.45653000846505165,
+        "mean_cosine_distance": 0.16231930255889893,
+        "donor_cosine_distance": 0.4032820425927639
+      }
+    },
+    {
+      "key": "BUS-UCLM@UNCU_006",
+      "patient_id": "BUS-UCLM@UNCU",
+      "label": 1,
+      "probabilities": {
+        "original": 0.9583332538604736,
+        "pair0_lesion": 0.9554194808006287,
+        "pair0_background": 0.9680972099304199,
+        "pair1_lesion": 0.9574044942855835,
+        "pair1_background": 0.7932066321372986,
+        "pair2_lesion": 0.9498651623725891,
+        "pair2_background": 0.970923125743866,
+        "pair3_lesion": 0.9421864151954651,
+        "pair3_background": 0.9460698962211609
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.22445204854011536,
+        "donor_relative_norm_change": 0.33370745554566383,
+        "mean_cosine_distance": 0.22691501677036285,
+        "donor_cosine_distance": 0.4433043971657753
+      }
+    },
+    {
+      "key": "BUS-UCLM@VITR_001",
+      "patient_id": "BUS-UCLM@VITR",
+      "label": 0,
+      "probabilities": {
+        "original": 0.5978416800498962,
+        "pair0_lesion": 0.8709653615951538,
+        "pair0_background": 0.5636561512947083,
+        "pair1_lesion": 0.8781445026397705,
+        "pair1_background": 0.20312993228435516,
+        "pair2_lesion": 0.8636553287506104,
+        "pair2_background": 0.5870522260665894,
+        "pair3_lesion": 0.8563745021820068,
+        "pair3_background": 0.6218364238739014
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.6521475315093994,
+        "donor_relative_norm_change": 0.5167497023940086,
+        "mean_cosine_distance": 0.6821119785308838,
+        "donor_cosine_distance": 0.7311202883720398
+      }
+    },
+    {
+      "key": "BUS-UCLM@VITR_003",
+      "patient_id": "BUS-UCLM@VITR",
+      "label": 0,
+      "probabilities": {
+        "original": 0.7911130785942078,
+        "pair0_lesion": 0.9135248064994812,
+        "pair0_background": 0.7082431316375732,
+        "pair1_lesion": 0.9263840913772583,
+        "pair1_background": 0.6354070901870728,
+        "pair2_lesion": 0.9238284230232239,
+        "pair2_background": 0.6837307810783386,
+        "pair3_lesion": 0.9278203248977661,
+        "pair3_background": 0.7806018590927124
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.47015589475631714,
+        "donor_relative_norm_change": 0.2633078396320343,
+        "mean_cosine_distance": 0.4795573949813843,
+        "donor_cosine_distance": 0.6226295083761215
+      }
+    },
+    {
+      "key": "BUS-UCLM@VITR_004",
+      "patient_id": "BUS-UCLM@VITR",
+      "label": 0,
+      "probabilities": {
+        "original": 0.689561128616333,
+        "pair0_lesion": 0.8670265674591064,
+        "pair0_background": 0.6189613938331604,
+        "pair1_lesion": 0.8611453175544739,
+        "pair1_background": 0.5049192309379578,
+        "pair2_lesion": 0.8339570760726929,
+        "pair2_background": 0.623875081539154,
+        "pair3_lesion": 0.8381147980690002,
+        "pair3_background": 0.6839086413383484
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.4721810221672058,
+        "donor_relative_norm_change": 0.3535339720547199,
+        "mean_cosine_distance": 0.4783627390861511,
+        "donor_cosine_distance": 0.7000035494565964
+      }
+    },
+    {
+      "key": "BUS-UCLM@VITR_005",
+      "patient_id": "BUS-UCLM@VITR",
+      "label": 0,
+      "probabilities": {
+        "original": 0.6130542755126953,
+        "pair0_lesion": 0.6591816544532776,
+        "pair0_background": 0.6266926527023315,
+        "pair1_lesion": 0.6760880947113037,
+        "pair1_background": 0.4454663097858429,
+        "pair2_lesion": 0.6677222847938538,
+        "pair2_background": 0.6539335250854492,
+        "pair3_lesion": 0.633021354675293,
+        "pair3_background": 0.5408324599266052
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.45020735263824463,
+        "donor_relative_norm_change": 0.22499625384807587,
+        "mean_cosine_distance": 0.4554622173309326,
+        "donor_cosine_distance": 0.5863925963640213
+      }
+    },
+    {
+      "key": "BUS-UCLM@VITR_009",
+      "patient_id": "BUS-UCLM@VITR",
+      "label": 0,
+      "probabilities": {
+        "original": 0.5488550066947937,
+        "pair0_lesion": 0.7862259745597839,
+        "pair0_background": 0.4304197430610657,
+        "pair1_lesion": 0.8292556405067444,
+        "pair1_background": 0.5008817911148071,
+        "pair2_lesion": 0.8154186606407166,
+        "pair2_background": 0.5985447764396667,
+        "pair3_lesion": 0.8298834562301636,
+        "pair3_background": 0.5512186288833618
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.583397626876831,
+        "donor_relative_norm_change": 0.40341920033097267,
+        "mean_cosine_distance": 0.5942240953445435,
+        "donor_cosine_distance": 0.6989683657884598
+      }
+    },
+    {
+      "key": "BUS-UCLM@VITR_010",
+      "patient_id": "BUS-UCLM@VITR",
+      "label": 0,
+      "probabilities": {
+        "original": 0.29621168971061707,
+        "pair0_lesion": 0.537875771522522,
+        "pair0_background": 0.4024990499019623,
+        "pair1_lesion": 0.5778383016586304,
+        "pair1_background": 0.17200811207294464,
+        "pair2_lesion": 0.6130838394165039,
+        "pair2_background": 0.32986828684806824,
+        "pair3_lesion": 0.6209260821342468,
+        "pair3_background": 0.30066028237342834
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.4673617482185364,
+        "donor_relative_norm_change": 0.24590643495321274,
+        "mean_cosine_distance": 0.4605836272239685,
+        "donor_cosine_distance": 0.594527930021286
+      }
+    },
+    {
+      "key": "BUS-UCLM@VITR_011",
+      "patient_id": "BUS-UCLM@VITR",
+      "label": 0,
+      "probabilities": {
+        "original": 0.4553305506706238,
+        "pair0_lesion": 0.7404771447181702,
+        "pair0_background": 0.44322216510772705,
+        "pair1_lesion": 0.5938350558280945,
+        "pair1_background": 0.2561396062374115,
+        "pair2_lesion": 0.6738393902778625,
+        "pair2_background": 0.34763672947883606,
+        "pair3_lesion": 0.7600704431533813,
+        "pair3_background": 0.7936527729034424
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.24247600138187408,
+        "donor_relative_norm_change": 0.32754311710596085,
+        "mean_cosine_distance": 0.2408270388841629,
+        "donor_cosine_distance": 0.4484831541776657
+      }
+    },
+    {
+      "key": "BUS-UCLM@VITR_012",
+      "patient_id": "BUS-UCLM@VITR",
+      "label": 0,
+      "probabilities": {
+        "original": 0.1303679198026657,
+        "pair0_lesion": 0.5973260998725891,
+        "pair0_background": 0.10313118249177933,
+        "pair1_lesion": 0.6261278986930847,
+        "pair1_background": 0.07761575281620026,
+        "pair2_lesion": 0.5884238481521606,
+        "pair2_background": 0.08436459302902222,
+        "pair3_lesion": 0.5289148092269897,
+        "pair3_background": 0.1750209927558899
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.2571520507335663,
+        "donor_relative_norm_change": 0.3867592364549637,
+        "mean_cosine_distance": 0.2583473324775696,
+        "donor_cosine_distance": 0.4946308359503746
+      }
+    },
+    {
+      "key": "BUS-UCLM@VITR_028",
+      "patient_id": "BUS-UCLM@VITR",
+      "label": 0,
+      "probabilities": {
+        "original": 0.2577389180660248,
+        "pair0_lesion": 0.35759437084198,
+        "pair0_background": 0.256003201007843,
+        "pair1_lesion": 0.37190714478492737,
+        "pair1_background": 0.10591545701026917,
+        "pair2_lesion": 0.3648892045021057,
+        "pair2_background": 0.3396742045879364,
+        "pair3_lesion": 0.3504769802093506,
+        "pair3_background": 0.23929430544376373
+      },
+      "embedding_diagnostics": {
+        "mean_relative_norm_change": 0.3261229395866394,
+        "donor_relative_norm_change": 0.3952109105885029,
+        "mean_cosine_distance": 0.33277446031570435,
+        "donor_cosine_distance": 0.5026853308081627
+      }
+    }
+  ]
+}

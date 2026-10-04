@@ -1,0 +1,513 @@
+key,patient_id,source_dataset,label,image_path
+trainval_005945@0.png,TFUSL@000513,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005945@0.png
+trainval_005171@0.png,TFUSL@000261,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005171@0.png
+trainval_006060@0.png,TFUSL@000422,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006060@0.png
+trainval_003873@0.png,TFUSL@000257,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003873@0.png
+trainval_002702@0.png,TUHD@000080,TUHD,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002702@0.png
+trainval_003214@0.png,BUSI@000267,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003214@0.png
+trainval_007083@0.png,Web data@000072,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007083@0.png
+trainval_006227@0.png,Web data@000385,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006227@0.png
+trainval_004099@0.png,TFUSL@000459,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004099@0.png
+trainval_000512@0.png,BUSBRA@000171,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000512@0.png
+trainval_005087@0.png,TFUSL@000464,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005087@0.png
+trainval_007144@0.png,Web data@000365,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007144@0.png
+trainval_004516@0.png,TFUSL@000432,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004516@0.png
+trainval_008682@0.png,Web data@000489,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008682@0.png
+trainval_000428@0.png,BUSBRA@000125,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000428@0.png
+trainval_000389@0.png,BUSBRA@000103,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000389@0.png
+trainval_007622@0.png,Web data@000468,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007622@0.png
+trainval_003744@0.png,TFUSL@000544,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003744@0.png
+trainval_004606@0.png,TFUSL@000148,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004606@0.png
+trainval_003252@0.png,BUSI@000081,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003252@0.png
+trainval_004766@0.png,TFUSL@000488,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004766@0.png
+trainval_005414@1.png,TFUSL@000415,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005414@1.png
+trainval_001877@0.png,BUSBRA@001045,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001877@0.png
+trainval_000328@0.png,BUSBRA@001021,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000328@0.png
+trainval_007512@1.png,Web data@000103,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007512@1.png
+trainval_005601@0.png,TFUSL@000336,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005601@0.png
+trainval_005675@0.png,TFUSL@000531,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005675@0.png
+trainval_000055@0.png,BUDIAT@000056,BUDIAT,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000055@0.png
+trainval_001671@0.png,BUSBRA@000922,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001671@0.png
+trainval_008172@0.png,Web data@000071,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008172@0.png
+trainval_007823@0.png,Web data@000859,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007823@0.png
+trainval_002960@0.png,TUHD@000173,TUHD,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002960@0.png
+trainval_004068@0.png,TFUSL@000505,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004068@0.png
+trainval_001907@0.png,BUSBRA@001062,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001907@0.png
+trainval_001697@0.png,BUSBRA@000937,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001697@0.png
+trainval_004259@0.png,TFUSL@000064,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004259@0.png
+trainval_004456@0.png,TFUSL@000220,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004456@0.png
+trainval_005373@0.png,TFUSL@000362,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005373@0.png
+trainval_005420@0.png,TFUSL@000386,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005420@0.png
+trainval_009189@0.png,Web data@000590,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/009189@0.png
+trainval_004088@0.png,TFUSL@000183,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004088@0.png
+trainval_008681@0.png,Web data@000634,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008681@0.png
+trainval_005973@0.png,TFUSL@000360,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005973@0.png
+trainval_005125@0.png,TFUSL@000493,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005125@0.png
+trainval_004852@0.png,TFUSL@000371,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004852@0.png
+trainval_000159@0.png,BUDIAT@000160,BUDIAT,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000159@0.png
+trainval_000208@0.png,BUSBRA@000244,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000208@0.png
+trainval_003689@0.png,TFUSL@000535,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003689@0.png
+trainval_002385@0.png,TUHD@000265,TUHD,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002385@0.png
+trainval_004947@0.png,TFUSL@000099,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004947@0.png
+trainval_000249@0.png,BUSBRA@000511,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000249@0.png
+trainval_003770@0.png,TFUSL@000297,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003770@0.png
+trainval_003904@0.png,TFUSL@000147,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003904@0.png
+trainval_002018@0.png,BUSBRA@000063,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002018@0.png
+trainval_003773@0.png,TFUSL@000297,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003773@0.png
+trainval_000559@0.png,BUSBRA@000199,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000559@0.png
+trainval_005766@0.png,TFUSL@000210,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005766@0.png
+trainval_004374@0.png,TFUSL@000307,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004374@0.png
+trainval_000309@0.png,BUSBRA@000888,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000309@0.png
+trainval_001983@0.png,BUSBRA@000043,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001983@0.png
+trainval_001892@0.png,BUSBRA@001053,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001892@0.png
+trainval_004834@0.png,TFUSL@000327,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004834@0.png
+trainval_002749@0.png,TUHD@000096,TUHD,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002749@0.png
+trainval_005378@0.png,TFUSL@000366,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005378@0.png
+trainval_005089@0.png,TFUSL@000324,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005089@0.png
+trainval_006673@0.png,Web data@000346,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006673@0.png
+trainval_002014@0.png,BUSBRA@000061,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002014@0.png
+trainval_003141@0.png,BUSI@000379,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003141@0.png
+trainval_005226@0.png,TFUSL@000244,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005226@0.png
+trainval_001735@0.png,BUSBRA@000961,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001735@0.png
+trainval_008407@0.png,Web data@000369,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008407@0.png
+trainval_003092@0.png,BUSI@000172,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003092@0.png
+trainval_004944@0.png,TFUSL@000269,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004944@0.png
+trainval_003347@0.png,BUSI@000157,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003347@0.png
+trainval_003073@0.png,BUSI@000390,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003073@0.png
+trainval_006011@0.png,TFUSL@000367,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006011@0.png
+trainval_000687@0.png,BUSBRA@000271,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000687@0.png
+trainval_000514@0.png,BUSBRA@000172,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000514@0.png
+trainval_007975@0.png,Web data@000097,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007975@0.png
+trainval_001719@0.png,BUSBRA@000950,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001719@0.png
+trainval_000332@0.png,BUSBRA@001043,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000332@0.png
+trainval_005164@0.png,TFUSL@000109,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005164@0.png
+trainval_003759@1.png,TFUSL@000006,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003759@1.png
+trainval_004093@0.png,TFUSL@000440,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004093@0.png
+trainval_004575@0.png,TFUSL@000551,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004575@0.png
+trainval_006918@0.png,Web data@000165,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006918@0.png
+trainval_001938@0.png,BUSBRA@000018,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001938@0.png
+trainval_008550@0.png,Web data@000249,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008550@0.png
+trainval_002548@0.png,TUHD@000036,TUHD,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002548@0.png
+trainval_008542@0.png,Web data@000335,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008542@0.png
+trainval_005248@0.png,TFUSL@000156,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005248@0.png
+trainval_000365@0.png,BUSBRA@000086,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000365@0.png
+trainval_008503@0.png,Web data@000582,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008503@0.png
+trainval_007560@0.png,Web data@000805,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007560@0.png
+trainval_004300@0.png,TFUSL@000066,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004300@0.png
+trainval_007875@0.png,Web data@000282,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007875@0.png
+trainval_004662@0.png,TFUSL@000547,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004662@0.png
+trainval_007488@0.png,Web data@000555,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007488@0.png
+trainval_003388@0.png,BUSI@000001,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003388@0.png
+trainval_001728@0.png,BUSBRA@000957,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001728@0.png
+trainval_000478@0.png,BUSBRA@000152,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000478@0.png
+trainval_004695@0.png,TFUSL@000178,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004695@0.png
+trainval_006187@0.png,Web data@000682,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006187@0.png
+trainval_003866@0.png,TFUSL@000257,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003866@0.png
+trainval_000470@0.png,BUSBRA@000148,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000470@0.png
+trainval_008908@0.png,Web data@000622,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008908@0.png
+trainval_008658@0.png,Web data@000352,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008658@0.png
+trainval_006195@0.png,Web data@000859,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006195@0.png
+trainval_005479@0.png,TFUSL@000112,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005479@0.png
+trainval_003043@0.png,BUSI@000236,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003043@0.png
+trainval_002966@0.png,TUHD@000175,TUHD,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002966@0.png
+trainval_000468@0.png,BUSBRA@000147,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000468@0.png
+trainval_003147@0.png,BUSI@000433,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003147@0.png
+trainval_000451@0.png,BUSBRA@000137,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000451@0.png
+trainval_007877@0.png,Web data@000282,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007877@0.png
+trainval_004860@0.png,TFUSL@000371,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004860@0.png
+trainval_006009@0.png,TFUSL@000282,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006009@0.png
+trainval_003471@0.png,BUSI@000373,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003471@0.png
+trainval_001780@0.png,BUSBRA@000986,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001780@0.png
+trainval_005620@0.png,TFUSL@000389,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005620@0.png
+trainval_000702@0.png,BUSBRA@000280,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000702@0.png
+trainval_005189@0.png,TFUSL@000335,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005189@0.png
+trainval_005964@0.png,TFUSL@000145,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005964@0.png
+trainval_005297@1.png,TFUSL@000428,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005297@1.png
+trainval_008431@0.png,Web data@000628,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008431@0.png
+trainval_000438@0.png,BUSBRA@000130,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000438@0.png
+trainval_005422@0.png,TFUSL@000386,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005422@0.png
+trainval_000180@0.png,BUSBRA@000002,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000180@0.png
+trainval_007449@0.png,Web data@000692,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007449@0.png
+trainval_003520@0.png,BUSI@000552,BUSI,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003520@0.png
+trainval_000680@0.png,BUSBRA@000268,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000680@0.png
+trainval_000053@0.png,BUDIAT@000054,BUDIAT,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000053@0.png
+trainval_003337@0.png,BUSI@000015,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003337@0.png
+trainval_000083@0.png,BUDIAT@000084,BUDIAT,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000083@0.png
+trainval_000001@0.png,BUDIAT@000002,BUDIAT,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000001@0.png
+trainval_005410@0.png,TFUSL@000519,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005410@0.png
+trainval_008491@0.png,Web data@000826,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008491@0.png
+trainval_004263@0.png,TFUSL@000065,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004263@0.png
+trainval_004362@0.png,TFUSL@000159,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004362@0.png
+trainval_004550@0.png,TFUSL@000468,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004550@0.png
+trainval_008636@0.png,Web data@000378,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008636@0.png
+trainval_002856@0.png,TUHD@000133,TUHD,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002856@0.png
+trainval_000533@0.png,BUSBRA@000185,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000533@0.png
+trainval_001872@0.png,BUSBRA@001041,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001872@0.png
+trainval_008545@0.png,Web data@000347,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008545@0.png
+trainval_000412@0.png,BUSBRA@000116,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000412@0.png
+trainval_004347@0.png,TFUSL@000071,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004347@0.png
+trainval_001954@0.png,BUSBRA@000028,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001954@0.png
+trainval_004725@0.png,TFUSL@000541,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004725@0.png
+trainval_000718@0.png,BUSBRA@000290,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000718@0.png
+trainval_000713@0.png,BUSBRA@000286,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000713@0.png
+trainval_004516@1.png,TFUSL@000432,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004516@1.png
+trainval_000610@0.png,BUSBRA@000228,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000610@0.png
+trainval_004753@0.png,TFUSL@000435,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004753@0.png
+trainval_004506@0.png,TFUSL@000263,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004506@0.png
+trainval_005684@0.png,TFUSL@000283,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005684@0.png
+trainval_003918@0.png,TFUSL@000014,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003918@0.png
+trainval_005309@0.png,TFUSL@000385,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005309@0.png
+trainval_007655@0.png,Web data@000727,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007655@0.png
+trainval_004629@0.png,TFUSL@000287,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004629@0.png
+trainval_006257@0.png,Web data@000039,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006257@0.png
+trainval_007817@0.png,Web data@000859,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007817@0.png
+trainval_002908@0.png,TUHD@000153,TUHD,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002908@0.png
+trainval_004011@0.png,TFUSL@000411,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004011@0.png
+trainval_003196@0.png,BUSI@000095,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003196@0.png
+trainval_005244@0.png,TFUSL@000441,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005244@0.png
+trainval_006472@0.png,Web data@000705,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006472@0.png
+trainval_004473@0.png,TFUSL@000162,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004473@0.png
+trainval_005316@0.png,TFUSL@000385,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005316@0.png
+trainval_007785@0.png,Web data@000499,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007785@0.png
+trainval_003948@0.png,TFUSL@000017,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003948@0.png
+trainval_000286@0.png,BUSBRA@000733,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000286@0.png
+trainval_004319@0.png,TFUSL@000068,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004319@0.png
+trainval_009179@0.png,Web data@000667,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/009179@0.png
+trainval_008722@0.png,Web data@000587,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008722@0.png
+trainval_000752@0.png,BUSBRA@000309,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000752@0.png
+trainval_003348@0.png,BUSI@000204,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003348@0.png
+trainval_005862@0.png,TFUSL@000489,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005862@0.png
+trainval_004127@0.png,TFUSL@000457,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004127@0.png
+trainval_008112@0.png,Web data@000343,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008112@0.png
+trainval_003130@0.png,BUSI@000209,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003130@0.png
+trainval_004217@0.png,TFUSL@000279,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004217@0.png
+trainval_008081@0.png,Web data@000835,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008081@0.png
+trainval_003371@0.png,BUSI@000246,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003371@0.png
+trainval_003658@0.png,BUSI@000574,BUSI,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003658@0.png
+trainval_000638@0.png,BUSBRA@000243,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000638@0.png
+trainval_004670@0.png,TFUSL@000483,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004670@0.png
+trainval_006102@0.png,TFUSL@000132,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006102@0.png
+trainval_005368@0.png,TFUSL@000362,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005368@0.png
+trainval_005122@0.png,TFUSL@000493,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005122@0.png
+trainval_003476@1.png,BUSI@000573,BUSI,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003476@1.png
+trainval_005717@0.png,TFUSL@000116,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005717@0.png
+trainval_004842@0.png,TFUSL@000471,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004842@0.png
+trainval_005844@0.png,TFUSL@000479,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005844@0.png
+trainval_002011@0.png,BUSBRA@000059,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002011@0.png
+trainval_003452@0.png,BUSI@000213,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003452@0.png
+trainval_008724@0.png,Web data@000548,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008724@0.png
+trainval_006107@1.png,TFUSL@000204,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006107@1.png
+trainval_001747@0.png,BUSBRA@000968,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001747@0.png
+trainval_000339@0.png,BUSBRA@000025,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000339@0.png
+trainval_001859@0.png,BUSBRA@001034,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001859@0.png
+trainval_003725@1.png,TFUSL@000379,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003725@1.png
+trainval_008516@0.png,Web data@000059,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008516@0.png
+trainval_008530@0.png,Web data@000117,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008530@0.png
+trainval_000568@0.png,BUSBRA@000204,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000568@0.png
+trainval_000639@0.png,BUSBRA@000243,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000639@0.png
+trainval_006081@0.png,TFUSL@000342,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006081@0.png
+trainval_006274@0.png,Web data@000887,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006274@0.png
+trainval_006255@0.png,Web data@000039,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006255@0.png
+trainval_001848@0.png,BUSBRA@001027,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001848@0.png
+trainval_000626@0.png,BUSBRA@000237,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000626@0.png
+trainval_005143@0.png,TFUSL@000310,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005143@0.png
+trainval_006052@0.png,TFUSL@000363,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006052@0.png
+trainval_000663@0.png,BUSBRA@000258,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000663@0.png
+trainval_005892@0.png,TFUSL@000227,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005892@0.png
+trainval_003148@0.png,BUSI@000240,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003148@0.png
+trainval_001805@0.png,BUSBRA@001002,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001805@0.png
+trainval_005413@0.png,TFUSL@000415,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005413@0.png
+trainval_006620@0.png,Web data@000105,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006620@0.png
+trainval_005031@0.png,TFUSL@000403,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005031@0.png
+trainval_004274@0.png,TFUSL@000305,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004274@0.png
+trainval_004449@0.png,TFUSL@000134,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004449@0.png
+trainval_005270@0.png,TFUSL@000226,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005270@0.png
+trainval_008010@0.png,Web data@000535,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008010@0.png
+trainval_003793@0.png,TFUSL@000288,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003793@0.png
+trainval_003857@0.png,TFUSL@000171,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003857@0.png
+trainval_008659@0.png,Web data@000352,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008659@0.png
+trainval_007059@0.png,Web data@000865,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007059@0.png
+trainval_005219@0.png,TFUSL@000244,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005219@0.png
+trainval_003749@0.png,TFUSL@000544,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003749@0.png
+trainval_002174@0.png,TUHD@000244,TUHD,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002174@0.png
+trainval_000588@0.png,BUSBRA@000216,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000588@0.png
+trainval_008814@0.png,Web data@000527,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008814@0.png
+trainval_005477@0.png,TFUSL@000394,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005477@0.png
+trainval_006084@0.png,TFUSL@000131,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006084@0.png
+trainval_004740@0.png,TFUSL@000308,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004740@0.png
+trainval_004915@1.png,TFUSL@000097,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004915@1.png
+trainval_001845@0.png,BUSBRA@001026,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001845@0.png
+trainval_000707@0.png,BUSBRA@000283,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000707@0.png
+trainval_005747@0.png,TFUSL@000119,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005747@0.png
+trainval_005743@0.png,TFUSL@000536,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005743@0.png
+trainval_004042@0.png,TFUSL@000031,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004042@0.png
+trainval_005165@0.png,TFUSL@000109,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005165@0.png
+trainval_000303@0.png,BUSBRA@000844,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000303@0.png
+trainval_007483@0.png,Web data@000555,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007483@0.png
+trainval_003440@1.png,BUSI@000423,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003440@1.png
+trainval_007885@0.png,Web data@000651,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007885@0.png
+trainval_005979@0.png,TFUSL@000548,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005979@0.png
+trainval_006231@0.png,Web data@000384,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006231@0.png
+trainval_006345@0.png,Web data@000645,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006345@0.png
+trainval_000767@0.png,BUSBRA@000320,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000767@0.png
+trainval_003662@0.png,BUSI@000542,BUSI,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003662@0.png
+trainval_004978@0.png,TFUSL@000206,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004978@0.png
+trainval_002852@0.png,TUHD@000132,TUHD,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002852@0.png
+trainval_006247@0.png,Web data@000791,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006247@0.png
+trainval_000419@0.png,BUSBRA@000119,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000419@0.png
+trainval_005188@0.png,TFUSL@000335,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005188@0.png
+trainval_004053@1.png,TFUSL@000391,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004053@1.png
+trainval_000108@0.png,BUDIAT@000109,BUDIAT,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000108@0.png
+trainval_007308@0.png,Web data@000520,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007308@0.png
+trainval_003929@0.png,TFUSL@000247,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003929@0.png
+trainval_000553@0.png,BUSBRA@000196,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000553@0.png
+trainval_008553@0.png,Web data@000190,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008553@0.png
+trainval_006605@0.png,Web data@000570,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006605@0.png
+trainval_002708@1.png,TUHD@000082,TUHD,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002708@1.png
+trainval_005020@0.png,TFUSL@000393,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005020@0.png
+trainval_007403@0.png,Web data@000355,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007403@0.png
+trainval_006716@0.png,Web data@000826,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006716@0.png
+trainval_000274@0.png,BUSBRA@000666,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000274@0.png
+trainval_005466@0.png,TFUSL@000182,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005466@0.png
+trainval_005396@0.png,TFUSL@000437,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005396@0.png
+trainval_005454@0.png,TFUSL@000331,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005454@0.png
+trainval_004858@0.png,TFUSL@000371,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004858@0.png
+trainval_006152@0.png,TFUSL@000529,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006152@0.png
+trainval_002006@0.png,BUSBRA@000056,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002006@0.png
+trainval_003668@0.png,BUSI@000517,BUSI,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003668@0.png
+trainval_003171@0.png,BUSI@000405,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003171@0.png
+trainval_004256@0.png,TFUSL@000063,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004256@0.png
+trainval_005324@0.png,TFUSL@000450,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005324@0.png
+trainval_006128@0.png,TFUSL@000265,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006128@0.png
+trainval_003846@0.png,TFUSL@000475,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003846@0.png
+trainval_003515@0.png,BUSI@000580,BUSI,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003515@0.png
+trainval_006038@0.png,TFUSL@000317,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006038@0.png
+trainval_001760@0.png,BUSBRA@000975,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001760@0.png
+trainval_005110@0.png,TFUSL@000334,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005110@0.png
+trainval_005376@0.png,TFUSL@000366,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005376@0.png
+trainval_000714@0.png,BUSBRA@000286,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000714@0.png
+trainval_000703@0.png,BUSBRA@000280,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000703@0.png
+trainval_005211@0.png,TFUSL@000549,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005211@0.png
+trainval_008840@0.png,Web data@000178,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008840@0.png
+trainval_007134@0.png,Web data@000016,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007134@0.png
+trainval_003872@0.png,TFUSL@000257,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003872@0.png
+trainval_000471@0.png,BUSBRA@000148,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000471@0.png
+trainval_003473@0.png,BUSI@000153,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003473@0.png
+trainval_005092@0.png,TFUSL@000392,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005092@0.png
+trainval_002000@0.png,BUSBRA@000053,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002000@0.png
+trainval_005346@0.png,TFUSL@000359,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005346@0.png
+trainval_000417@0.png,BUSBRA@000118,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000417@0.png
+trainval_000754@0.png,BUSBRA@000310,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000754@0.png
+trainval_000103@0.png,BUDIAT@000104,BUDIAT,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000103@0.png
+trainval_003706@0.png,TFUSL@000469,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003706@0.png
+trainval_004614@0.png,TFUSL@000165,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004614@0.png
+trainval_000469@0.png,BUSBRA@000147,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000469@0.png
+trainval_004207@0.png,TFUSL@000052,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004207@0.png
+trainval_005854@0.png,TFUSL@000228,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005854@0.png
+trainval_008077@0.png,Web data@000835,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008077@0.png
+trainval_004460@0.png,TFUSL@000177,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004460@0.png
+trainval_003611@0.png,BUSI@000488,BUSI,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003611@0.png
+trainval_002254@0.png,TUHD@000208,TUHD,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002254@0.png
+trainval_005555@0.png,TFUSL@000376,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005555@0.png
+trainval_006462@0.png,Web data@000070,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006462@0.png
+trainval_006085@0.png,TFUSL@000131,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006085@0.png
+trainval_000462@0.png,BUSBRA@000143,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000462@0.png
+trainval_003894@0.png,TFUSL@000185,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003894@0.png
+trainval_006059@0.png,TFUSL@000422,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006059@0.png
+trainval_007401@0.png,Web data@000354,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007401@0.png
+trainval_000721@0.png,BUSBRA@000292,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000721@0.png
+trainval_001866@0.png,BUSBRA@001038,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001866@0.png
+trainval_003849@0.png,TFUSL@000368,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003849@0.png
+trainval_007268@0.png,Web data@000669,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007268@0.png
+trainval_002864@0.png,TUHD@000136,TUHD,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002864@0.png
+trainval_005065@0.png,TFUSL@000281,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005065@0.png
+trainval_008420@0.png,Web data@000857,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008420@0.png
+trainval_006331@0.png,Web data@000423,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006331@0.png
+trainval_004107@0.png,TFUSL@000039,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004107@0.png
+trainval_000749@0.png,BUSBRA@000308,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000749@0.png
+trainval_001720@0.png,BUSBRA@000951,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001720@0.png
+trainval_000441@0.png,BUSBRA@000131,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000441@0.png
+trainval_005981@0.png,TFUSL@000548,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005981@0.png
+trainval_000031@0.png,BUDIAT@000032,BUDIAT,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000031@0.png
+trainval_001716@0.png,BUSBRA@000949,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001716@0.png
+trainval_007517@0.png,Web data@000521,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007517@0.png
+trainval_005161@0.png,TFUSL@000447,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005161@0.png
+trainval_005579@0.png,TFUSL@000138,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005579@0.png
+trainval_000377@0.png,BUSBRA@000094,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000377@0.png
+trainval_008531@0.png,Web data@000255,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008531@0.png
+trainval_004637@0.png,TFUSL@000357,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004637@0.png
+trainval_009413@0.png,Web data@000457,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/009413@0.png
+trainval_000519@0.png,BUSBRA@000175,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000519@0.png
+trainval_001999@0.png,BUSBRA@000052,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001999@0.png
+trainval_008297@0.png,Web data@000866,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008297@0.png
+trainval_004734@0.png,TFUSL@000448,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004734@0.png
+trainval_001688@0.png,BUSBRA@000931,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001688@0.png
+trainval_003193@0.png,BUSI@000114,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003193@0.png
+trainval_006600@0.png,Web data@000109,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006600@0.png
+trainval_003157@0.png,BUSI@000207,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003157@0.png
+trainval_004452@0.png,TFUSL@000220,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004452@0.png
+trainval_008885@0.png,Web data@000227,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008885@0.png
+trainval_005185@0.png,TFUSL@000335,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005185@0.png
+trainval_000691@0.png,BUSBRA@000273,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000691@0.png
+trainval_007897@0.png,Web data@000622,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007897@0.png
+trainval_004252@1.png,TFUSL@000537,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004252@1.png
+trainval_005013@0.png,TFUSL@000103,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005013@0.png
+trainval_008097@0.png,Web data@000279,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008097@0.png
+trainval_004971@0.png,TFUSL@000510,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004971@0.png
+trainval_006353@0.png,Web data@000816,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006353@0.png
+trainval_000308@0.png,BUSBRA@000888,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000308@0.png
+trainval_000290@0.png,BUSBRA@000755,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000290@0.png
+trainval_003344@0.png,BUSI@000343,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003344@0.png
+trainval_003962@0.png,TFUSL@000133,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003962@0.png
+trainval_005868@0.png,TFUSL@000122,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005868@0.png
+trainval_004749@0.png,TFUSL@000449,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004749@0.png
+trainval_005663@0.png,TFUSL@000454,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005663@0.png
+trainval_000232@0.png,BUSBRA@000411,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000232@0.png
+trainval_008831@0.png,Web data@000570,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008831@0.png
+trainval_005628@0.png,TFUSL@000203,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005628@0.png
+trainval_001749@0.png,BUSBRA@000969,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001749@0.png
+trainval_000710@0.png,BUSBRA@000284,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000710@0.png
+trainval_002191@0.png,TUHD@000035,TUHD,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002191@0.png
+trainval_000363@0.png,BUSBRA@000085,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000363@0.png
+trainval_005571@0.png,TFUSL@000217,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005571@0.png
+trainval_000318@0.png,BUSBRA@000955,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000318@0.png
+trainval_005455@0.png,TFUSL@000331,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005455@0.png
+trainval_005671@0.png,TFUSL@000531,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005671@0.png
+trainval_008808@1.png,Web data@000109,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008808@1.png
+trainval_003567@0.png,BUSI@000490,BUSI,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003567@0.png
+trainval_000794@1.png,BUSBRA@000337,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000794@1.png
+trainval_006232@0.png,Web data@000384,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006232@0.png
+trainval_002320@0.png,TUHD@000234,TUHD,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002320@0.png
+trainval_008258@0.png,Web data@000287,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008258@0.png
+trainval_006670@0.png,Web data@000346,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006670@0.png
+trainval_007193@0.png,Web data@000542,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007193@0.png
+trainval_007450@0.png,Web data@000692,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007450@0.png
+trainval_002456@0.png,TUHD@000010,TUHD,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002456@0.png
+trainval_006432@0.png,Web data@000109,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006432@0.png
+trainval_005965@0.png,TFUSL@000145,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005965@0.png
+trainval_005652@0.png,TFUSL@000430,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005652@0.png
+trainval_009249@0.png,Web data@000332,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/009249@0.png
+trainval_000400@0.png,BUSBRA@000108,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000400@0.png
+trainval_004120@0.png,TFUSL@000043,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004120@0.png
+trainval_004790@0.png,TFUSL@000192,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004790@0.png
+trainval_004468@0.png,TFUSL@000080,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004468@0.png
+trainval_005487@0.png,TFUSL@000266,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005487@0.png
+trainval_000711@0.png,BUSBRA@000285,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000711@0.png
+trainval_003783@0.png,TFUSL@000009,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003783@0.png
+trainval_009167@0.png,Web data@000667,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/009167@0.png
+trainval_005217@0.png,TFUSL@000244,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005217@0.png
+trainval_000327@0.png,BUSBRA@001010,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000327@0.png
+trainval_004877@0.png,TFUSL@000382,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004877@0.png
+trainval_001808@0.png,BUSBRA@001004,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001808@0.png
+trainval_002640@0.png,TUHD@000061,TUHD,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002640@0.png
+trainval_007543@0.png,Web data@000480,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007543@0.png
+trainval_005191@0.png,TFUSL@000497,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005191@0.png
+trainval_005040@0.png,TFUSL@000406,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005040@0.png
+trainval_003203@0.png,BUSI@000145,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003203@0.png
+trainval_004214@0.png,TFUSL@000279,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004214@0.png
+trainval_004807@0.png,TFUSL@000286,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004807@0.png
+trainval_006191@0.png,Web data@000733,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006191@0.png
+trainval_003655@0.png,BUSI@000593,BUSI,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003655@0.png
+trainval_005163@0.png,TFUSL@000447,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005163@0.png
+trainval_006488@0.png,Web data@000112,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006488@0.png
+trainval_007660@0.png,Web data@000041,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007660@0.png
+trainval_000172@0.png,BUSBRA@000510,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000172@0.png
+trainval_003197@0.png,BUSI@000049,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003197@0.png
+trainval_001988@0.png,BUSBRA@000046,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001988@0.png
+trainval_001745@0.png,BUSBRA@000967,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001745@0.png
+trainval_000222@0.png,BUSBRA@000344,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000222@0.png
+trainval_003182@0.png,BUSI@000086,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003182@0.png
+trainval_004166@0.png,TFUSL@000207,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004166@0.png
+trainval_006218@0.png,Web data@000389,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006218@0.png
+trainval_001946@0.png,BUSBRA@000023,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001946@0.png
+trainval_008426@0.png,Web data@000129,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008426@0.png
+trainval_001722@0.png,BUSBRA@000952,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001722@0.png
+trainval_005218@0.png,TFUSL@000244,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005218@0.png
+trainval_001789@0.png,BUSBRA@000992,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001789@0.png
+trainval_007644@0.png,Web data@000101,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007644@0.png
+trainval_007344@0.png,Web data@000187,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007344@0.png
+trainval_003860@0.png,TFUSL@000190,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003860@0.png
+trainval_004241@0.png,TFUSL@000275,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004241@0.png
+trainval_000007@0.png,BUDIAT@000008,BUDIAT,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000007@0.png
+trainval_006596@0.png,Web data@000878,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006596@0.png
+trainval_004580@0.png,TFUSL@000271,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004580@0.png
+trainval_005258@0.png,TFUSL@000169,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005258@0.png
+trainval_007858@0.png,Web data@000341,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007858@0.png
+trainval_002668@0.png,TUHD@000069,TUHD,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002668@0.png
+trainval_004735@0.png,TFUSL@000424,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004735@0.png
+trainval_000803@0.png,BUSBRA@000342,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000803@0.png
+trainval_004056@0.png,TFUSL@000391,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004056@0.png
+trainval_004433@0.png,TFUSL@000443,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004433@0.png
+trainval_007593@1.png,Web data@000321,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007593@1.png
+trainval_003912@0.png,TFUSL@000431,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003912@0.png
+trainval_003601@0.png,BUSI@000575,BUSI,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003601@0.png
+trainval_000126@0.png,BUDIAT@000127,BUDIAT,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000126@0.png
+trainval_001992@0.png,BUSBRA@000049,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001992@0.png
+trainval_002302@0.png,TUHD@000225,TUHD,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002302@0.png
+trainval_000241@0.png,BUSBRA@000466,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000241@0.png
+trainval_004582@0.png,TFUSL@000271,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004582@0.png
+trainval_005761@0.png,TFUSL@000253,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005761@0.png
+trainval_003454@0.png,BUSI@000004,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003454@0.png
+trainval_003081@0.png,BUSI@000406,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003081@0.png
+trainval_005321@0.png,TFUSL@000385,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005321@0.png
+trainval_000376@0.png,BUSBRA@000094,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000376@0.png
+trainval_005777@0.png,TFUSL@000240,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005777@0.png
+trainval_003669@0.png,BUSI@000445,BUSI,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003669@0.png
+trainval_005489@0.png,TFUSL@000266,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005489@0.png
+trainval_002081@0.png,ROCO@000016,ROCO,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002081@0.png
+trainval_003042@0.png,BUSI@000231,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003042@0.png
+trainval_004405@0.png,TFUSL@000487,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004405@0.png
+trainval_007356@0.png,Web data@000741,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007356@0.png
+trainval_001775@0.png,BUSBRA@000984,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001775@0.png
+trainval_004242@0.png,TFUSL@000275,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004242@0.png
+trainval_004639@0.png,TFUSL@000527,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004639@0.png
+trainval_000261@0.png,BUSBRA@000588,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000261@0.png
+trainval_004563@0.png,TFUSL@000243,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004563@0.png
+trainval_000120@0.png,BUDIAT@000121,BUDIAT,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000120@0.png
+trainval_004045@0.png,TFUSL@000032,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004045@0.png
+trainval_000225@0.png,BUSBRA@000355,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000225@0.png
+trainval_005502@0.png,TFUSL@000312,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005502@0.png
+trainval_000623@0.png,BUSBRA@000235,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000623@0.png
+trainval_004838@0.png,TFUSL@000327,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004838@0.png
+trainval_006076@0.png,TFUSL@000342,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006076@0.png
+trainval_007191@0.png,Web data@000542,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007191@0.png
+trainval_004607@0.png,TFUSL@000148,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004607@0.png
+trainval_003789@0.png,TFUSL@000288,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003789@0.png
+trainval_002213@0.png,TUHD@000135,TUHD,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002213@0.png
+trainval_008684@0.png,Web data@000091,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008684@0.png
+trainval_003653@0.png,BUSI@000570,BUSI,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003653@0.png
+trainval_005826@0.png,TFUSL@000120,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005826@0.png
+trainval_000030@0.png,BUDIAT@000031,BUDIAT,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000030@0.png
+trainval_002008@0.png,BUSBRA@000057,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002008@0.png
+trainval_008935@0.png,Web data@000583,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008935@0.png
+trainval_006234@0.png,Web data@000384,Web data,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006234@0.png
+trainval_003270@0.png,BUSI@000064,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003270@0.png
+trainval_003264@0.png,BUSI@000076,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003264@0.png
+trainval_007396@0.png,Web data@000796,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007396@0.png
+trainval_004897@0.png,TFUSL@000193,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004897@0.png
+trainval_004521@0.png,TFUSL@000432,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004521@0.png
+trainval_003152@0.png,BUSI@000292,BUSI,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003152@0.png
+trainval_005561@0.png,TFUSL@000376,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005561@0.png
+trainval_006666@1.png,Web data@000346,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006666@1.png
+trainval_003852@0.png,TFUSL@000293,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003852@0.png
+trainval_005083@0.png,TFUSL@000464,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005083@0.png
+trainval_005348@0.png,TFUSL@000429,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005348@0.png
+trainval_007988@0.png,Web data@000283,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007988@0.png
+trainval_001993@0.png,BUSBRA@000049,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/001993@0.png
+trainval_002156@0.png,TUHD@000112,TUHD,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/002156@0.png
+trainval_005012@0.png,TFUSL@000102,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005012@0.png
+trainval_004996@0.png,TFUSL@000233,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004996@0.png
+trainval_005636@0.png,TFUSL@000319,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005636@0.png
+trainval_008768@0.png,Web data@000085,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/008768@0.png
+trainval_004930@0.png,TFUSL@000506,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004930@0.png
+trainval_005572@0.png,TFUSL@000234,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005572@0.png
+trainval_007393@0.png,Web data@000796,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/007393@0.png
+trainval_000682@0.png,BUSBRA@000269,BUSBRA,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000682@0.png
+trainval_003672@0.png,BUSI@000504,BUSI,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003672@0.png
+trainval_003865@0.png,TFUSL@000190,TFUSL,0,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/003865@0.png
+trainval_005418@0.png,TFUSL@000415,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005418@0.png
+trainval_004798@0.png,TFUSL@000198,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/004798@0.png
+trainval_005302@0.png,TFUSL@000384,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005302@0.png
+trainval_006278@0.png,Web data@000496,Web data,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/006278@0.png
+trainval_000231@0.png,BUSBRA@000411,BUSBRA,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/000231@0.png
+trainval_005759@0.png,TFUSL@000253,TFUSL,1,data/external_pristine/BUSCoT/trainval_extracted/BUSCoT/BUS-Lesion/trainval/005759@0.png

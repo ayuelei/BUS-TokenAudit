@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "version": "token_external_replication_v2",
+  "supersedes": {
+    "manifest": "manifests/token_external_replication_v1",
+    "reason": "v1 used direct PIL preprocessing; real Qwen prompting uses qwen-vl-utils smart resizing",
+    "failed_before_complete_result": true
+  },
+  "protocol": "docs/token_external_replication_protocol.md",
+  "source": "manifests/token_external_candidate_v1/bus_uclm.csv",
+  "source_sha256": "127bfa224ee7893e4e13d3c534e4254ec53d9971bde672e699f8c7e33ae2ab54",
+  "audit": "outputs/token_external_candidate_audit/results.json",
+  "audit_verdict": "GO",
+  "all_images": 264,
+  "all_patients": 36,
+  "dino": {
+    "images": 235,
+    "patients": 35,
+    "benign": 151,
+    "malignant": 84,
+    "size_pass": true,
+    "token_count_quantiles": {
+      "0.0": 0.0,
+      "0.25": 4.0,
+      "0.5": 12.0,
+      "0.75": 23.25,
+      "1.0": 97.0
+    }
+  },
+  "qwen": {
+    "images": 235,
+    "patients": 34,
+    "benign": 151,
+    "malignant": 84,
+    "size_pass": true,
+    "token_count_quantiles": {
+      "0.0": 0.0,
+      "0.25": 2.0,
+      "0.5": 7.0,
+      "0.75": 15.25,
+      "1.0": 46.0
+    },
+    "visual_token_count_quantiles": {
+      "0.0": 234.0,
+      "0.5": 234.0,
+      "1.0": 240.0
+    }
+  },
+  "coverage_threshold": 0.25,
+  "maximum_lesion_tokens": 64,
+  "manifests": {
+    "all": "manifests/token_external_replication_v2/bus_uclm_all.csv",
+    "dino_eligible": "manifests/token_external_replication_v2/bus_uclm_dino_eligible.csv",
+    "qwen_eligible": "manifests/token_external_replication_v2/bus_uclm_qwen_eligible.csv"
+  },
+  "manifest_sha256": {
+    "all": "127bfa224ee7893e4e13d3c534e4254ec53d9971bde672e699f8c7e33ae2ab54",
+    "dino_eligible": "c75bfcb16263ff517399a0e37cefaaed279105def053d5075ff0867cd0a74054",
+    "qwen_eligible": "152adc070dd631b3144960ca3acd6ed5db5a6ffb80381325eb8dee4e2ecf44d4"
+  }
+}

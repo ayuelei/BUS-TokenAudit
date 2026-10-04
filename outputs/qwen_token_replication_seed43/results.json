@@ -1,0 +1,98 @@
+{
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "model_commit": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "transformers_version": "4.49.0",
+  "torch_version": "2.4.1+cu124",
+  "peft_version": "0.14.0",
+  "design": "patient-disjoint BUS-CoT US-only classification-token LoRA baseline",
+  "prompt": "You are reviewing one breast ultrasound image. Decide whether the lesion is benign or malignant.\nUse 0 for benign and 1 for malignant. Return exactly one tag: <answer>0</answer> or <answer>1</answer>.",
+  "class_token_ids": {
+    "benign_0": 15,
+    "malignant_1": 16
+  },
+  "train_images": 512,
+  "val_images": 128,
+  "trainable_parameters": 1982464,
+  "total_parameters": 3756605440,
+  "trainable_fraction": 0.000527727500708725,
+  "lora_target_modules": [
+    "q_proj",
+    "v_proj",
+    "visual.merger.mlp.0",
+    "visual.merger.mlp.2"
+  ],
+  "elapsed_seconds": 670.08,
+  "peak_cuda_gb": 7.261869430541992,
+  "initial_val": null,
+  "arguments": {
+    "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "train_manifest": "manifests/qwen_token_replication_v1/train_seed42_fixed.csv",
+    "val_manifest": "manifests/qwen_token_replication_v1/validation_seed42_fixed.csv",
+    "output_dir": "outputs/qwen_token_replication_seed43",
+    "device": "cuda:0",
+    "seed": 43,
+    "epochs": 3,
+    "batch_size": 1,
+    "gradient_accumulation": 8,
+    "learning_rate": 0.0002,
+    "warmup_ratio": 0.05,
+    "lora_rank": 8,
+    "adapt_visual_merger": true,
+    "max_train_samples": null,
+    "max_val_samples": null,
+    "max_steps": null,
+    "log_every": 10,
+    "min_pixels": 100352,
+    "max_pixels": 200704,
+    "no_gradient_checkpointing": false,
+    "no_save_adapter": false,
+    "skip_initial_eval": true
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "global_step": 64,
+      "mean_train_loss": 0.6871623125043698,
+      "val": {
+        "n": 128,
+        "loss": 0.6810400334652513,
+        "accuracy": 0.546875,
+        "balanced_accuracy": 0.546875,
+        "auroc": 0.6014404296875,
+        "predicted_malignant_rate": 0.390625,
+        "brier": 0.2439968080685121,
+        "mean_malignant_probability": 0.46834711357951164
+      }
+    },
+    {
+      "epoch": 2,
+      "global_step": 128,
+      "mean_train_loss": 0.6628249345812947,
+      "val": {
+        "n": 128,
+        "loss": 0.6680478353518993,
+        "accuracy": 0.5390625,
+        "balanced_accuracy": 0.5390625,
+        "auroc": 0.6611328125,
+        "predicted_malignant_rate": 0.8515625,
+        "brier": 0.23829344057792945,
+        "mean_malignant_probability": 0.5757644572295249
+      }
+    },
+    {
+      "epoch": 3,
+      "global_step": 192,
+      "mean_train_loss": 0.604632722272072,
+      "val": {
+        "n": 128,
+        "loss": 0.6288106653955765,
+        "accuracy": 0.640625,
+        "balanced_accuracy": 0.640625,
+        "auroc": 0.6923828125,
+        "predicted_malignant_rate": 0.4375,
+        "brier": 0.2198214642062489,
+        "mean_malignant_probability": 0.48104296647943556
+      }
+    }
+  ]
+}

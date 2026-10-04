@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "all_images": 252,
+  "eligible_images": 237,
+  "eligible_label_counts": {
+    "benign": 149,
+    "malignant": 88
+  },
+  "eligible_size_pass": true,
+  "coverage_threshold": 0.25,
+  "maximum_lesion_tokens": 64,
+  "visual_token_count_quantiles": {
+    "0.0": 204.0,
+    "0.5": 240.0,
+    "1.0": 255.0
+  },
+  "lesion_token_count_quantiles": {
+    "0.0": 0.0,
+    "0.25": 6.0,
+    "0.5": 12.0,
+    "0.75": 22.25,
+    "1.0": 64.0
+  },
+  "reused_overlap_audit": {
+    "status": "PASS",
+    "breast_images": 252,
+    "buscot_reference_images": 4030,
+    "exact_or_near_overlap_candidates": 0,
+    "near_threshold": 4,
+    "minimum_phash_distance": 12,
+    "phash_distance_quantiles": {
+      "0.01": 12.0,
+      "0.05": 14.0,
+      "0.5": 16.0
+    },
+    "eligible_images": 239,
+    "eligible_label_counts": {
+      "benign": 150,
+      "malignant": 89
+    },
+    "eligible_size_pass": true,
+    "token_count_quantiles_all": {
+      "0.0": 2.0,
+      "0.25": 8.0,
+      "0.5": 15.0,
+      "0.75": 27.0,
+      "1.0": 131.0
+    },
+    "mask_coverage_threshold": 0.25,
+    "maximum_lesion_tokens": 64,
+    "breast_manifest": "manifests/bus_faithbench_gate0_v1/breast_all.csv",
+    "reference_manifests": [
+      "manifests/buscot_lora_v1/train.csv",
+      "manifests/buscot_lora_v1/val.csv"
+    ]
+  },
+  "source": "manifests/dino_token_gate_v1/breast_all.csv",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "min_pixels": 100352,
+  "max_pixels": 200704
+}

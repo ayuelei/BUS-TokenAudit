@@ -1,0 +1,13 @@
+{
+  "version": "token_external_candidate_v1",
+  "frozen": "2026-09-29",
+  "path": "manifests/token_external_candidate_v1/bus_uclm.csv",
+  "sha256": "127bfa224ee7893e4e13d3c534e4254ec53d9971bde672e699f8c7e33ae2ab54",
+  "rows": 264,
+  "patients": 36,
+  "label_counts": {
+    "0": 174,
+    "1": 90
+  },
+  "mixed_label_patients": 5
+}

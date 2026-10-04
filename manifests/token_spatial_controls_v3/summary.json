@@ -1,0 +1,355 @@
+{
+  "version": "token_spatial_controls_v3",
+  "status": "PASS",
+  "protocol": "docs/token_spatial_controls_protocol.md",
+  "protocol_amendment": "docs/token_spatial_controls_protocol_amendment.md",
+  "supersedes": {
+    "manifest": "manifests/token_spatial_controls_v2",
+    "reason": "v2 inherited Qwen grids computed by the image processor alone; v3 freezes grids from the exact prompted processor call used at inference",
+    "model_predictions_generated_before_amendment": false
+  },
+  "coverage_threshold": 0.25,
+  "maximum_occupancy": 0.4,
+  "background_controls": 4,
+  "random_controls": 4,
+  "maximum_background_overlap_fraction": 0.01,
+  "random_seed": 20260929,
+  "sources": {
+    "dino_breast": {
+      "model_family": "dino",
+      "cohort": "breast",
+      "source": "manifests/dino_token_gate_v1/breast_token_eligible.csv",
+      "source_sha256": "4484d3b918b5e96470bf7185b5b4f98f831950e3683cc0f9baebe9535519be49",
+      "source_images": 239,
+      "original_analysis": {
+        "images": 236,
+        "patients": 236,
+        "benign": 149,
+        "malignant": 87,
+        "adequacy_pass": true
+      },
+      "variants": {
+        "erode1": {
+          "images": 141,
+          "patients": 141,
+          "benign": 77,
+          "malignant": 64,
+          "adequacy_pass": false
+        },
+        "original": {
+          "images": 236,
+          "patients": 236,
+          "benign": 149,
+          "malignant": 87,
+          "adequacy_pass": true
+        },
+        "dilate1": {
+          "images": 185,
+          "patients": 185,
+          "benign": 132,
+          "malignant": 53,
+          "adequacy_pass": true
+        },
+        "dilate2": {
+          "images": 117,
+          "patients": 117,
+          "benign": 91,
+          "malignant": 26,
+          "adequacy_pass": false
+        }
+      },
+      "common_boundary": {
+        "images": 39,
+        "patients": 39,
+        "benign": 28,
+        "malignant": 11,
+        "adequacy_pass": false
+      },
+      "token_count_quantiles": {
+        "erode1": {
+          "0.0": 1.0,
+          "0.25": 2.0,
+          "0.5": 4.0,
+          "0.75": 9.0,
+          "1.0": 29.0
+        },
+        "original": {
+          "0.0": 2.0,
+          "0.25": 8.0,
+          "0.5": 13.5,
+          "0.75": 25.0,
+          "1.0": 64.0
+        },
+        "dilate1": {
+          "0.0": 12.0,
+          "0.25": 22.0,
+          "0.5": 30.0,
+          "0.75": 42.0,
+          "1.0": 79.0
+        },
+        "dilate2": {
+          "0.0": 30.0,
+          "0.25": 41.0,
+          "0.5": 47.0,
+          "0.75": 64.0,
+          "1.0": 99.0
+        }
+      }
+    },
+    "qwen_breast": {
+      "model_family": "qwen",
+      "cohort": "breast",
+      "source": "manifests/qwen_token_gate_v1/breast_token_eligible.csv",
+      "source_sha256": "ebe9b576a9b960c83572059ac94add4b3d88cfd80dd3ea74cf7390dcfab2948f",
+      "source_images": 237,
+      "original_analysis": {
+        "images": 235,
+        "patients": 235,
+        "benign": 148,
+        "malignant": 87,
+        "adequacy_pass": true
+      },
+      "variants": {
+        "erode1": {
+          "images": 131,
+          "patients": 131,
+          "benign": 66,
+          "malignant": 65,
+          "adequacy_pass": false
+        },
+        "original": {
+          "images": 235,
+          "patients": 235,
+          "benign": 148,
+          "malignant": 87,
+          "adequacy_pass": true
+        },
+        "dilate1": {
+          "images": 184,
+          "patients": 184,
+          "benign": 131,
+          "malignant": 53,
+          "adequacy_pass": true
+        },
+        "dilate2": {
+          "images": 110,
+          "patients": 110,
+          "benign": 86,
+          "malignant": 24,
+          "adequacy_pass": false
+        }
+      },
+      "common_boundary": {
+        "images": 30,
+        "patients": 30,
+        "benign": 20,
+        "malignant": 10,
+        "adequacy_pass": false
+      },
+      "token_count_quantiles": {
+        "erode1": {
+          "0.0": 1.0,
+          "0.25": 2.0,
+          "0.5": 4.0,
+          "0.75": 9.0,
+          "1.0": 29.0
+        },
+        "original": {
+          "0.0": 2.0,
+          "0.25": 7.0,
+          "0.5": 12.0,
+          "0.75": 24.0,
+          "1.0": 64.0
+        },
+        "dilate1": {
+          "0.0": 12.0,
+          "0.25": 22.0,
+          "0.5": 28.0,
+          "0.75": 39.25,
+          "1.0": 81.0
+        },
+        "dilate2": {
+          "0.0": 30.0,
+          "0.25": 40.0,
+          "0.5": 46.0,
+          "0.75": 58.75,
+          "1.0": 87.0
+        }
+      }
+    },
+    "dino_bus_uclm": {
+      "model_family": "dino",
+      "cohort": "bus_uclm",
+      "source": "manifests/token_external_replication_v2/bus_uclm_dino_eligible.csv",
+      "source_sha256": "c75bfcb16263ff517399a0e37cefaaed279105def053d5075ff0867cd0a74054",
+      "source_images": 235,
+      "original_analysis": {
+        "images": 234,
+        "patients": 35,
+        "benign": 150,
+        "malignant": 84,
+        "adequacy_pass": true
+      },
+      "variants": {
+        "erode1": {
+          "images": 103,
+          "patients": 25,
+          "benign": 60,
+          "malignant": 43,
+          "adequacy_pass": false
+        },
+        "original": {
+          "images": 234,
+          "patients": 35,
+          "benign": 150,
+          "malignant": 84,
+          "adequacy_pass": true
+        },
+        "dilate1": {
+          "images": 209,
+          "patients": 35,
+          "benign": 142,
+          "malignant": 67,
+          "adequacy_pass": true
+        },
+        "dilate2": {
+          "images": 142,
+          "patients": 28,
+          "benign": 105,
+          "malignant": 37,
+          "adequacy_pass": false
+        }
+      },
+      "common_boundary": {
+        "images": 34,
+        "patients": 13,
+        "benign": 27,
+        "malignant": 7,
+        "adequacy_pass": false
+      },
+      "token_count_quantiles": {
+        "erode1": {
+          "0.0": 1.0,
+          "0.25": 1.0,
+          "0.5": 3.0,
+          "0.75": 6.5,
+          "1.0": 25.0
+        },
+        "original": {
+          "0.0": 1.0,
+          "0.25": 4.0,
+          "0.5": 10.0,
+          "0.75": 19.0,
+          "1.0": 55.0
+        },
+        "dilate1": {
+          "0.0": 8.0,
+          "0.25": 16.0,
+          "0.5": 25.0,
+          "0.75": 37.0,
+          "1.0": 76.0
+        },
+        "dilate2": {
+          "0.0": 18.0,
+          "0.25": 35.0,
+          "0.5": 41.0,
+          "0.75": 52.0,
+          "1.0": 84.0
+        }
+      }
+    },
+    "qwen_bus_uclm": {
+      "model_family": "qwen",
+      "cohort": "bus_uclm",
+      "source": "manifests/token_external_replication_v2/bus_uclm_qwen_eligible.csv",
+      "source_sha256": "152adc070dd631b3144960ca3acd6ed5db5a6ffb80381325eb8dee4e2ecf44d4",
+      "source_images": 235,
+      "original_analysis": {
+        "images": 233,
+        "patients": 34,
+        "benign": 150,
+        "malignant": 83,
+        "adequacy_pass": true
+      },
+      "variants": {
+        "erode1": {
+          "images": 86,
+          "patients": 23,
+          "benign": 47,
+          "malignant": 39,
+          "adequacy_pass": false
+        },
+        "original": {
+          "images": 233,
+          "patients": 34,
+          "benign": 150,
+          "malignant": 83,
+          "adequacy_pass": true
+        },
+        "dilate1": {
+          "images": 209,
+          "patients": 33,
+          "benign": 142,
+          "malignant": 67,
+          "adequacy_pass": true
+        },
+        "dilate2": {
+          "images": 126,
+          "patients": 24,
+          "benign": 95,
+          "malignant": 31,
+          "adequacy_pass": false
+        }
+      },
+      "common_boundary": {
+        "images": 19,
+        "patients": 8,
+        "benign": 15,
+        "malignant": 4,
+        "adequacy_pass": false
+      },
+      "token_count_quantiles": {
+        "erode1": {
+          "0.0": 1.0,
+          "0.25": 1.0,
+          "0.5": 2.0,
+          "0.75": 6.0,
+          "1.0": 17.0
+        },
+        "original": {
+          "0.0": 1.0,
+          "0.25": 4.0,
+          "0.5": 9.0,
+          "0.75": 16.0,
+          "1.0": 46.0
+        },
+        "dilate1": {
+          "0.0": 9.0,
+          "0.25": 16.0,
+          "0.5": 23.0,
+          "0.75": 35.0,
+          "1.0": 72.0
+        },
+        "dilate2": {
+          "0.0": 20.0,
+          "0.25": 30.0,
+          "0.5": 40.0,
+          "0.75": 47.0,
+          "1.0": 73.0
+        }
+      }
+    }
+  },
+  "manifests": {
+    "dino_breast": "manifests/token_spatial_controls_v3/dino_breast.csv",
+    "qwen_breast": "manifests/token_spatial_controls_v3/qwen_breast.csv",
+    "dino_bus_uclm": "manifests/token_spatial_controls_v3/dino_bus_uclm.csv",
+    "qwen_bus_uclm": "manifests/token_spatial_controls_v3/qwen_bus_uclm.csv"
+  },
+  "manifest_sha256": {
+    "dino_breast": "3677e43709eb40453b6bb2400e6ce7dbd1157532b0100283d0a7ca44b56dcadf",
+    "qwen_breast": "05099daa8ba4ba3a711163fb1a5bcfc45accacd6492849883ab5485915a78b93",
+    "dino_bus_uclm": "8786230d540bc3fcbc021ed3e33fd8857e75c8cfd2a7f93717dc9cd220d3f47b",
+    "qwen_bus_uclm": "bf1569e2cd01a45e11ae586ff8136aecd3c011cc3fc4d6f36edb19354133be90"
+  }
+}

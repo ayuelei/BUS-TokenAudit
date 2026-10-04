@@ -1,0 +1,429 @@
+{
+  "gate": "Cross-cohort token-faithfulness replication",
+  "protocol": "docs/token_external_replication_protocol.md",
+  "manifest_summary": {
+    "status": "PASS",
+    "version": "token_external_replication_v2",
+    "supersedes": {
+      "manifest": "manifests/token_external_replication_v1",
+      "reason": "v1 used direct PIL preprocessing; real Qwen prompting uses qwen-vl-utils smart resizing",
+      "failed_before_complete_result": true
+    },
+    "protocol": "docs/token_external_replication_protocol.md",
+    "source": "manifests/token_external_candidate_v1/bus_uclm.csv",
+    "source_sha256": "127bfa224ee7893e4e13d3c534e4254ec53d9971bde672e699f8c7e33ae2ab54",
+    "audit": "outputs/token_external_candidate_audit/results.json",
+    "audit_verdict": "GO",
+    "all_images": 264,
+    "all_patients": 36,
+    "dino": {
+      "images": 235,
+      "patients": 35,
+      "benign": 151,
+      "malignant": 84,
+      "size_pass": true,
+      "token_count_quantiles": {
+        "0.0": 0.0,
+        "0.25": 4.0,
+        "0.5": 12.0,
+        "0.75": 23.25,
+        "1.0": 97.0
+      }
+    },
+    "qwen": {
+      "images": 235,
+      "patients": 34,
+      "benign": 151,
+      "malignant": 84,
+      "size_pass": true,
+      "token_count_quantiles": {
+        "0.0": 0.0,
+        "0.25": 2.0,
+        "0.5": 7.0,
+        "0.75": 15.25,
+        "1.0": 46.0
+      },
+      "visual_token_count_quantiles": {
+        "0.0": 234.0,
+        "0.5": 234.0,
+        "1.0": 240.0
+      }
+    },
+    "coverage_threshold": 0.25,
+    "maximum_lesion_tokens": 64,
+    "manifests": {
+      "all": "manifests/token_external_replication_v2/bus_uclm_all.csv",
+      "dino_eligible": "manifests/token_external_replication_v2/bus_uclm_dino_eligible.csv",
+      "qwen_eligible": "manifests/token_external_replication_v2/bus_uclm_qwen_eligible.csv"
+    },
+    "manifest_sha256": {
+      "all": "127bfa224ee7893e4e13d3c534e4254ec53d9971bde672e699f8c7e33ae2ab54",
+      "dino_eligible": "c75bfcb16263ff517399a0e37cefaaed279105def053d5075ff0867cd0a74054",
+      "qwen_eligible": "152adc070dd631b3144960ca3acd6ed5db5a6ffb80381325eb8dee4e2ecf44d4"
+    }
+  },
+  "manifest_erratum": "docs/token_external_replication_manifest_erratum.md",
+  "models": {
+    "dino": {
+      "all_original_metrics": {
+        "accuracy": 0.6553030303030303,
+        "balanced_accuracy": 0.6848659003831418,
+        "auroc": 0.7492975734355045,
+        "predicted_malignant_rate": 0.5340909090909091,
+        "brier": 0.22190716832953736
+      },
+      "all_original_patient_cluster_auroc": {
+        "bootstrap_mean": 0.7472875446560274,
+        "ci95": [
+          0.6589305110282372,
+          0.8255578125275737
+        ],
+        "valid_resamples": 2000
+      },
+      "eligible_images": 235,
+      "eligible_patients": 35,
+      "seed_mean_gaps": [
+        0.048395082719148476,
+        0.058760244731959746,
+        0.07624343970736012
+      ],
+      "seed_zero_gaps": [
+        0.015417081878540363,
+        0.02163218385440872,
+        0.009787676594358809
+      ],
+      "comparisons": {
+        "mean": {
+          "lesion_intervention": {
+            "mean_absolute_probability_change": 0.13875945986592017,
+            "mean_signed_probability_change": -0.004162270901724696,
+            "label_flip_rate": 0.28085106382978725
+          },
+          "control_intervention": {
+            "mean_absolute_probability_change": 0.07496210355807016,
+            "mean_signed_probability_change": 0.022030333852633203,
+            "label_flip_rate": 0.1148936170212766
+          },
+          "lesion_specificity_gap": 0.06379735630785004,
+          "original_metrics": {
+            "accuracy": 0.6510638297872341,
+            "balanced_accuracy": 0.6782954903815831,
+            "auroc": 0.7470829391359193,
+            "predicted_malignant_rate": 0.5446808510638298,
+            "brier": 0.2212587846646747
+          },
+          "lesion_metrics": {
+            "accuracy": 0.4978723404255319,
+            "balanced_accuracy": 0.506267738883633,
+            "auroc": 0.5411542100283823,
+            "predicted_malignant_rate": 0.5276595744680851,
+            "brier": 0.2861029073711752
+          },
+          "control_metrics": {
+            "accuracy": 0.6127659574468085,
+            "balanced_accuracy": 0.6458530432040366,
+            "auroc": 0.7649795017344686,
+            "predicted_malignant_rate": 0.574468085106383,
+            "brier": 0.22535747731235975
+          },
+          "differential_auroc_loss": 0.22382529170608634,
+          "patient_cluster_bootstrap": {
+            "method": "patient-cluster nonparametric bootstrap",
+            "patients": 35,
+            "resamples_requested": 2000,
+            "seed": 20260929,
+            "invalid_auroc_resamples": 0,
+            "lesion_specificity_gap": {
+              "bootstrap_mean": 0.06360329410666585,
+              "ci95": [
+                0.03967626860357547,
+                0.08909166428324919
+              ],
+              "valid_resamples": 2000
+            },
+            "original_auroc": {
+              "bootstrap_mean": 0.7456199330209203,
+              "ci95": [
+                0.6515574509493429,
+                0.8347822275082031
+              ],
+              "valid_resamples": 2000
+            },
+            "differential_auroc_loss": {
+              "bootstrap_mean": 0.2240289819987247,
+              "ci95": [
+                0.133998561342175,
+                0.3233605413466722
+              ],
+              "valid_resamples": 2000
+            }
+          }
+        },
+        "zero": {
+          "lesion_intervention": {
+            "mean_absolute_probability_change": 0.18974364605758684,
+            "mean_signed_probability_change": 0.04184739543488315,
+            "label_flip_rate": 0.3829787234042553
+          },
+          "control_intervention": {
+            "mean_absolute_probability_change": 0.1693452526270313,
+            "mean_signed_probability_change": 0.020225996232479282,
+            "label_flip_rate": 0.3148936170212766
+          },
+          "lesion_specificity_gap": 0.02039839343055554,
+          "original_metrics": {
+            "accuracy": 0.6510638297872341,
+            "balanced_accuracy": 0.6782954903815831,
+            "auroc": 0.7470829391359193,
+            "predicted_malignant_rate": 0.5446808510638298,
+            "brier": 0.2212587846646747
+          },
+          "lesion_metrics": {
+            "accuracy": 0.4723404255319149,
+            "balanced_accuracy": 0.5365815200252286,
+            "auroc": 0.5254651529485966,
+            "predicted_malignant_rate": 0.7148936170212766,
+            "brier": 0.28887742566665153
+          },
+          "control_metrics": {
+            "accuracy": 0.5659574468085107,
+            "balanced_accuracy": 0.6173525701671397,
+            "auroc": 0.6783349101229896,
+            "predicted_malignant_rate": 0.6468085106382979,
+            "brier": 0.24787465517651022
+          },
+          "differential_auroc_loss": 0.152869757174393,
+          "patient_cluster_bootstrap": {
+            "method": "patient-cluster nonparametric bootstrap",
+            "patients": 35,
+            "resamples_requested": 2000,
+            "seed": 20260929,
+            "invalid_auroc_resamples": 0,
+            "lesion_specificity_gap": {
+              "bootstrap_mean": 0.020172338894091212,
+              "ci95": [
+                0.006189313748756378,
+                0.034899302211139106
+              ],
+              "valid_resamples": 2000
+            },
+            "original_auroc": {
+              "bootstrap_mean": 0.7456199330209203,
+              "ci95": [
+                0.6515574509493429,
+                0.8347822275082031
+              ],
+              "valid_resamples": 2000
+            },
+            "differential_auroc_loss": {
+              "bootstrap_mean": 0.1523493734288965,
+              "ci95": [
+                0.0952104742606263,
+                0.21645644854146004
+              ],
+              "valid_resamples": 2000
+            }
+          }
+        }
+      }
+    },
+    "qwen": {
+      "all_original_metrics": {
+        "accuracy": 0.6098484848484849,
+        "balanced_accuracy": 0.6477011494252873,
+        "auroc": 0.7041507024265645,
+        "predicted_malignant_rate": 0.571969696969697,
+        "brier": 0.23220276755038374
+      },
+      "all_original_patient_cluster_auroc": {
+        "bootstrap_mean": 0.7034769818498705,
+        "ci95": [
+          0.6119258082275003,
+          0.7873106279828773
+        ],
+        "valid_resamples": 2000
+      },
+      "eligible_images": 235,
+      "eligible_patients": 34,
+      "seed_mean_gaps": [
+        0.017567372068445733,
+        0.036791324615478516,
+        0.04071159185247218
+      ],
+      "seed_zero_gaps": [
+        0.015357553705256035,
+        0.033612727928668894,
+        0.03362591291995759
+      ],
+      "comparisons": {
+        "mean": {
+          "lesion_intervention": {
+            "mean_absolute_probability_change": 0.043534418961680525,
+            "mean_signed_probability_change": -0.04067609289013748,
+            "label_flip_rate": 0.15319148936170213
+          },
+          "control_intervention": {
+            "mean_absolute_probability_change": 0.010911868776835447,
+            "mean_signed_probability_change": -0.00312424285192016,
+            "label_flip_rate": 0.03829787234042553
+          },
+          "lesion_specificity_gap": 0.032622550184845084,
+          "original_metrics": {
+            "accuracy": 0.6297872340425532,
+            "balanced_accuracy": 0.6643803216650899,
+            "auroc": 0.7293046357615894,
+            "predicted_malignant_rate": 0.574468085106383,
+            "brier": 0.22506327663981945
+          },
+          "lesion_metrics": {
+            "accuracy": 0.6212765957446809,
+            "balanced_accuracy": 0.6102175969725638,
+            "auroc": 0.6497555976032797,
+            "predicted_malignant_rate": 0.4297872340425532,
+            "brier": 0.22943119296596784
+          },
+          "control_metrics": {
+            "accuracy": 0.6340425531914894,
+            "balanced_accuracy": 0.662409334594765,
+            "auroc": 0.7243771680857773,
+            "predicted_malignant_rate": 0.5531914893617021,
+            "brier": 0.22524599450341165
+          },
+          "differential_auroc_loss": 0.07462157048249762,
+          "patient_cluster_bootstrap": {
+            "method": "patient-cluster nonparametric bootstrap",
+            "patients": 34,
+            "resamples_requested": 2000,
+            "seed": 20260929,
+            "invalid_auroc_resamples": 0,
+            "lesion_specificity_gap": {
+              "bootstrap_mean": 0.03294130098344829,
+              "ci95": [
+                0.023190441125503624,
+                0.04506080931272246
+              ],
+              "valid_resamples": 2000
+            },
+            "original_auroc": {
+              "bootstrap_mean": 0.7299903303732783,
+              "ci95": [
+                0.6331320092904333,
+                0.8174995928334361
+              ],
+              "valid_resamples": 2000
+            },
+            "differential_auroc_loss": {
+              "bootstrap_mean": 0.07486064078236081,
+              "ci95": [
+                0.028833124789482485,
+                0.1275057434021847
+              ],
+              "valid_resamples": 2000
+            }
+          }
+        },
+        "zero": {
+          "lesion_intervention": {
+            "mean_absolute_probability_change": 0.047745512182830914,
+            "mean_signed_probability_change": -0.034717546498521844,
+            "label_flip_rate": 0.13617021276595745
+          },
+          "control_intervention": {
+            "mean_absolute_probability_change": 0.01892665381549943,
+            "mean_signed_probability_change": -0.0012376321334365394,
+            "label_flip_rate": 0.08936170212765958
+          },
+          "lesion_specificity_gap": 0.028818858367331484,
+          "original_metrics": {
+            "accuracy": 0.6297872340425532,
+            "balanced_accuracy": 0.6643803216650899,
+            "auroc": 0.7293046357615894,
+            "predicted_malignant_rate": 0.574468085106383,
+            "brier": 0.22506327663981945
+          },
+          "lesion_metrics": {
+            "accuracy": 0.5957446808510638,
+            "balanced_accuracy": 0.5956322926521602,
+            "auroc": 0.6170372122358877,
+            "predicted_malignant_rate": 0.4723404255319149,
+            "brier": 0.23849770525552294
+          },
+          "control_metrics": {
+            "accuracy": 0.625531914893617,
+            "balanced_accuracy": 0.6557868180384736,
+            "auroc": 0.7138520971302428,
+            "predicted_malignant_rate": 0.5617021276595745,
+            "brier": 0.2287726435363543
+          },
+          "differential_auroc_loss": 0.09681488489435508,
+          "patient_cluster_bootstrap": {
+            "method": "patient-cluster nonparametric bootstrap",
+            "patients": 34,
+            "resamples_requested": 2000,
+            "seed": 20260929,
+            "invalid_auroc_resamples": 0,
+            "lesion_specificity_gap": {
+              "bootstrap_mean": 0.029161383462038844,
+              "ci95": [
+                0.017598935706842,
+                0.04445942472105601
+              ],
+              "valid_resamples": 2000
+            },
+            "original_auroc": {
+              "bootstrap_mean": 0.7299903303732783,
+              "ci95": [
+                0.6331320092904333,
+                0.8174995928334361
+              ],
+              "valid_resamples": 2000
+            },
+            "differential_auroc_loss": {
+              "bootstrap_mean": 0.09672178673007081,
+              "ci95": [
+                0.03566036548272283,
+                0.17056957641490014
+              ],
+              "valid_resamples": 2000
+            }
+          }
+        }
+      }
+    }
+  },
+  "forward_differences": {
+    "dino": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "qwen": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "conditions": {
+    "geometry_and_forward_equivalence": true,
+    "diagnostic_signal_both_families": true,
+    "mean_specificity_both_families": true,
+    "differential_auroc_loss_both_families": true,
+    "zero_sensitivity_both_families": true
+  },
+  "verdict": "GO",
+  "arguments": {
+    "manifest_summary": "manifests/token_external_replication_v2/summary.json",
+    "dino_results": "outputs/token_external_replication/dino/results.json",
+    "dino_seeds": [
+      "outputs/token_external_replication/dino/seed42.json",
+      "outputs/token_external_replication/dino/seed43.json",
+      "outputs/token_external_replication/dino/seed44.json"
+    ],
+    "qwen_results": [
+      "outputs/token_external_replication/qwen_seed42/results.json",
+      "outputs/token_external_replication/qwen_seed43/results.json",
+      "outputs/token_external_replication/qwen_seed44/results.json"
+    ],
+    "bootstrap_resamples": 2000
+  }
+}

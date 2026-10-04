@@ -1,0 +1,1278 @@
+{
+  "gate": "token spatial-control robustness",
+  "protocol": "docs/token_spatial_controls_protocol.md",
+  "protocol_amendment": "docs/token_spatial_controls_protocol_amendment.md",
+  "manifest_erratum": "docs/token_spatial_controls_manifest_erratum.md",
+  "inference_erratum": "docs/token_spatial_controls_inference_erratum.md",
+  "manifest_summary": "manifests/token_spatial_controls_v3/summary.json",
+  "manifest_version": "token_spatial_controls_v3",
+  "combinations": {
+    "dino_breast": {
+      "model_family": "dino",
+      "cohort": "breast",
+      "original_metrics": {
+        "accuracy": 0.6271186440677966,
+        "balanced_accuracy": 0.6520867083236905,
+        "auroc": 0.7255264984957186,
+        "predicted_malignant_rate": 0.5550847457627118,
+        "brier": 0.2377574397861766
+      },
+      "variants": {
+        "erode1": {
+          "lesion_effect": {
+            "mean": 0.09230254302225153,
+            "ci95": [
+              0.07961362938774501,
+              0.10548227044519658
+            ],
+            "images": 141,
+            "patients": 141,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "median_background_effect": {
+            "mean": 0.05996556915304279,
+            "ci95": [
+              0.051741309198651345,
+              0.0689220048024071
+            ],
+            "images": 141,
+            "patients": 141,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "multi_background_gap": {
+            "mean": 0.03233697386920875,
+            "ci95": [
+              0.021533364862430376,
+              0.04343172602351213
+            ],
+            "images": 141,
+            "patients": 141,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "pairwise_superiority": {
+            "mean": 0.6294326241134752,
+            "ci95": [
+              0.5638297872340425,
+              0.6897163120567376
+            ],
+            "images": 141,
+            "patients": 141,
+            "resamples": 2000,
+            "seed": 20260929
+          }
+        },
+        "original": {
+          "lesion_effect": {
+            "mean": 0.1744370296889177,
+            "ci95": [
+              0.1553344669505756,
+              0.1938624442870425
+            ],
+            "images": 236,
+            "patients": 236,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "median_background_effect": {
+            "mean": 0.08748695124104723,
+            "ci95": [
+              0.07845085719794039,
+              0.0971541528116413
+            ],
+            "images": 236,
+            "patients": 236,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "multi_background_gap": {
+            "mean": 0.08695007844787044,
+            "ci95": [
+              0.06817610681636257,
+              0.10575766530488376
+            ],
+            "images": 236,
+            "patients": 236,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "pairwise_superiority": {
+            "mean": 0.6800847457627118,
+            "ci95": [
+              0.6313294491525424,
+              0.7277542372881356
+            ],
+            "images": 236,
+            "patients": 236,
+            "resamples": 2000,
+            "seed": 20260929
+          }
+        },
+        "dilate1": {
+          "lesion_effect": {
+            "mean": 0.17049233263488525,
+            "ci95": [
+              0.15076411026715078,
+              0.1901625753709572
+            ],
+            "images": 185,
+            "patients": 185,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "median_background_effect": {
+            "mean": 0.10149220605485709,
+            "ci95": [
+              0.09090241841245064,
+              0.11266746366588999
+            ],
+            "images": 185,
+            "patients": 185,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "multi_background_gap": {
+            "mean": 0.06900012658002812,
+            "ci95": [
+              0.05010547599446884,
+              0.08722430444140038
+            ],
+            "images": 185,
+            "patients": 185,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "pairwise_superiority": {
+            "mean": 0.6756756756756757,
+            "ci95": [
+              0.6189189189189189,
+              0.7297635135135133
+            ],
+            "images": 185,
+            "patients": 185,
+            "resamples": 2000,
+            "seed": 20260929
+          }
+        },
+        "dilate2": {
+          "lesion_effect": {
+            "mean": 0.158972477004399,
+            "ci95": [
+              0.1369372826750839,
+              0.18188171241798254
+            ],
+            "images": 117,
+            "patients": 117,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "median_background_effect": {
+            "mean": 0.12170431748439857,
+            "ci95": [
+              0.10636005214105548,
+              0.13849160801305863
+            ],
+            "images": 117,
+            "patients": 117,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "multi_background_gap": {
+            "mean": 0.03726815952000042,
+            "ci95": [
+              0.011180818663443042,
+              0.06374133227499497
+            ],
+            "images": 117,
+            "patients": 117,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "pairwise_superiority": {
+            "mean": 0.5491452991452992,
+            "ci95": [
+              0.47857905982905985,
+              0.6197115384615381
+            ],
+            "images": 117,
+            "patients": 117,
+            "resamples": 2000,
+            "seed": 20260929
+          }
+        }
+      },
+      "seed_multi_background_gaps": {
+        "erode1": [
+          0.042222180159379404,
+          0.017295547838633258,
+          0.02841319527199611
+        ],
+        "original": [
+          0.054324269507838,
+          0.11469658721022316,
+          0.09742658241348336
+        ],
+        "dilate1": [
+          0.04156156944463382,
+          0.10233814346956442,
+          0.06469917456191536
+        ],
+        "dilate2": [
+          0.021461261484103326,
+          0.06359607786931193,
+          0.04536654902263903
+        ]
+      },
+      "spatial_gradient": {
+        "lesion_minus_near": {
+          "mean": 0.050844523488441325,
+          "ci95": [
+            0.03258550788695519,
+            0.06842351913504598
+          ],
+          "images": 236,
+          "patients": 236,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "near_minus_far": {
+          "mean": 0.035125305665503016,
+          "ci95": [
+            0.019783266093848294,
+            0.05081567381523282
+          ],
+          "images": 236,
+          "patients": 236,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "lesion_minus_far": {
+          "mean": 0.08596982915394434,
+          "ci95": [
+            0.06615753282577384,
+            0.10629272678965475
+          ],
+          "images": 236,
+          "patients": 236,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "lesion_minus_random": {
+          "mean": 0.08611019368986053,
+          "ci95": [
+            0.06729660558938604,
+            0.10524791571515481
+          ],
+          "images": 236,
+          "patients": 236,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "near_effect": {
+          "mean": 0.12359250620047638,
+          "ci95": [
+            0.10949616951040123,
+            0.13908737871369117
+          ],
+          "images": 236,
+          "patients": 236,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "far_effect": {
+          "mean": 0.08846720053497333,
+          "ci95": [
+            0.07819113499007457,
+            0.09910581065953092
+          ],
+          "images": 236,
+          "patients": 236,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "mean_random_effect": {
+          "mean": 0.08832683599905715,
+          "ci95": [
+            0.0791492350633188,
+            0.09754299449462445
+          ],
+          "images": 236,
+          "patients": 236,
+          "resamples": 2000,
+          "seed": 20260929
+        }
+      },
+      "forward_equivalence": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source_files": [
+        "outputs/token_spatial_controls_v4/dino_breast/seed42.json",
+        "outputs/token_spatial_controls_v4/dino_breast/seed43.json",
+        "outputs/token_spatial_controls_v4/dino_breast/seed44.json"
+      ]
+    },
+    "qwen_breast": {
+      "model_family": "qwen",
+      "cohort": "breast",
+      "original_metrics": {
+        "accuracy": 0.5574468085106383,
+        "balanced_accuracy": 0.6225924200062132,
+        "auroc": 0.7295744019881951,
+        "predicted_malignant_rate": 0.7191489361702128,
+        "brier": 0.2486215113423326
+      },
+      "variants": {
+        "erode1": {
+          "lesion_effect": {
+            "mean": 0.01578952497198382,
+            "ci95": [
+              0.013208227056735047,
+              0.018379027102588087
+            ],
+            "images": 131,
+            "patients": 131,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "median_background_effect": {
+            "mean": 0.00863754578674113,
+            "ci95": [
+              0.007647390821924953,
+              0.00969371897839105
+            ],
+            "images": 131,
+            "patients": 131,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "multi_background_gap": {
+            "mean": 0.007151979185242689,
+            "ci95": [
+              0.00448632289018036,
+              0.009870149400890931
+            ],
+            "images": 131,
+            "patients": 131,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "pairwise_superiority": {
+            "mean": 0.6106870229007634,
+            "ci95": [
+              0.5476860687022901,
+              0.6727099236641222
+            ],
+            "images": 131,
+            "patients": 131,
+            "resamples": 2000,
+            "seed": 20260929
+          }
+        },
+        "original": {
+          "lesion_effect": {
+            "mean": 0.052618151586106485,
+            "ci95": [
+              0.04587875329380763,
+              0.05941975006978985
+            ],
+            "images": 235,
+            "patients": 235,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "median_background_effect": {
+            "mean": 0.012999161665743974,
+            "ci95": [
+              0.01192404602198525,
+              0.014131254006890541
+            ],
+            "images": 235,
+            "patients": 235,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "multi_background_gap": {
+            "mean": 0.039618989920362516,
+            "ci95": [
+              0.0327972099877207,
+              0.04644046681384879
+            ],
+            "images": 235,
+            "patients": 235,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "pairwise_superiority": {
+            "mean": 0.7984042553191489,
+            "ci95": [
+              0.7563829787234042,
+              0.839375
+            ],
+            "images": 235,
+            "patients": 235,
+            "resamples": 2000,
+            "seed": 20260929
+          }
+        },
+        "dilate1": {
+          "lesion_effect": {
+            "mean": 0.06564386367149976,
+            "ci95": [
+              0.056749924256101904,
+              0.07513961845239543
+            ],
+            "images": 184,
+            "patients": 184,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "median_background_effect": {
+            "mean": 0.021374696946662407,
+            "ci95": [
+              0.018874192379239572,
+              0.02413154765524888
+            ],
+            "images": 184,
+            "patients": 184,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "multi_background_gap": {
+            "mean": 0.04426916672483734,
+            "ci95": [
+              0.03519482239507193,
+              0.05389286339370722
+            ],
+            "images": 184,
+            "patients": 184,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "pairwise_superiority": {
+            "mean": 0.7540760869565217,
+            "ci95": [
+              0.7024456521739131,
+              0.8050271739130435
+            ],
+            "images": 184,
+            "patients": 184,
+            "resamples": 2000,
+            "seed": 20260929
+          }
+        },
+        "dilate2": {
+          "lesion_effect": {
+            "mean": 0.06740540722102831,
+            "ci95": [
+              0.057124746780503874,
+              0.07881937883907193
+            ],
+            "images": 110,
+            "patients": 110,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "median_background_effect": {
+            "mean": 0.034008585616494676,
+            "ci95": [
+              0.028649826018196153,
+              0.03981810953806745
+            ],
+            "images": 110,
+            "patients": 110,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "multi_background_gap": {
+            "mean": 0.03339682160453363,
+            "ci95": [
+              0.021395370389588865,
+              0.046961763352720114
+            ],
+            "images": 110,
+            "patients": 110,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "pairwise_superiority": {
+            "mean": 0.6954545454545454,
+            "ci95": [
+              0.6249715909090909,
+              0.7613636363636364
+            ],
+            "images": 110,
+            "patients": 110,
+            "resamples": 2000,
+            "seed": 20260929
+          }
+        }
+      },
+      "seed_multi_background_gaps": {
+        "erode1": [
+          0.005306369134487996,
+          0.011647743862548857,
+          0.005881559928409926
+        ],
+        "original": [
+          0.02199069857597351,
+          0.04914071708917618,
+          0.046574255031474096
+        ],
+        "dilate1": [
+          0.023564824672496838,
+          0.05596166893677867,
+          0.05198301856770464
+        ],
+        "dilate2": [
+          0.019670940935611725,
+          0.041518234326080844,
+          0.03793904009190473
+        ]
+      },
+      "spatial_gradient": {
+        "lesion_minus_near": {
+          "mean": 0.03494919568088883,
+          "ci95": [
+            0.028153191043975505,
+            0.04190143279150023
+          ],
+          "images": 235,
+          "patients": 235,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "near_minus_far": {
+          "mean": 0.005911669431003268,
+          "ci95": [
+            0.003428106971666322,
+            0.008585944336356833
+          ],
+          "images": 235,
+          "patients": 235,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "lesion_minus_far": {
+          "mean": 0.0408608651118921,
+          "ci95": [
+            0.03409093603544623,
+            0.047672495487416894
+          ],
+          "images": 235,
+          "patients": 235,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "lesion_minus_random": {
+          "mean": 0.03860760847938822,
+          "ci95": [
+            0.03167516078496127,
+            0.045464791405206234
+          ],
+          "images": 235,
+          "patients": 235,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "near_effect": {
+          "mean": 0.017668955905217654,
+          "ci95": [
+            0.015671963462909905,
+            0.01993713390953997
+          ],
+          "images": 235,
+          "patients": 235,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "far_effect": {
+          "mean": 0.011757286474214385,
+          "ci95": [
+            0.010358987043723997,
+            0.013276356465004866
+          ],
+          "images": 235,
+          "patients": 235,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "mean_random_effect": {
+          "mean": 0.01401054310671827,
+          "ci95": [
+            0.01291417227172894,
+            0.015050362446972877
+          ],
+          "images": 235,
+          "patients": 235,
+          "resamples": 2000,
+          "seed": 20260929
+        }
+      },
+      "forward_equivalence": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source_files": [
+        "outputs/token_spatial_controls_v4/qwen_breast_seed42/results.json",
+        "outputs/token_spatial_controls_v4/qwen_breast_seed43/results.json",
+        "outputs/token_spatial_controls_v4/qwen_breast_seed44/results.json"
+      ]
+    },
+    "dino_bus_uclm": {
+      "model_family": "dino",
+      "cohort": "bus_uclm",
+      "original_metrics": {
+        "accuracy": 0.6495726495726496,
+        "balanced_accuracy": 0.6769047619047619,
+        "auroc": 0.7459523809523809,
+        "predicted_malignant_rate": 0.5470085470085471,
+        "brier": 0.22190561317886476
+      },
+      "variants": {
+        "erode1": {
+          "lesion_effect": {
+            "mean": 0.06470895349839251,
+            "ci95": [
+              0.051763840458680016,
+              0.07943820607128123
+            ],
+            "images": 103,
+            "patients": 25,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "median_background_effect": {
+            "mean": 0.059438567776624776,
+            "ci95": [
+              0.052368518604957,
+              0.06675937198475348
+            ],
+            "images": 103,
+            "patients": 25,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "multi_background_gap": {
+            "mean": 0.005270385721767718,
+            "ci95": [
+              -0.0033886648688315523,
+              0.015545625337323597
+            ],
+            "images": 103,
+            "patients": 25,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "pairwise_superiority": {
+            "mean": 0.5145631067961165,
+            "ci95": [
+              0.4473658511513158,
+              0.5947418387741505
+            ],
+            "images": 103,
+            "patients": 25,
+            "resamples": 2000,
+            "seed": 20260929
+          }
+        },
+        "original": {
+          "lesion_effect": {
+            "mean": 0.13901962290957112,
+            "ci95": [
+              0.1179424757186892,
+              0.16009191198896017
+            ],
+            "images": 234,
+            "patients": 35,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "median_background_effect": {
+            "mean": 0.07017245265224716,
+            "ci95": [
+              0.06280033049285288,
+              0.07926518850851003
+            ],
+            "images": 234,
+            "patients": 35,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "multi_background_gap": {
+            "mean": 0.06884717025732401,
+            "ci95": [
+              0.04572214153498087,
+              0.09252744230016403
+            ],
+            "images": 234,
+            "patients": 35,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "pairwise_superiority": {
+            "mean": 0.6623931623931624,
+            "ci95": [
+              0.5973662549787999,
+              0.7249146908477895
+            ],
+            "images": 234,
+            "patients": 35,
+            "resamples": 2000,
+            "seed": 20260929
+          }
+        },
+        "dilate1": {
+          "lesion_effect": {
+            "mean": 0.16152804130814563,
+            "ci95": [
+              0.13987149370192217,
+              0.18457882003533577
+            ],
+            "images": 209,
+            "patients": 35,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "median_background_effect": {
+            "mean": 0.0901842789735238,
+            "ci95": [
+              0.08066154678888976,
+              0.10128237119943058
+            ],
+            "images": 209,
+            "patients": 35,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "multi_background_gap": {
+            "mean": 0.07134376233462185,
+            "ci95": [
+              0.049448770981296346,
+              0.096100790135992
+            ],
+            "images": 209,
+            "patients": 35,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "pairwise_superiority": {
+            "mean": 0.6232057416267942,
+            "ci95": [
+              0.5742091361722798,
+              0.6706365207373272
+            ],
+            "images": 209,
+            "patients": 35,
+            "resamples": 2000,
+            "seed": 20260929
+          }
+        },
+        "dilate2": {
+          "lesion_effect": {
+            "mean": 0.14811494005920517,
+            "ci95": [
+              0.12132143251824308,
+              0.17451334420818093
+            ],
+            "images": 142,
+            "patients": 28,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "median_background_effect": {
+            "mean": 0.0985164105366946,
+            "ci95": [
+              0.08634040208366711,
+              0.11226579965658871
+            ],
+            "images": 142,
+            "patients": 28,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "multi_background_gap": {
+            "mean": 0.04959852952251054,
+            "ci95": [
+              0.020948348839577816,
+              0.07972000961694095
+            ],
+            "images": 142,
+            "patients": 28,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "pairwise_superiority": {
+            "mean": 0.5897887323943662,
+            "ci95": [
+              0.5117935258092738,
+              0.6683701197870453
+            ],
+            "images": 142,
+            "patients": 28,
+            "resamples": 2000,
+            "seed": 20260929
+          }
+        }
+      },
+      "seed_multi_background_gaps": {
+        "erode1": [
+          0.017297923239400086,
+          0.0013811636175869882,
+          0.014062860035744397
+        ],
+        "original": [
+          0.04579410541993685,
+          0.06939747977420253,
+          0.08582164383203321
+        ],
+        "dilate1": [
+          0.04335525129257777,
+          0.08173273247889462,
+          0.08664277809617471
+        ],
+        "dilate2": [
+          0.021593484870145018,
+          0.07083650768249178,
+          0.04719675379201875
+        ]
+      },
+      "spatial_gradient": {
+        "lesion_minus_near": {
+          "mean": 0.04243208634963278,
+          "ci95": [
+            0.020115903877873313,
+            0.06496246732046716
+          ],
+          "images": 234,
+          "patients": 35,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "near_minus_far": {
+          "mean": 0.024086993154084597,
+          "ci95": [
+            0.009990796762362667,
+            0.0378213975612941
+          ],
+          "images": 234,
+          "patients": 35,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "lesion_minus_far": {
+          "mean": 0.06651907950371738,
+          "ci95": [
+            0.038737495724730286,
+            0.09257358137219639
+          ],
+          "images": 234,
+          "patients": 35,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "lesion_minus_random": {
+          "mean": 0.0670857234611962,
+          "ci95": [
+            0.04257396595316963,
+            0.0913789137439783
+          ],
+          "images": 234,
+          "patients": 35,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "near_effect": {
+          "mean": 0.09658753655993835,
+          "ci95": [
+            0.08515588670987405,
+            0.11047991130340759
+          ],
+          "images": 234,
+          "patients": 35,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "far_effect": {
+          "mean": 0.07250054340585375,
+          "ci95": [
+            0.0622068414516559,
+            0.08546784971276764
+          ],
+          "images": 234,
+          "patients": 35,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "mean_random_effect": {
+          "mean": 0.07193389944837493,
+          "ci95": [
+            0.06370219027706835,
+            0.0819347725878796
+          ],
+          "images": 234,
+          "patients": 35,
+          "resamples": 2000,
+          "seed": 20260929
+        }
+      },
+      "forward_equivalence": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source_files": [
+        "outputs/token_spatial_controls_v4/dino_bus_uclm/seed42.json",
+        "outputs/token_spatial_controls_v4/dino_bus_uclm/seed43.json",
+        "outputs/token_spatial_controls_v4/dino_bus_uclm/seed44.json"
+      ]
+    },
+    "qwen_bus_uclm": {
+      "model_family": "qwen",
+      "cohort": "bus_uclm",
+      "original_metrics": {
+        "accuracy": 0.6351931330472103,
+        "balanced_accuracy": 0.6682329317269076,
+        "auroc": 0.7275100401606426,
+        "predicted_malignant_rate": 0.5665236051502146,
+        "brier": 0.22573493116348045
+      },
+      "variants": {
+        "erode1": {
+          "lesion_effect": {
+            "mean": 0.015994246038355562,
+            "ci95": [
+              0.011547726229180355,
+              0.021820912586417492
+            ],
+            "images": 86,
+            "patients": 23,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "median_background_effect": {
+            "mean": 0.008461480252733524,
+            "ci95": [
+              0.0075807555347395285,
+              0.009593731114091935
+            ],
+            "images": 86,
+            "patients": 23,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "multi_background_gap": {
+            "mean": 0.007532765785622037,
+            "ci95": [
+              0.00343361522608101,
+              0.012961951984445089
+            ],
+            "images": 86,
+            "patients": 23,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "pairwise_superiority": {
+            "mean": 0.6002906976744186,
+            "ci95": [
+              0.5351990414710485,
+              0.6558992539567476
+            ],
+            "images": 86,
+            "patients": 23,
+            "resamples": 2000,
+            "seed": 20260929
+          }
+        },
+        "original": {
+          "lesion_effect": {
+            "mean": 0.04383447836652846,
+            "ci95": [
+              0.03491983911859344,
+              0.0569812215998538
+            ],
+            "images": 233,
+            "patients": 34,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "median_background_effect": {
+            "mean": 0.010779926694599174,
+            "ci95": [
+              0.009748260606556538,
+              0.011949354432414348
+            ],
+            "images": 233,
+            "patients": 34,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "multi_background_gap": {
+            "mean": 0.03305455167192929,
+            "ci95": [
+              0.024205500241137608,
+              0.045623655347622354
+            ],
+            "images": 233,
+            "patients": 34,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "pairwise_superiority": {
+            "mean": 0.7467811158798283,
+            "ci95": [
+              0.7040484234234234,
+              0.790698647736711
+            ],
+            "images": 233,
+            "patients": 34,
+            "resamples": 2000,
+            "seed": 20260929
+          }
+        },
+        "dilate1": {
+          "lesion_effect": {
+            "mean": 0.07830054100240437,
+            "ci95": [
+              0.06395232213160014,
+              0.09493444624805356
+            ],
+            "images": 209,
+            "patients": 33,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "median_background_effect": {
+            "mean": 0.016386817386180783,
+            "ci95": [
+              0.01477584894082961,
+              0.01805586952210194
+            ],
+            "images": 209,
+            "patients": 33,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "multi_background_gap": {
+            "mean": 0.06191372361622358,
+            "ci95": [
+              0.047690016920987045,
+              0.07883454289987207
+            ],
+            "images": 209,
+            "patients": 33,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "pairwise_superiority": {
+            "mean": 0.8235645933014354,
+            "ci95": [
+              0.7805636285849168,
+              0.8643954801294321
+            ],
+            "images": 209,
+            "patients": 33,
+            "resamples": 2000,
+            "seed": 20260929
+          }
+        },
+        "dilate2": {
+          "lesion_effect": {
+            "mean": 0.07075009108693511,
+            "ci95": [
+              0.05787247715692411,
+              0.08592623811603696
+            ],
+            "images": 126,
+            "patients": 24,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "median_background_effect": {
+            "mean": 0.021840481353657588,
+            "ci95": [
+              0.018521833589266616,
+              0.02556755361967103
+            ],
+            "images": 126,
+            "patients": 24,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "multi_background_gap": {
+            "mean": 0.04890960973327753,
+            "ci95": [
+              0.034734449512542676,
+              0.06542674918496423
+            ],
+            "images": 126,
+            "patients": 24,
+            "resamples": 2000,
+            "seed": 20260929
+          },
+          "pairwise_superiority": {
+            "mean": 0.7678571428571429,
+            "ci95": [
+              0.6847371761204482,
+              0.8339935054623984
+            ],
+            "images": 126,
+            "patients": 24,
+            "resamples": 2000,
+            "seed": 20260929
+          }
+        }
+      },
+      "seed_multi_background_gaps": {
+        "erode1": [
+          0.004487863113713819,
+          0.010718408538851627,
+          0.011783011604187101
+        ],
+        "original": [
+          0.019037224128522587,
+          0.039407482474658626,
+          0.03732951928745524
+        ],
+        "dilate1": [
+          0.03256992674900584,
+          0.07420902171631179,
+          0.07554558497011377
+        ],
+        "dilate2": [
+          0.025629439287715487,
+          0.05630267594778349,
+          0.06113804356446342
+        ]
+      },
+      "spatial_gradient": {
+        "lesion_minus_near": {
+          "mean": 0.02534715347365078,
+          "ci95": [
+            0.016705433669489306,
+            0.037260889599004136
+          ],
+          "images": 233,
+          "patients": 34,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "near_minus_far": {
+          "mean": 0.005642407676351597,
+          "ci95": [
+            0.0027112311164026576,
+            0.008393614324344977
+          ],
+          "images": 233,
+          "patients": 34,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "lesion_minus_far": {
+          "mean": 0.03098956115000238,
+          "ci95": [
+            0.022423904133185804,
+            0.04310787684874668
+          ],
+          "images": 233,
+          "patients": 34,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "lesion_minus_random": {
+          "mean": 0.03130925222378603,
+          "ci95": [
+            0.022724075006189403,
+            0.04355282096308324
+          ],
+          "images": 233,
+          "patients": 34,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "near_effect": {
+          "mean": 0.018487324892877677,
+          "ci95": [
+            0.015980200957454425,
+            0.020860031589383935
+          ],
+          "images": 233,
+          "patients": 34,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "far_effect": {
+          "mean": 0.012844917216526081,
+          "ci95": [
+            0.011256442119990516,
+            0.014655421578859136
+          ],
+          "images": 233,
+          "patients": 34,
+          "resamples": 2000,
+          "seed": 20260929
+        },
+        "mean_random_effect": {
+          "mean": 0.012525226142742433,
+          "ci95": [
+            0.011535781317462178,
+            0.013724699034769637
+          ],
+          "images": 233,
+          "patients": 34,
+          "resamples": 2000,
+          "seed": 20260929
+        }
+      },
+      "forward_equivalence": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "source_files": [
+        "outputs/token_spatial_controls_v4/qwen_bus_uclm_seed42/results.json",
+        "outputs/token_spatial_controls_v4/qwen_bus_uclm_seed43/results.json",
+        "outputs/token_spatial_controls_v4/qwen_bus_uclm_seed44/results.json"
+      ]
+    }
+  },
+  "decision_details": {
+    "multiple_background": {
+      "dino_breast": true,
+      "qwen_breast": true,
+      "dino_bus_uclm": true,
+      "qwen_bus_uclm": true
+    },
+    "boundary": {
+      "dino_breast_original": true,
+      "dino_breast_dilate1": true,
+      "qwen_breast_original": true,
+      "qwen_breast_dilate1": true,
+      "dino_bus_uclm_original": true,
+      "dino_bus_uclm_dilate1": true,
+      "qwen_bus_uclm_original": true,
+      "qwen_bus_uclm_dilate1": true
+    },
+    "adequacy": {
+      "dino_breast_original": true,
+      "dino_breast_dilate1": true,
+      "qwen_breast_original": true,
+      "qwen_breast_dilate1": true,
+      "dino_bus_uclm_original": true,
+      "dino_bus_uclm_dilate1": true,
+      "qwen_bus_uclm_original": true,
+      "qwen_bus_uclm_dilate1": true
+    }
+  },
+  "conditions": {
+    "multiple_background_robustness": true,
+    "boundary_robustness": true,
+    "control_adequacy": true
+  },
+  "verdict": "GO",
+  "spatial_gradient_verdict": "SUPPORTED"
+}

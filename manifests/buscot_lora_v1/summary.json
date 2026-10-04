@@ -1,0 +1,40 @@
+{
+  "seed": 42,
+  "val_fraction": 0.1,
+  "modality": "US",
+  "train": {
+    "images": 3636,
+    "patients": 1837,
+    "labels": {
+      "Benign": 1921,
+      "Malignant": 1715
+    },
+    "sources": {
+      "BUDIAT": 104,
+      "BUSBRA": 746,
+      "BUSI": 395,
+      "ROCO": 6,
+      "TFUSL": 1427,
+      "TUHD": 194,
+      "Web data": 764
+    }
+  },
+  "val": {
+    "images": 394,
+    "patients": 206,
+    "labels": {
+      "Benign": 202,
+      "Malignant": 192
+    },
+    "sources": {
+      "BUDIAT": 12,
+      "BUSBRA": 78,
+      "BUSI": 44,
+      "ROCO": 2,
+      "TFUSL": 157,
+      "TUHD": 27,
+      "Web data": 74
+    }
+  },
+  "patient_overlap": 0
+}

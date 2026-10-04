@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Publication metadata is pending. Until an author-approved paper citation is available, cite this repository URL and the commit used."
+title: "BUS-TokenAudit: Lesion-Matched Hidden-Token Auditing of Foundation Models for Breast Ultrasound"
+type: software
+version: "0.1.0"
+date-released: "2026-10-04"
+repository-code: "https://github.com/ayuelei/BUS-TokenAudit"
+url: "https://github.com/ayuelei/BUS-TokenAudit"
+authors:
+  - name: "ayuelei (repository maintainer)"

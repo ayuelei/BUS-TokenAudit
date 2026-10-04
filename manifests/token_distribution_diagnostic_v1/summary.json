@@ -1,0 +1,70 @@
+{
+  "version": "token_distribution_diagnostic_v1",
+  "status": "PASS",
+  "protocol": "docs/token_intervention_distribution_protocol.md",
+  "source_geometry_version": "token_spatial_controls_v3",
+  "donor_seed": 20260929,
+  "donor_pairs_per_case": 4,
+  "sources": {
+    "dino_breast": {
+      "source": "manifests/token_spatial_controls_v3/dino_breast.csv",
+      "source_sha256": "3677e43709eb40453b6bb2400e6ce7dbd1157532b0100283d0a7ca44b56dcadf",
+      "eligible": {
+        "images": 236,
+        "patients": 236,
+        "benign": 149,
+        "malignant": 87,
+        "adequacy_pass": true
+      },
+      "excluded": []
+    },
+    "qwen_breast": {
+      "source": "manifests/token_spatial_controls_v3/qwen_breast.csv",
+      "source_sha256": "05099daa8ba4ba3a711163fb1a5bcfc45accacd6492849883ab5485915a78b93",
+      "eligible": {
+        "images": 235,
+        "patients": 235,
+        "benign": 148,
+        "malignant": 87,
+        "adequacy_pass": true
+      },
+      "excluded": []
+    },
+    "dino_bus_uclm": {
+      "source": "manifests/token_spatial_controls_v3/dino_bus_uclm.csv",
+      "source_sha256": "8786230d540bc3fcbc021ed3e33fd8857e75c8cfd2a7f93717dc9cd220d3f47b",
+      "eligible": {
+        "images": 234,
+        "patients": 35,
+        "benign": 150,
+        "malignant": 84,
+        "adequacy_pass": true
+      },
+      "excluded": []
+    },
+    "qwen_bus_uclm": {
+      "source": "manifests/token_spatial_controls_v3/qwen_bus_uclm.csv",
+      "source_sha256": "bf1569e2cd01a45e11ae586ff8136aecd3c011cc3fc4d6f36edb19354133be90",
+      "eligible": {
+        "images": 233,
+        "patients": 34,
+        "benign": 150,
+        "malignant": 83,
+        "adequacy_pass": true
+      },
+      "excluded": []
+    }
+  },
+  "manifests": {
+    "dino_breast": "manifests/token_distribution_diagnostic_v1/dino_breast.csv",
+    "qwen_breast": "manifests/token_distribution_diagnostic_v1/qwen_breast.csv",
+    "dino_bus_uclm": "manifests/token_distribution_diagnostic_v1/dino_bus_uclm.csv",
+    "qwen_bus_uclm": "manifests/token_distribution_diagnostic_v1/qwen_bus_uclm.csv"
+  },
+  "manifest_sha256": {
+    "dino_breast": "3677e43709eb40453b6bb2400e6ce7dbd1157532b0100283d0a7ca44b56dcadf",
+    "qwen_breast": "05099daa8ba4ba3a711163fb1a5bcfc45accacd6492849883ab5485915a78b93",
+    "dino_bus_uclm": "8786230d540bc3fcbc021ed3e33fd8857e75c8cfd2a7f93717dc9cd220d3f47b",
+    "qwen_bus_uclm": "bf1569e2cd01a45e11ae586ff8136aecd3c011cc3fc4d6f36edb19354133be90"
+  }
+}
